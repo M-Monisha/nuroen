@@ -1,0 +1,299 @@
+[
+ {
+  "title": "Platform",
+  "href": "/platform",
+  "groups": [
+   {
+    "name": "Platform",
+    "links": [
+     {
+      "href": "/platform",
+      "label": "Overview & architecture",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   },
+   {
+    "name": "Products",
+    "links": [
+     {
+      "href": "/platform/agent-os",
+      "label": "Agent OS",
+      "badge": "Available",
+      "sub": ""
+     },
+     {
+      "href": "/platform/ops-workbench",
+      "label": "Ops Workbench",
+      "badge": "Early Access",
+      "sub": ""
+     },
+     {
+      "href": "/platform/icarus",
+      "label": "ICARUS",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/icarus-voice",
+      "label": "Icarus Voice",
+      "badge": "New",
+      "sub": ""
+     }
+    ]
+   },
+   {
+    "name": "Capabilities",
+    "links": [
+     {
+      "href": "/platform/builder-and-studio",
+      "label": "Builder & Studio",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/orchestration",
+      "label": "Orchestration",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/runtime-governance",
+      "label": "Runtime Governance",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/integrations",
+      "label": "Integrations",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/deploy-and-sovereignty",
+      "label": "Deploy & Sovereignty",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/trust-and-security",
+      "label": "Trust & Security",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Solutions",
+  "href": "/solutions",
+  "groups": [
+   {
+    "name": "By industry",
+    "links": [
+     {
+      "href": "/solutions/banking-and-payments",
+      "label": "Banking & Payments",
+      "badge": "",
+      "sub": "Lending & credit · Cards & payments"
+     },
+     {
+      "href": "/solutions/insurance",
+      "label": "Insurance",
+      "badge": "",
+      "sub": "Underwriting · Claims"
+     },
+     {
+      "href": "/solutions/healthcare",
+      "label": "Healthcare",
+      "badge": "",
+      "sub": "Clinic operations · Claims, TPA & revenue"
+     },
+     {
+      "href": "/solutions/manufacturing",
+      "label": "Manufacturing",
+      "badge": "",
+      "sub": "C-parts & replenishment · Lot traceability"
+     }
+    ]
+   },
+   {
+    "name": "Across industries",
+    "links": [
+     {
+      "href": "/solutions/it-and-infrastructure-operations",
+      "label": "IT & Infrastructure Operations",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/solutions/business-process-orchestration",
+      "label": "Business Process Orchestration",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/solutions/document-and-knowledge-intelligence",
+      "label": "Document & Knowledge Intelligence",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/solutions/customer-and-service-operations",
+      "label": "Customer & Service Operations",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/solutions/risk-and-compliance-operations",
+      "label": "Risk & Compliance Operations",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/solutions/supply-chain-and-procurement",
+      "label": "Supply Chain & Procurement",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Consulting",
+  "href": "/consulting",
+  "groups": [
+   {
+    "name": "Enterprise solution consulting",
+    "links": [
+     {
+      "href": "/consulting/solution-architecture-and-workflow-design",
+      "label": "Solution architecture & workflow design",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/consulting/multi-agent-system-design",
+      "label": "Multi-agent system design",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/consulting/enterprise-integration",
+      "label": "Enterprise integration",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/consulting/poc-to-production",
+      "label": "POC to production",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/consulting/deployment-and-rollout",
+      "label": "Deployment & rollout",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/consulting/selective-product-engineering",
+      "label": "Selective product engineering",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   },
+   {
+    "name": "Engagement models",
+    "links": [
+     {
+      "href": "/consulting/engagement-models",
+      "label": "Advisory · Co-build · Delivered",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Resources",
+  "href": "/accelerators",
+  "groups": [
+   {
+    "name": "Learn",
+    "links": [
+     {
+      "href": "/accelerators",
+      "label": "Solution Accelerators",
+      "badge": "New",
+      "sub": ""
+     },
+     {
+      "href": "/demo-center",
+      "label": "Demo Center",
+      "badge": "New",
+      "sub": ""
+     },
+     {
+      "href": "/insights",
+      "label": "Blog · Docs · Guides",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/insights#newsletter",
+      "label": "The Agentic Shift",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   },
+   {
+    "name": "Company",
+    "links": [
+     {
+      "href": "/about",
+      "label": "About Nuroen",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/about#vision",
+      "label": "Vision & Roadmap",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/about#leadership",
+      "label": "Leadership",
+      "badge": "New",
+      "sub": ""
+     },
+     {
+      "href": "/about#recognition",
+      "label": "Recognition",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/about#partners",
+      "label": "Partners & Ecosystem",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/contact",
+      "label": "Careers · Contact",
+      "badge": "",
+      "sub": ""
+     }
+    ]
+   }
+  ]
+ }
+]
