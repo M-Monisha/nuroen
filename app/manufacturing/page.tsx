@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'AI in manufacturing: fasteners, C-parts and traceability | Nuroen',
@@ -14,7 +15,8 @@ export default function Manufacturing() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Manufacturing</div>
         <div className="lbl" style={{marginBottom:8}}>Manufacturing</div>
-        <h1>From the request for quote to the last part on the line</h1>
+        <HeroSignature title="Manufacturing" backHref="/solutions" backLabel="Back to Solutions" />
+        <p className="hero-tagline">From the request for quote to the last part on the line</p>
         <p className="lead">Five lifecycle solutions built around fasteners and C-parts: engineered parts, catalog orders, replenishment, assembly and traceability.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/consulting">Talk to a consultant</Link></div>
       </div></section>
@@ -31,11 +33,11 @@ export default function Manufacturing() {
         </div>
       </div></section>
 
-      <section className="band"><div className="wrap">
+      <section className="band mist"><div className="wrap">
         <div className="sec-head" data-reveal><div><div className="lbl">AI in manufacturing</div><h2 style={{marginTop:14}}>Where AI agents help manufacturers and distributors</h2></div><div className="prose"><p>In manufacturing, small parts and small delays add up: an RFQ that waits a week, a missing box of screws that stops a line, a lot certificate that can't be found during an audit. Nuroen's manufacturing solutions are built around fasteners and C-parts, from quoting custom parts to tracing every lot shipped.</p><p>Agents read drawings, orders, bin data, tool results and certificates, and keep one record per RFQ, order or lot. Engineers and quality staff approve quotes, process changes and releases.</p></div></div>
       </div></section>
 
-      <section className="band mist"><div className="wrap">
+      <section className="band"><div className="wrap">
         <div className="head" data-reveal><div className="lbl">How it works in Manufacturing</div><h2 style={{marginTop:14}}>Agents across the lifecycle, people where it matters</h2></div>
         <div className="cards3">
           <article data-reveal><h3>One shared record</h3><p>Every agent in the lifecycle works on the same case, so nothing is re-keyed or lost between teams.</p></article>
@@ -44,7 +46,7 @@ export default function Manufacturing() {
         </div>
       </div></section>
 
-      <section className="band" id="faq"><div className="wrap faq">
+      <section className="band mist" id="faq"><div className="wrap faq">
         <div className="head" style={{marginBottom:30}}><div className="lbl">FAQ</div><h2 style={{marginTop:14}}>Frequently asked questions</h2></div>
         <details><summary>How is AI used in manufacturing?</summary><p>For RFQ intake and quoting, part matching, inventory replenishment, assembly monitoring and lot traceability, with engineers and quality staff approving changes and releases.</p></details>
         <details><summary>Why start with fasteners and C-parts?</summary><p>They are high-volume, document-heavy and critical to production, so preparation work and stock control give quick, measurable results.</p></details>

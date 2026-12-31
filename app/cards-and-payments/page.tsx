@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in cards and payments | Nuroen', description: 'Governed AI agents across the cards and payments lifecycle.' }
 export default function CardsAndPayments() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Cards &amp; Payments</div>
       <div className="lbl" style={{marginBottom:8}}>Cards &amp; Payments</div>
-      <h1>Governed intelligence across the card lifecycle</h1>
+      <HeroSignature title="Cards & Payments" backHref="/banking" backLabel="Back to Banking & Payments" />
+      <p className="hero-tagline">Governed intelligence across the card lifecycle</p>
       <p className="lead">From issuance and onboarding to disputes, settlement and retention, with fraud and compliance decisions always waiting for a person.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>

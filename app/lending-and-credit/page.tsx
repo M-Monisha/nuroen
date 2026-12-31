@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'AI in lending: intelligent lending and credit operations | Nuroen',
@@ -13,7 +14,8 @@ export default function LendingAndCredit() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Lending &amp; Credit</div>
         <div className="lbl" style={{marginBottom:8}}>Lending &amp; Credit</div>
-        <h1>Intelligent lending and credit operations</h1>
+        <HeroSignature title="Lending & Credit" backHref="/banking" backLabel="Back to Banking & Payments" />
+        <p className="hero-tagline">Intelligent lending and credit operations</p>
         <p className="lead">Connected, governed intelligence across the lending lifecycle, from customer acquisition and origination to underwriting, servicing and collections. Specialised AI agents prepare the work; your credit team makes the decisions.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><a className="btn ghost" href="#architecture">Explore the architecture</a></div>
         <div className="toc2"><a href="#challenges">Challenges</a><a href="#lifecycle">Lifecycle</a><a href="#architecture">Architecture</a><a href="#governance">Governance</a><a href="#outcomes">Outcomes</a><a href="#engage">Engagement</a><a href="#faq">FAQ</a></div>

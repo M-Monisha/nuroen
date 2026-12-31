@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in lot traceability and plant mill operations | Nuroen', description: 'Governed AI agents for raw materials, production, quality and lot traceability.' }
 export default function LotTraceability() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Plant Mill, Coating &amp; Lot Traceability</div>
       <div className="lbl" style={{marginBottom:8}}>Plant Mill, Coating &amp; Lot Traceability</div>
-      <h1>Governed intelligence from raw material to shipped lot</h1>
+      <HeroSignature title="Lot Traceability" backHref="/manufacturing" backLabel="Back to Manufacturing" />
+      <p className="hero-tagline">Governed intelligence from raw material to shipped lot</p>
       <p className="lead">From raw material receipt and mill processing through coating, quality testing and lot certification, with a complete, auditable record for every lot you ship.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>

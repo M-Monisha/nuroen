@@ -1,1760 +1,1776 @@
 [
- {
-  "url": "/",
-  "title": "What is Nuroen AI?",
-  "head": "Enterprise challenges Governed intelligence Real business outcomes",
-  "blocks": [
-   {
-    "p": "Nuroen AI is an enterprise technology company that brings technology, industry expertise and solution engineering together as one integrated system for solving real business problems.",
-    "label": ""
-   },
-   {
-    "p": "With our governed AI platform as the foundation, we work with enterprises to understand how their business operates, identify where intelligence can create value, and translate those opportunities into governed solutions that deliver real business value.",
-    "label": ""
-   },
-   {
-    "h": "Three capabilities One enterprise offering"
-   },
-   {
-    "p": "Platform — The technology foundation. Nuroen Agent OS and associated capabilities enable enterprises to build, orchestrate, govern, deploy and operate intelligent systems on their terms.",
-    "label": "Platform—"
-   },
-   {
-    "p": "Solutions — The business and domain layer. Industry and cross-industry solution architectures translate platform capabilities into complete business lifecycles, from lending and insurance operations to service delivery, manufacturing and supply chains.",
-    "label": "Solutions—"
-   },
-   {
-    "p": "Consulting — The engagement and delivery layer. Nuroen works with enterprise teams to assess challenges, design the right architecture, connect systems, validate critical workflows and prepare tailored solutions for deployment.",
-    "label": "Consulting—"
-   },
-   {
-    "h": "From a business problem to an operational outcome"
-   },
-   {
-    "p": "Understand the challenge → design the solution → build and integrate → govern and validate → deploy and measure outcomes.",
-    "label": ""
-   },
-   {
-    "p": "Whether an enterprise builds independently on the platform, co-builds with Nuroen or engages Nuroen for a delivered solution, the starting point remains the same: the business problem, not the technology. The approach is adapted to the enterprise’s systems, policies, people and decision-making authority.",
-    "label": ""
-   },
-   {
-    "h": "Our commitment"
-   },
-   {
-    "p": "Make enterprise intelligence usable, accountable and effective in the real world, with the enterprise retaining meaningful control of its data, systems and decisions. Success is measured by the quality, reliability and business impact of the work completed, not simply the number of agents created.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss your enterprise challenge"
-  ],
-  "rel": [
-   "Explore Solutions",
-   "Explore Platform",
-   "Explore Consulting"
-  ]
- },
- {
-  "url": "/platform/agent-os",
-  "title": "Nuroen Agent OS",
-  "head": "Build, govern and operate enterprise AI agents",
-  "blocks": [
-   {
-    "p": "Nuroen Agent OS is the enterprise foundation for turning AI capabilities into controlled business execution. Design agents around real tasks, connect them to enterprise knowledge and systems, coordinate their actions and introduce governance before they enter operational workflows.",
-    "label": ""
-   },
-   {
-    "h": "From individual agents to enterprise systems"
-   },
-   {
-    "p": "Build: Define an agent’s responsibility, instructions, knowledge, skills and permitted tools. Use visual workflows to turn a business requirement into an executable design.",
-    "label": "Build:"
-   },
-   {
-    "p": "Orchestrate: Coordinate specialist agents, business rules and human reviewers around a common objective, rather than creating isolated assistants.",
-    "label": "Orchestrate:"
-   },
-   {
-    "p": "Govern: Configure scope, confidence handling, policy, approval and execution budgets. Keep decision authority aligned with enterprise requirements.",
-    "label": "Govern:"
-   },
-   {
-    "p": "Operate: Inspect runs, investigate failures and review execution evidence as agents progress from testing to deployment.",
-    "label": "Operate:"
-   },
-   {
-    "h": "Designed for how enterprises work"
-   },
-   {
-    "p": "Start with a single controlled use case, then extend it across related workflows. Connect to existing applications through supported integrations and choose an appropriate deployment architecture for your data and infrastructure requirements.",
-    "label": ""
-   },
-   {
-    "h": "What can I build with Agent OS?"
-   },
-   {
-    "p": "Banking & payments: Intelligent lending and credit lifecycles, from origination and underwriting to servicing and collections; card issuance, disputes and settlement operations.",
-    "label": "Banking&payments:"
-   },
-   {
-    "p": "Insurance: Underwriting and risk assessment, policy servicing, claims adjudication support and recovery.",
-    "label": "Insurance:"
-   },
-   {
-    "p": "Healthcare: Coordinated clinic and patient-service operations, diagnostic and discharge coordination, claims, TPA and revenue integrity.",
-    "label": "Healthcare:"
-   },
-   {
-    "p": "Manufacturing: Engineering-to-order workflows, C-parts replenishment, assembly quality and end-to-end lot traceability.",
-    "label": "Manufacturing:"
-   },
-   {
-    "p": "Across industries: IT and infrastructure operations, business process orchestration, document intelligence, customer service, risk and compliance, and supply chain and procurement.",
-    "label": "Acrossindustries:"
-   },
-   {
-    "p": "Each solution can coordinate multiple agents, deterministic rules, enterprise systems and authorized human decision-makers across a complete business lifecycle.",
-    "label": ""
-   },
-   {
-    "h": "Take the next step"
-   },
-   {
-    "p": "Bring your own workflow, or start from a Nuroen reference architecture.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request a platform demo",
-   "Explore Builder & Studio"
-  ],
-  "rel": [
-   "Builder & Studio",
-   "Orchestration",
-   "Runtime Governance",
-   "Deploy & Sovereignty"
-  ]
- },
- {
-  "url": "/platform/ops-workbench",
-  "title": "Ops Workbench",
-  "head": "A unified workbench for enterprise operations",
-  "blocks": [
-   {
-    "p": "Move from fragmented operational signals to coordinated investigation, decisions and actions. Ops Workbench is Nuroen's operational intelligence product direction, designed to bring context, governed agent workflows and operational teams into the same working environment.",
-    "label": ""
-   },
-   {
-    "h": "Bring operational context together"
-   },
-   {
-    "p": "Understand: Enrich alerts, incidents and exceptions with relevant system records, runbooks, recent changes and operational history.",
-    "label": "Understand:"
-   },
-   {
-    "p": "Investigate: Assemble evidence, identify gaps and organize competing hypotheses so teams can assess what requires attention.",
-    "label": "Investigate:"
-   },
-   {
-    "p": "Coordinate: Route work to the appropriate operational owner, specialist agent or human reviewer.",
-    "label": "Coordinate:"
-   },
-   {
-    "p": "Act with control: Prepare recommended actions or invoke approved operations where integrations and execution policies allow.",
-    "label": "Actwithcontrol:"
-   },
-   {
-    "h": "Where it fits"
-   },
-   {
-    "p": "An IT operations team might begin with incident triage: a signal is enriched with monitoring data and ticket history, a relevant runbook is retrieved, and a human receives an evidence-backed recommendation. An approved update can then be verified against the source system.",
-    "label": ""
-   },
-   {
-    "h": "Built for operational accountability"
-   },
-   {
-    "p": "The objective is not another monitoring dashboard. It is an operational workspace in which the signal, investigation, action and evidence can be connected. Existing monitoring, IT service management and collaboration tools remain systems of record.",
-    "label": ""
-   },
-   {
-    "h": "Is Ops Workbench available?"
-   },
-   {
-    "p": "Ops Workbench is in early access. Discuss your operational environment with Nuroen to assess scope and participation.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request early access",
-   "Explore IT & Infrastructure Operations"
-  ],
-  "rel": [
-   "IT & Infrastructure Operations",
-   "Integrations",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/platform/icarus",
-  "title": "ICARUS",
-  "head": "A native enterprise AI model, built for execution",
-  "blocks": [
-   {
-    "p": "ICARUS is Nuroen's native enterprise AI model, designed for enterprise reasoning, structured workflows and governed action rather than general-purpose conversation alone. Its role is to understand what an enterprise needs to accomplish and produce usable outputs that Agent OS can validate, orchestrate and govern.",
-    "label": ""
-   },
-   {
-    "h": "How ICARUS is built"
-   },
-   {
-    "p": "ICARUS is designed around a Qwen3 32B-class open-weight foundation, with enterprise-focused adaptation and deployment on enterprise-controlled infrastructure. Its training design emphasizes curated domain instruction data and validated synthetic scenarios, using schema, execution and evidence-grounding checks where applicable.",
-    "label": ""
-   },
-   {
-    "p": "The objective is a focused enterprise model that can operate alongside the customer's knowledge, deterministic logic, approved tools and specialized models.",
-    "label": ""
-   },
-   {
-    "h": "Where ICARUS is designed to excel"
-   },
-   {
-    "p": "Intent to structured execution: Interpret natural-language business requirements and help generate schema-bound workflow specifications, rather than treating free-form text as executable logic.",
-    "label": "Intenttostructuredexecution:"
-   },
-   {
-    "p": "Enterprise task reasoning: Work with structured records, documents, process rules, tool-call inputs and evidence from permitted sources. Intended evaluation areas include finance, analytics, IT operations, service and other enterprise functions.",
-    "label": "Enterprisetaskreasoning:"
-   },
-   {
-    "p": "Grounded, usable outputs: Produce information that can be checked against defined schemas, business evidence and downstream action contracts.",
-    "label": "Grounded,usableoutputs:"
-   },
-   {
-    "h": "Model intelligence, orchestration and governance"
-   },
-   {
-    "p": "ICARUS provides the native model option; Nuroen's associated intelligent agent layer supports task-aware model selection based on capability, data residency, policy and budget. Inference can be placed within the enterprise's approved environment; external or customer-provided models may be used where policy permits. Agent OS validates workflows and independently governs tool actions, approvals and execution.",
-    "label": ""
-   },
-   {
-    "h": "Evaluate against your enterprise's work"
-   },
-   {
-    "p": "Test representative workflows for structured-output validity, task completion, grounding, tool-use correctness, latency and deployment cost.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss ICARUS",
-   "Explore Agent OS"
-  ],
-  "rel": [
-   "Icarus Voice",
-   "Deploy & Sovereignty",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/platform/icarus-voice",
-  "title": "Icarus Voice",
-  "head": "Turn conversations into governed enterprise workflows",
-  "blocks": [
-   {
-    "p": "Voice should be more than a conversational interface. Icarus Voice is designed to connect spoken interactions with enterprise workflows, information and controlled follow-up actions, so a conversation can become a structured part of a business process.",
-    "label": ""
-   },
-   {
-    "h": "From conversation to execution"
-   },
-   {
-    "p": "Listen and understand: Capture the user's request and relevant details through speech, using the configured voice and language capabilities.",
-    "label": "Listenandunderstand:"
-   },
-   {
-    "p": "Clarify and validate: Identify missing information, ask follow-up questions and validate captured fields against configured requirements.",
-    "label": "Clarifyandvalidate:"
-   },
-   {
-    "p": "Connect to workflows: Pass structured information into an agent or business workflow for retrieval, checks, recommendations and permitted actions.",
-    "label": "Connecttoworkflows:"
-   },
-   {
-    "p": "Handover and follow up: Route exceptions and sensitive decisions to the appropriate human team and maintain a record of the interaction where configured.",
-    "label": "Handoverandfollowup:"
-   },
-   {
-    "h": "Where voice creates value"
-   },
-   {
-    "p": "A lending workflow can collect an applicant's initial information, identify missing documentation and prepare a case for review. A service operation can capture a request, retrieve relevant guidance and prepare an escalation. Neither example requires the voice agent to make unrestricted decisions.",
-    "label": ""
-   },
-   {
-    "h": "Voice with enterprise control"
-   },
-   {
-    "p": "Design consent, identity verification, data minimization, recording, retention, escalation and action permissions around the use case. Validate telephony, model and language compatibility before rollout.",
-    "label": ""
-   },
-   {
-    "h": "Start with a real conversation"
-   },
-   {
-    "p": "Select one customer or employee journey and assess how voice can connect to the systems behind it.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request a voice demo",
-   "Explore Banking & Payments"
-  ],
-  "rel": [
-   "Agent OS",
-   "Banking & Payments",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/platform/builder-and-studio",
-  "title": "Builder & Studio",
-  "head": "Design agents around the way work actually happens",
-  "blocks": [
-   {
-    "p": "Turn enterprise requirements into defined agents and workflows. Nuroen's Builder & Studio brings agent configuration, workflow design and testing into the development lifecycle, helping business and technical teams move from an idea to an implementation that can be reviewed and operated.",
-    "label": ""
-   },
-   {
-    "h": "Define intelligence, not just prompts"
-   },
-   {
-    "p": "Agent design: Specify the role, instructions, expected outputs, knowledge sources, skills and available tools.",
-    "label": "Agentdesign:"
-   },
-   {
-    "p": "Workflow design: Map dependencies, decisions, exceptions, review checkpoints and integration steps using a visual or structured workflow.",
-    "label": "Workflowdesign:"
-   },
-   {
-    "p": "Reusable development: Start from an available template or reference blueprint, then adapt its logic to the organization's policies and systems.",
-    "label": "Reusabledevelopment:"
-   },
-   {
-    "p": "Test and iterate: Use representative data and scenarios to evaluate agent responses, tool behavior, missing information and exception paths before release.",
-    "label": "Testanditerate:"
-   },
-   {
-    "h": "From builder to operational workflow"
-   },
-   {
-    "p": "Define the outcome → choose the agent and workflow structure → connect verified knowledge and tools → establish controls → test and prepare for deployment.",
-    "label": ""
-   },
-   {
-    "p": "A simple task may require just one agent; a complex process may need a workflow coordinating several specialized roles. The design should match the actual complexity of the task.",
-    "label": ""
-   },
-   {
-    "h": "Who can use Builder & Studio?"
-   },
-   {
-    "p": "Business teams can define process requirements and acceptance criteria. Technical teams can configure integrations, evaluate behavior and review deployment readiness within their authorized roles.",
-    "label": ""
-   },
-   {
-    "h": "Move from an idea to a tested workflow"
-   },
-   {
-    "p": "Bring a process you want to improve and explore how it can be designed on Agent OS.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request a builder walkthrough",
-   "Explore Orchestration"
-  ],
-  "rel": [
-   "Agent OS",
-   "Orchestration",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/platform/orchestration",
-  "title": "Orchestration",
-  "head": "Coordinate agents, systems and people around one business outcome",
-  "blocks": [
-   {
-    "p": "Enterprise work rarely ends with a single answer. Nuroen orchestration is intended to coordinate agent tasks, business rules, system integrations and human review as parts of a coherent workflow, with clear responsibilities and decision boundaries.",
-    "label": ""
-   },
-   {
-    "h": "Design the flow of work"
-   },
-   {
-    "p": "Task coordination: Define which agent or component performs each task and what information it requires.",
-    "label": "Taskcoordination:"
-   },
-   {
-    "p": "Dependency and handoff: Organize sequential steps and conditional branches; pass structured results between responsibilities.",
-    "label": "Dependencyandhandoff:"
-   },
-   {
-    "p": "Shared business context: Design an appropriate case or transaction record so participating components work against the same relevant information.",
-    "label": "Sharedbusinesscontext:"
-   },
-   {
-    "p": "Exception handling: Route missing information, conflicting evidence, permission failures and human decisions to defined recovery or escalation paths.",
-    "label": "Exceptionhandling:"
-   },
-   {
-    "h": "Example: a lending workflow"
-   },
-   {
-    "p": "An intake component collects information. A document component checks completeness. A policy component retrieves relevant criteria. A coordinator reconciles those findings and prepares the case for a credit officer. The workflow may request additional information or proceed to the next authorized stage.",
-    "label": ""
-   },
-   {
-    "h": "What makes multi-agent orchestration different?"
-   },
-   {
-    "p": "An agent is a component with a defined responsibility. An orchestrated system coordinates those components to deliver a business outcome. Deterministic rules, integrations and reviewers can participate without requiring every step to use an LLM.",
-    "label": ""
-   },
-   {
-    "h": "Design for reliability"
-   },
-   {
-    "p": "Define input/output contracts, correlation identifiers, permitted actions, verification after changes and recovery ownership. Evaluate runtime behavior before relying on automatic retries, persistent state or parallel execution.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a multi-agent workflow",
-   "Explore Runtime Governance"
-  ],
-  "rel": [
-   "Builder & Studio",
-   "Multi-agent system design",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/platform/runtime-governance",
-  "title": "Runtime Governance",
-  "head": "Governance is not complete until it controls the action",
-  "blocks": [
-   {
-    "p": "Enterprise policies, approved agent designs and audit trails are essential, but not sufficient. Runtime governance applies those boundaries to actual data, uncertainty, tool requests and changing conditions while work is underway.",
-    "label": ""
-   },
-   {
-    "h": "Governance at multiple levels"
-   },
-   {
-    "p": "Enterprise governance: Define data access, model residency, risk, authority, spending and audit policies.",
-    "label": "Enterprisegovernance:"
-   },
-   {
-    "p": "Design-time governance: Configure agent roles, permissions, tools, escalation paths and approval authority.",
-    "label": "Design-timegovernance:"
-   },
-   {
-    "p": "Runtime governance: Evaluate each proposed action against actual context, execution identity and current policy. Design approval is not blanket action authorization.",
-    "label": "Runtimegovernance:"
-   },
-   {
-    "p": "Post-execution governance: Retain decisions, approvals, actions and verified outcomes for review.",
-    "label": "Post-executiongovernance:"
-   },
-   {
-    "h": "The runtime control path"
-   },
-   {
-    "p": "Scope / grounding: Is the request within mandate and supported by permitted knowledge?",
-    "label": "Scope/grounding:"
-   },
-   {
-    "p": "Confidence: Is the evidence sufficiently reliable to proceed? Policy: Is the exact proposed action permitted? Human approval: Does an authorized person need to intervene? Budget: Is the next operation within its resource envelope? Audit: Capture evidence across the run.",
-    "label": "Confidence:"
-   },
-   {
-    "h": "Governance in practice: governed credit origination"
-   },
-   {
-    "p": "A bank sets eligibility, data access and credit-officer authority. At design time, voice, verification and credit-assessment agents receive bounded responsibilities; none can independently approve a loan.",
-    "label": ""
-   },
-   {
-    "p": "An applicant's declared income conflicts with the supporting evidence. Runtime checks prevent an unsupported eligibility result or unauthorized record update. The workflow routes the exception to the officer and requests missing evidence through an approved channel. Permitted work can proceed; the restricted action awaits resolution. When evidence returns, recheck the current rules, permissions and required approval before advancing. The officer owns the credit decision; audit evidence records the exception, decision and outcome.",
-    "label": ""
-   },
-   {
-    "h": "Set autonomy by risk, not by model ability"
-   },
-   {
-    "p": "L0 manual → L1 assisted → L2 policy-gated → L3 supervised autonomy → L4 governed autonomy. Higher autonomy does not override permission, risk, approval or budget boundaries.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss your governance requirements",
-   "Explore Trust & Security"
-  ],
-  "rel": [
-   "Orchestration",
-   "Trust & Security",
-   "Banking & Payments"
-  ]
- },
- {
-  "url": "/platform/integrations",
-  "title": "Integrations",
-  "head": "Connect agentic intelligence to the systems you already run",
-  "blocks": [
-   {
-    "p": "Enterprise value emerges when agents can work with relevant information and approved operational capabilities. Nuroen's integration approach connects agent workflows with existing business applications, data sources, knowledge repositories and operational tools.",
-    "label": ""
-   },
-   {
-    "h": "Integration across the enterprise"
-   },
-   {
-    "p": "Business applications: Work with CRM, service management, finance and business platforms through verified interfaces.",
-    "label": "Businessapplications:"
-   },
-   {
-    "p": "Knowledge and documents: Retrieve relevant policies, procedures and records from authorized repositories.",
-    "label": "Knowledgeanddocuments:"
-   },
-   {
-    "p": "Data platforms: Query approved databases, analytics environments and operational sources within bounded access.",
-    "label": "Dataplatforms:"
-   },
-   {
-    "p": "Operational systems: Coordinate with monitoring, ticketing, collaboration and specialist enterprise tools.",
-    "label": "Operationalsystems:"
-   },
-   {
-    "h": "Integrate with explicit permissions"
-   },
-   {
-    "p": "Each connection should define its execution identity, available read/write actions, credential handling, data scope and applicable approval requirements. Having a connection does not automatically authorize every operation.",
-    "label": ""
-   },
-   {
-    "h": "When a standard connector is not enough"
-   },
-   {
-    "p": "Assess the target API, authentication method, data mapping, error handling and contract requirements. Custom integration work can be undertaken where the interface and engagement scope support it.",
-    "label": ""
-   },
-   {
-    "h": "Example integration journey"
-   },
-   {
-    "p": "Retrieve an authorized incident record → enrich it from monitoring and documentation → produce a recommendation → obtain approval for an eligible update → verify the record in its system of record.",
-    "label": ""
-   },
-   {
-    "h": "Start with your technology environment"
-   },
-   {
-    "p": "Share the systems you need to connect and the actions you need to perform. We can assess the applicable integration path.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss your integration requirements",
-   "Explore Enterprise integration"
-  ],
-  "rel": [
-   "Agent OS",
-   "Enterprise integration",
-   "Trust & Security"
-  ]
- },
- {
-  "url": "/platform/deploy-and-sovereignty",
-  "title": "Deploy & Sovereignty",
-  "head": "Deploy AI where your enterprise needs control",
-  "blocks": [
-   {
-    "p": "AI adoption should not force enterprises into a single hosting, model or data architecture. Nuroen's deployment approach is designed to support different operating environments and align agent execution with infrastructure, data residency and sovereignty requirements.",
-    "label": ""
-   },
-   {
-    "h": "Choose the deployment architecture"
-   },
-   {
-    "p": "Managed SaaS: Assess a managed environment for organizations that prefer hosted platform operations.",
-    "label": "ManagedSaaS:"
-   },
-   {
-    "p": "Dedicated environments: Evaluate isolated infrastructure and configuration requirements for enterprise workloads.",
-    "label": "Dedicatedenvironments:"
-   },
-   {
-    "p": "Self-hosted deployment: Assess operation within enterprise-controlled infrastructure where data locality and operational control are important.",
-    "label": "Self-hosteddeployment:"
-   },
-   {
-    "p": "Restricted or air-gapped environments: Evaluate disconnected dependencies, local models, software distribution and operational maintenance as part of the deployment design.",
-    "label": "Restrictedorair-gappedenvironments:"
-   },
-   {
-    "h": "Model and data sovereignty"
-   },
-   {
-    "p": "Map where models run, where documents and logs are stored, which systems an agent can access, and what information may leave the environment. Hosting location alone does not establish sovereignty: identities, data flows, model endpoints and support processes must be understood.",
-    "label": ""
-   },
-   {
-    "h": "Architecture before implementation"
-   },
-   {
-    "p": "Define workload and data classes → select model and infrastructure options → map dependency and egress requirements → validate controls and performance → agree an operating and upgrade model.",
-    "label": ""
-   },
-   {
-    "h": "Which model is right for you?"
-   },
-   {
-    "p": "The right deployment depends on workload sensitivity, infrastructure readiness, desired operating responsibility, integration connectivity and applicable obligations.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request an architecture consultation",
-   "Explore Trust & Security"
-  ],
-  "rel": [
-   "ICARUS",
-   "Trust & Security",
-   "Deployment & rollout"
-  ]
- },
- {
-  "url": "/platform/trust-and-security",
-  "title": "Trust & Security",
-  "head": "Trust must be designed into the execution lifecycle",
-  "blocks": [
-   {
-    "p": "Enterprise AI requires more than model quality. It requires clear access boundaries, controlled actions, visibility into decisions and an architecture that respects the sensitivity of business information. Nuroen's approach connects security and governance to the way agents are built and operated.",
-    "label": ""
-   },
-   {
-    "h": "Security across the lifecycle"
-   },
-   {
-    "p": "Identity and access: Align users, agent identities and service connections with authorized responsibilities.",
-    "label": "Identityandaccess:"
-   },
-   {
-    "p": "Data protection: Define accessible information, retrieval scope, model endpoints, sensitive-data handling and permitted egress.",
-    "label": "Dataprotection:"
-   },
-   {
-    "p": "Action control: Separate the ability to recommend an action from the permission to execute it; apply policy and approvals as required.",
-    "label": "Actioncontrol:"
-   },
-   {
-    "p": "Execution evidence: Maintain appropriate records of runs, decisions and authorized actions so teams can investigate and review behavior.",
-    "label": "Executionevidence:"
-   },
-   {
-    "h": "Design for untrusted inputs"
-   },
-   {
-    "p": "Treat retrieved documents, emails and tool outputs as data rather than instructions that can override an agent's authority. Test for prompt injection, missing permissions, incorrect recipients, stale evidence and unsafe tool requests before enabling operational use.",
-    "label": ""
-   },
-   {
-    "h": "Make trust assessable"
-   },
-   {
-    "p": "For each implementation, establish the deployment architecture, integration permissions, logging and retention requirements, escalation ownership, and the tests used to validate controls.",
-    "label": ""
-   },
-   {
-    "h": "Can Nuroen meet our security requirements?"
-   },
-   {
-    "p": "Security and compliance requirements depend on your environment, deployment, integrations and obligations. Discuss them during technical due diligence; confirm the applicable controls and evidence before adoption.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss enterprise security",
-   "Explore Deploy & Sovereignty"
-  ],
-  "rel": [
-   "Runtime Governance",
-   "Deploy & Sovereignty",
-   "Enterprise integration"
-  ]
- },
- {
-  "url": "/solutions/banking-and-payments",
-  "title": "Banking & Payments",
-  "head": "Governed intelligence across banking and payments lifecycles",
-  "blocks": [
-   {
-    "p": "Connect fragmented banking processes without replacing the systems and decision frameworks that underpin them. Nuroen's solution architectures coordinate intake, evidence gathering, policy checks, human decisions and controlled operational actions around a shared business case.",
-    "label": ""
-   },
-   {
-    "h": "Lending & credit"
-   },
-   {
-    "p": "Support the lifecycle from acquisition and origination through underwriting, servicing and collections. Collect application information, identify missing documents, retrieve authorized data, prepare credit-review evidence and route exceptions to the appropriate officer. Later stages can support servicing requests, repayment monitoring and collections case preparation. Credit decisions remain with authorized decision-makers under the bank's approved policy.",
-    "label": ""
-   },
-   {
-    "h": "Cards & payments"
-   },
-   {
-    "p": "Coordinate card issuance and servicing workflows, transaction or settlement exceptions, disputes and customer communication. Gather relevant records, reconcile discrepancies against approved rules, prepare evidence for investigation and route cases to the appropriate team. Payment execution and financial disposition require separately authorized controls.",
-    "label": ""
-   },
-   {
-    "h": "How the architecture works"
-   },
-   {
-    "p": "Intake → evidence and validation → policy evaluation → authorized reviewer or permitted action → case update and verification. Integrate with the bank's lending, core banking, payment, document and case-management systems through approved interfaces.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Application completeness, time to review-ready cases, exception resolution time, manual rework and evidence completeness.",
-    "label": ""
-   },
-   {
-    "h": "Tailored to your institution"
-   },
-   {
-    "p": "Start with a reference architecture, adapt the business rules and integrations, and test against representative cases. Explore a voice-assisted credit origination journey as a potential demonstration.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a banking workflow",
-   "Explore Icarus Voice"
-  ],
-  "rel": [
-   "Icarus Voice",
-   "Runtime Governance",
-   "Solution architecture & workflow design"
-  ]
- },
- {
-  "url": "/solutions/insurance",
-  "title": "Insurance",
-  "head": "Connected intelligence for underwriting and claims operations",
-  "blocks": [
-   {
-    "p": "Insurance operations depend on accurate information, timely review and consistent application of policy. Nuroen's reference architectures help insurers coordinate submission intake, evidence retrieval, policy checks, operational exceptions and human decisions across the insurance lifecycle.",
-    "label": ""
-   },
-   {
-    "h": "Underwriting"
-   },
-   {
-    "p": "Organize submissions, identify incomplete information, retrieve applicable underwriting guidance and supporting evidence, and prepare a structured review package. Specialize the workflow for the product line, risk appetite and approval hierarchy. Final underwriting decisions remain with authorized underwriters.",
-    "label": ""
-   },
-   {
-    "h": "Claims"
-   },
-   {
-    "p": "Capture claim information, organize documents, retrieve relevant coverage and case records, and route discrepancies or missing information. Support claims teams with evidence-backed summaries and follow-up workflows. Coverage determination, fraud disposition and settlement decisions follow the insurer's approved authority.",
-    "label": ""
-   },
-   {
-    "h": "How the architecture works"
-   },
-   {
-    "p": "Receive a submission or claim → validate and classify information → gather authorized evidence → apply configured process rules → route for decision → record the result. Integrate with policy administration, claims, document repositories, CRM and case systems where approved interfaces exist.",
-    "label": ""
-   },
-   {
-    "h": "Extend across product lines"
-   },
-   {
-    "p": "Motor, health and group benefits, commercial and specialty, life and protection, and embedded or parametric insurance have distinct lifecycle requirements. Adapt the reference patterns to the specific product instead of assuming a single workflow works for all.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Submission completeness, review turnaround, exception backlog, manual evidence-gathering effort and audit readiness.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss an insurance workflow",
-   "Explore Runtime Governance"
-  ],
-  "rel": [
-   "Runtime Governance",
-   "Integrations",
-   "Solution architecture & workflow design"
-  ]
- },
- {
-  "url": "/solutions/healthcare",
-  "title": "Healthcare",
-  "head": "Connected intelligence for healthcare administration and revenue workflows",
-  "blocks": [
-   {
-    "p": "Care delivery depends on reliable coordination between patients, clinical teams, administrators and payers. Nuroen's healthcare solution architectures focus on governed operational assistance, reducing fragmented administrative work while keeping clinical decisions and sensitive information under the appropriate authority.",
-    "label": ""
-   },
-   {
-    "h": "Clinic operations"
-   },
-   {
-    "p": "Support patient intake, appointment and referral coordination, documentation readiness, administrative follow-up and operational handoffs. Retrieve approved information and organize tasks for staff review. Clinical triage, diagnosis and treatment decisions remain with qualified healthcare professionals.",
-    "label": ""
-   },
-   {
-    "h": "Claims, TPA & revenue"
-   },
-   {
-    "p": "Help teams prepare authorization requests, reconcile administrative records, identify incomplete billing or claim documentation, and organize denial follow-up. Route discrepancies to the appropriate billing, payer or TPA reviewer. Coding and payment decisions require approved rules and authorized review.",
-    "label": ""
-   },
-   {
-    "h": "How the architecture works"
-   },
-   {
-    "p": "Capture a request → validate administrative information → retrieve authorized records and payer or clinic guidance → prepare an action or review task → confirm completion in the relevant system. Integrate with approved practice-management, hospital, billing, payer and document systems.",
-    "label": ""
-   },
-   {
-    "h": "Design around sensitive information"
-   },
-   {
-    "p": "Define consent, permitted access, minimal necessary data, model placement, retention and escalation requirements before processing live patient information.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Administrative handoff time, documentation completeness, time to authorization-ready cases, denial follow-up turnaround and human correction rate.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a healthcare workflow",
-   "Explore Trust & Security"
-  ],
-  "rel": [
-   "Trust & Security",
-   "Deploy & Sovereignty",
-   "Enterprise integration"
-  ]
- },
- {
-  "url": "/solutions/manufacturing",
-  "title": "Manufacturing",
-  "head": "Connected intelligence from material replenishment to lot traceability",
-  "blocks": [
-   {
-    "p": "Manufacturing operations depend on the coordination of materials, production, quality and supplier information. Nuroen's manufacturing reference architectures support governed intelligence across these processes, bringing operational evidence into workflows without removing the controls that protect production integrity and safety.",
-    "label": ""
-   },
-   {
-    "h": "C-parts & replenishment"
-   },
-   {
-    "p": "Coordinate low-value, high-volume component consumption, point-of-use inventory, supplier availability and replenishment exceptions. Identify gaps and prepare reorder or supplier follow-up requests according to approved inventory rules and purchasing authority. The objective is reliable material availability with less manual reconciliation.",
-    "label": ""
-   },
-   {
-    "h": "Lot traceability"
-   },
-   {
-    "p": "Connect raw material, production, processing, quality and lot records to help teams investigate discrepancies and assemble traceability evidence. Route incomplete, inconsistent or suspect records to quality or plant personnel for assessment. Product release and safety decisions remain with authorized staff.",
-    "label": ""
-   },
-   {
-    "h": "How the architecture works"
-   },
-   {
-    "p": "Collect inventory, production or quality signals → retrieve relevant ERP, MES, quality or supplier records → reconcile against approved rules → prepare evidence and recommended next steps → route to an authorized owner → verify the outcome.",
-    "label": ""
-   },
-   {
-    "h": "Adapt to the production context"
-   },
-   {
-    "p": "Our starting reference patterns focus on fastener-specific operations. For other manufacturing segments, we assess the production process, data and integrations before adapting the architecture.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Stockout exceptions, replenishment lead time, time to trace a lot, completeness of quality evidence and operational rework.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a manufacturing workflow",
-   "Explore Enterprise integration"
-  ],
-  "rel": [
-   "Integrations",
-   "Enterprise integration",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/solutions/it-and-infrastructure-operations",
-  "title": "IT & Infrastructure Operations",
-  "head": "From reactive operations to governed infrastructure execution",
-  "blocks": [
-   {
-    "p": "IT and infrastructure teams manage constantly changing environments, fragmented operational signals and interdependent services. Nuroen's reference architectures help coordinate operational evidence, service reliability, incident and change workflows, and approved operational actions across the existing estate.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "Incident and problem management: Correlate alerts, service tickets, asset context, recent changes and runbooks. Prepare evidence-backed investigations, remediation recommendations and post-incident reviews.",
-    "label": "Incidentandproblemmanagement:"
-   },
-   {
-    "p": "Infrastructure and cloud operations: Review configuration drift, resource health, capacity, backup and recovery evidence and operational exceptions across approved environments.",
-    "label": "Infrastructureandcloudoperations:"
-   },
-   {
-    "p": "Change and maintenance coordination: Assess proposed changes, identify dependencies and prerequisites, prepare rollout and validation plans, and route sensitive operations for authorization.",
-    "label": "Changeandmaintenancecoordination:"
-   },
-   {
-    "p": "Service reliability and resilience: Monitor operational indicators, surface recurring failure patterns and coordinate accountable follow-up across teams and systems.",
-    "label": "Servicereliabilityandresilience:"
-   },
-   {
-    "h": "From signal to verified outcome"
-   },
-   {
-    "p": "Operational event → retrieve relevant telemetry and asset records → investigate and prioritize → propose the response → evaluate action policy and obtain mandatory approval → execute only where authorized → verify the resulting state.",
-    "label": ""
-   },
-   {
-    "h": "Integration and control"
-   },
-   {
-    "p": "Connect approved service-management, monitoring, cloud, asset inventory and collaboration interfaces. Preserve operational ownership and define read, recommendation and action permissions separately. High-impact changes require appropriate review, verification and recovery planning.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Time to triage and approved resolution, recurring incident effort, change-review turnaround, configuration exception backlog and evidence completeness.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss operational architecture",
-   "Explore Ops Workbench"
-  ],
-  "rel": [
-   "Ops Workbench",
-   "Orchestration",
-   "Runtime Governance",
-   "Integrations"
-  ]
- },
- {
-  "url": "/solutions/business-process-orchestration",
-  "title": "Business Process Orchestration",
-  "head": "Connect enterprise processes from initiation to verified completion",
-  "blocks": [
-   {
-    "p": "The work that matters rarely belongs to a single application or team. Nuroen helps design agentic operating workflows that coordinate people, business rules, information and actions across departmental boundaries, rather than automating isolated tasks.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "End-to-end process orchestration: Map dependencies and decisions across finance, HR, commercial, operations and shared-service processes. Coordinate specialist agents, deterministic rules and authorized reviewers around the same case.",
-    "label": "End-to-endprocessorchestration:"
-   },
-   {
-    "p": "Finance operations and exceptions: Compare invoice, purchase-order and receipt records; prepare reconciliation and close evidence; route policy exceptions and approvals without transferring financial authority to an agent.",
-    "label": "Financeoperationsandexceptions:"
-   },
-   {
-    "p": "Cross-functional case management: Collect missing inputs, assign responsibilities, follow defined escalation paths and maintain the status of work across departmental handoffs.",
-    "label": "Cross-functionalcasemanagement:"
-   },
-   {
-    "p": "Business approval and exception handling: Apply organizational decision rules, prepare evidence for review, and coordinate permitted updates once the decision is authorized.",
-    "label": "Businessapprovalandexceptionhandling:"
-   },
-   {
-    "h": "From request to business outcome"
-   },
-   {
-    "p": "Receive a business event → establish the case and required information → execute eligible checks in the appropriate systems → route exceptions and decisions → perform authorized updates → verify completion against the agreed business outcome.",
-    "label": ""
-   },
-   {
-    "h": "Fit the enterprise operating model"
-   },
-   {
-    "p": "Connect approved ERP, CRM, HRIS, case-management and collaboration interfaces. Identify system-of-record ownership, approval responsibilities and verification steps for each process. Preserve segregation of duties and duplicate-action safeguards.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "End-to-end cycle time, manual handoffs, exception aging, case completion quality, first-pass accuracy and approval turnaround.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a business process",
-   "Explore Orchestration"
-  ],
-  "rel": [
-   "Orchestration",
-   "Runtime Governance",
-   "Integrations",
-   "Solution architecture & workflow design"
-  ]
- },
- {
-  "url": "/solutions/document-and-knowledge-intelligence",
-  "title": "Document & Knowledge Intelligence",
-  "head": "Turn enterprise knowledge into trusted operational intelligence",
-  "blocks": [
-   {
-    "p": "Enterprise information lives in contracts, policies, technical manuals, case records and fragmented repositories. Nuroen's architecture connects approved information to the work that depends on it, converting unstructured evidence into traceable, reviewable and actionable process inputs.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "Document lifecycle intelligence: Classify incoming records, extract defined fields, validate completeness against checklists, identify discrepancies and route unresolved items for review.",
-    "label": "Documentlifecycleintelligence:"
-   },
-   {
-    "p": "Enterprise knowledge retrieval: Use permissioned retrieval over approved information to answer process-specific questions with source references and relevant context.",
-    "label": "Enterpriseknowledgeretrieval:"
-   },
-   {
-    "p": "Evidence assembly and comparison: Reconcile information across documents, business records and applicable guidance, surfacing conflicts instead of silently resolving uncertain evidence.",
-    "label": "Evidenceassemblyandcomparison:"
-   },
-   {
-    "p": "Knowledge-enabled workflows: Supply validated context to underwriting, claims, credit, procurement, service, risk and other enterprise processes.",
-    "label": "Knowledge-enabledworkflows:"
-   },
-   {
-    "h": "From information to decision-ready evidence"
-   },
-   {
-    "p": "Ingest an authorized document or query → retrieve and classify relevant information → check evidence and structured fields → surface uncertainty or conflicts → route for validation → pass accepted information into the consuming workflow.",
-    "label": ""
-   },
-   {
-    "h": "Trust the source, not just the answer"
-   },
-   {
-    "p": "Define versioned knowledge, permissions, evidence references and data residency. Validate extraction quality on representative documents, including poor-quality inputs, and prevent document content from becoming unauthorized instructions.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Field accuracy, source-reference quality, missing-information detection, review effort, knowledge retrieval precision and exception resolution time.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss document and knowledge intelligence",
-   "Explore Builder & Studio"
-  ],
-  "rel": [
-   "Builder & Studio",
-   "Integrations",
-   "Runtime Governance",
-   "Deploy & Sovereignty"
-  ]
- },
- {
-  "url": "/solutions/customer-and-service-operations",
-  "title": "Customer & Service Operations",
-  "head": "Turn customer interactions into connected service outcomes",
-  "blocks": [
-   {
-    "p": "Customer service is more than responding to questions. It spans discovery, case creation, investigation, fulfilment, escalation and resolution across teams and systems. Nuroen helps enterprises connect those stages through governed conversational and operational workflows.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "Conversational service journeys: Capture requests through approved voice, chat or digital channels; collect required information and identify next steps.",
-    "label": "Conversationalservicejourneys:"
-   },
-   {
-    "p": "Service case orchestration: Understand context, retrieve permitted customer and policy information, classify cases and coordinate fulfilment with the responsible teams.",
-    "label": "Servicecaseorchestration:"
-   },
-   {
-    "p": "Exception and escalation management: Identify sensitive issues, unresolved requests or conflicting information, prepare the evidence and hand over to the designated service owner.",
-    "label": "Exceptionandescalationmanagement:"
-   },
-   {
-    "p": "Service quality and follow-through: Verify eligible updates, track pending work, prepare approved communications and surface recurring service exceptions for process improvement.",
-    "label": "Servicequalityandfollow-through:"
-   },
-   {
-    "h": "From interaction to resolution"
-   },
-   {
-    "p": "Receive the request → confirm identity and consent where required → retrieve relevant context → propose or carry out permitted operations → escalate restricted decisions → verify the case outcome and communicate appropriately.",
-    "label": ""
-   },
-   {
-    "h": "Keep service authority intact"
-   },
-   {
-    "p": "Integrate approved CRM, ticketing, knowledge, customer-record and communication interfaces. Configure access, data minimization, consent, human intervention and action-specific approvals. Refunds, account changes and other sensitive actions remain subject to explicit authorization.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Time to resolution, repeat contacts, routing quality, case completeness, escalation accuracy and customer-service consistency.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss customer service transformation",
-   "Explore Icarus Voice"
-  ],
-  "rel": [
-   "Icarus Voice",
-   "Orchestration",
-   "Integrations",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/solutions/risk-and-compliance-operations",
-  "title": "Risk & Compliance Operations",
-  "head": "Make risk and compliance work evidence-driven and accountable",
-  "blocks": [
-   {
-    "p": "Risk and compliance teams must interpret changing requirements, collect evidence from multiple systems, assess exceptions and demonstrate consistent oversight. Nuroen helps coordinate these operational workflows while preserving the organization's policy ownership and decision authority.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "Control monitoring and exception review: Retrieve approved control evidence, compare it with defined requirements, identify missing or inconsistent records and route exceptions.",
-    "label": "Controlmonitoringandexceptionreview:"
-   },
-   {
-    "p": "Policy and regulatory knowledge: Retrieve applicable policy versions and approved guidance, prepare evidence-backed interpretations and escalate ambiguities to responsible specialists.",
-    "label": "Policyandregulatoryknowledge:"
-   },
-   {
-    "p": "Risk assessment support: Assemble case information, risk indicators and control findings for authorized reviewers, using deterministic checks where rules are defined.",
-    "label": "Riskassessmentsupport:"
-   },
-   {
-    "p": "Audit and remediation coordination: Prepare evidence packs, track corrective-action owners and due dates, verify permitted updates and assemble records for review.",
-    "label": "Auditandremediationcoordination:"
-   },
-   {
-    "h": "From requirement to accountable resolution"
-   },
-   {
-    "p": "Identify the obligation or control → collect authorized evidence → compare with defined criteria → flag gaps or exceptions → obtain responsible-owner review → coordinate approved remediation → retain supporting evidence.",
-    "label": ""
-   },
-   {
-    "h": "Governance is part of the process"
-   },
-   {
-    "p": "Apply access and residency policies, decision-authority boundaries, approval rules and evidence retention requirements to each implementation. Qualified compliance, risk and legal personnel retain authority for interpretation, disposition and reporting.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Evidence collection time, control coverage, exception aging, remediation follow-through and completeness of review records.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a risk or compliance workflow",
-   "Explore Runtime Governance"
-  ],
-  "rel": [
-   "Runtime Governance",
-   "Trust & Security",
-   "Document & Knowledge Intelligence",
-   "Deploy & Sovereignty"
-  ]
- },
- {
-  "url": "/solutions/supply-chain-and-procurement",
-  "title": "Supply Chain & Procurement",
-  "head": "Connect sourcing, materials and fulfilment across the value chain",
-  "blocks": [
-   {
-    "p": "Supply chain and procurement teams balance demand, supplier reliability, inventory availability, quality, cost and delivery commitments. Nuroen's solution architectures help coordinate these interconnected lifecycles, replacing fragmented exception handling with evidence-backed decisions and controlled follow-through.",
-    "label": ""
-   },
-   {
-    "h": "Solution capabilities"
-   },
-   {
-    "p": "Sourcing and supplier operations: Assemble approved supplier records, compare RFQ responses against defined criteria, identify qualification gaps and prepare sourcing recommendations.",
-    "label": "Sourcingandsupplieroperations:"
-   },
-   {
-    "p": "Procurement and purchase-to-pay: Coordinate purchase requisitions, order and receipt checks, invoice discrepancies and approvals while preserving purchasing and financial authority.",
-    "label": "Procurementandpurchase-to-pay:"
-   },
-   {
-    "p": "Inventory and replenishment: Analyze authorized consumption, stock and demand signals, flag shortages or excess, and prepare replenishment proposals and accountable exception handling.",
-    "label": "Inventoryandreplenishment:"
-   },
-   {
-    "p": "Logistics, quality and traceability: Connect supplier, order, shipment and lot records to investigate delays, discrepancies and quality exceptions, and prepare corrective-action evidence.",
-    "label": "Logistics,qualityandtraceability:"
-   },
-   {
-    "h": "From demand to verified fulfilment"
-   },
-   {
-    "p": "Identify a demand or exception → retrieve supplier, inventory and order context → apply defined business rules → prepare a recommendation → obtain required authorization → perform permitted system updates → verify fulfilment or exception closure.",
-    "label": ""
-   },
-   {
-    "h": "Integration and commercial controls"
-   },
-   {
-    "p": "Connect approved ERP, procurement, warehouse, supplier and logistics systems. Define spend authority, supplier commitments, segregation of duties and verification requirements. Supplier awards, purchase commitments and payments remain subject to appropriate authorization.",
-    "label": ""
-   },
-   {
-    "h": "Outcomes to measure"
-   },
-   {
-    "p": "Procurement cycle time, material availability, order exception aging, supplier follow-up effort, evidence completeness and traceability.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a supply chain workflow",
-   "Explore Manufacturing"
-  ],
-  "rel": [
-   "Manufacturing",
-   "Integrations",
-   "Runtime Governance",
-   "Enterprise integration"
-  ]
- },
- {
-  "url": "/solutions/getting-started",
-  "title": "Getting started",
-  "head": "Start with a business outcome Build the right solution",
-  "blocks": [
-   {
-    "p": "You do not need to define an entire enterprise AI transformation before starting. Nuroen helps teams select a meaningful process, identify the role of agents and establish a practical path from discovery to governed implementation.",
-    "label": ""
-   },
-   {
-    "h": "Four steps to your first solution"
-   },
-   {
-    "p": "1. Identify the workflow: Choose a recurring task or operational exception with a clear owner, measurable baseline and defined outcome.",
-    "label": "1.Identifytheworkflow:"
-   },
-   {
-    "p": "2. Assess the environment: Map existing systems, data, business rules, sensitive decisions and integration permissions.",
-    "label": "2.Assesstheenvironment:"
-   },
-   {
-    "p": "3. Design and validate: Use a reference architecture or tailor a blueprint. Prove the critical behavior through a targeted demonstration, proof of concept or proof of technology.",
-    "label": "3.Designandvalidate:"
-   },
-   {
-    "p": "4. Prepare for operational use: Evaluate exceptions, controls and performance; agree deployment, review responsibilities and rollout criteria.",
-    "label": "4.Prepareforoperationaluse:"
-   },
-   {
-    "h": "Choose your starting point"
-   },
-   {
-    "p": "Explore an industry solution to see how a business lifecycle can be structured. Bring a specific workflow for architecture consultation. Or use Agent OS and available accelerators to begin building independently.",
-    "label": ""
-   },
-   {
-    "h": "Solution accelerators"
-   },
-   {
-    "p": "Reference architectures, multi-agent blueprints, templates, POCs, POTs and demonstrations provide reusable starting points. Availability and maturity vary; each asset should be assessed against the intended implementation.",
-    "label": ""
-   },
-   {
-    "h": "What should I bring to the first discussion?"
-   },
-   {
-    "p": "A process description, example inputs and outputs, systems involved, current bottlenecks, decision owners and what success looks like. Synthetic or redacted examples are suitable for initial exploration.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Book a solution discovery session",
-   "Explore Agent OS"
-  ],
-  "rel": [
-   "Agent OS",
-   "Solution architecture & workflow design",
-   "Engagement models"
-  ]
- },
- {
-  "url": "/consulting/solution-architecture-and-workflow-design",
-  "title": "Solution architecture & workflow design",
-  "head": "Design enterprise AI around the business process",
-  "blocks": [
-   {
-    "p": "Successful AI implementation begins with understanding the work, not choosing a model. Nuroen's solution architecture and workflow design consulting helps enterprises convert complex operational requirements into implementable, governed solution designs.",
-    "label": ""
-   },
-   {
-    "h": "What we work on with you"
-   },
-   {
-    "p": "Process discovery: Map the current process, stakeholders, decisions, exceptions, dependencies and measurable business outcomes.",
-    "label": "Processdiscovery:"
-   },
-   {
-    "p": "Workflow architecture: Define which tasks should use agents, deterministic logic, integrations or human review; avoid unnecessary automation and complexity.",
-    "label": "Workflowarchitecture:"
-   },
-   {
-    "p": "Control design: Establish permitted actions, approval boundaries, evidence requirements, recovery paths and the deployment constraints appropriate to the workflow.",
-    "label": "Controldesign:"
-   },
-   {
-    "p": "Implementation blueprint: Translate the design into component responsibilities, information flows, integration requirements and acceptance scenarios.",
-    "label": "Implementationblueprint:"
-   },
-   {
-    "h": "A typical engagement"
-   },
-   {
-    "p": "Begin with business and technology stakeholders. Review representative examples and system constraints. Map the target journey, including exceptions and human handoffs. Agree the architecture and validation plan before committing to a build.",
-    "label": ""
-   },
-   {
-    "h": "What the engagement can deliver"
-   },
-   {
-    "p": "A current- and target-state workflow, solution architecture, responsibilities and decision map, integration inventory, risk and governance requirements, and a prioritized pilot or implementation plan. Deliverables depend on the agreed scope.",
-    "label": ""
-   },
-   {
-    "h": "Where it fits"
-   },
-   {
-    "p": "Whether the starting point is a Nuroen reference architecture or a unique enterprise process, the resulting design should reflect your policies, technology estate and operating model.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request an architecture consultation",
-   "Explore Getting started"
-  ],
-  "rel": [
-   "Getting started",
-   "Multi-agent system design",
-   "POC to production"
-  ]
- },
- {
-  "url": "/consulting/multi-agent-system-design",
-  "title": "Multi-agent system design",
-  "head": "Design coordinated agent systems with clear responsibilities",
-  "blocks": [
-   {
-    "p": "Complex enterprise workflows may require multiple specialized agents, rule-based components, system integrations and human decision-makers. Nuroen's multi-agent system design consulting helps determine how those components should work together, without introducing complexity for its own sake.",
-    "label": ""
-   },
-   {
-    "h": "Design the system, not just the agents"
-   },
-   {
-    "p": "Role decomposition: Decide when one agent is sufficient and when specialized responsibilities provide a meaningful separation of expertise, permissions or processing.",
-    "label": "Roledecomposition:"
-   },
-   {
-    "p": "Coordination model: Define the orchestrator's role, dependencies, shared case context, input/output contracts and handoff conditions.",
-    "label": "Coordinationmodel:"
-   },
-   {
-    "p": "Decision boundaries: Establish where deterministic rules, agent reasoning and human authority apply.",
-    "label": "Decisionboundaries:"
-   },
-   {
-    "p": "Reliability and recovery: Design for missing information, conflicting evidence, integration errors, approval decisions and ambiguous action outcomes.",
-    "label": "Reliabilityandrecovery:"
-   },
-   {
-    "h": "Illustrative architecture"
-   },
-   {
-    "p": "Coordinator → evidence retrieval and validation components → specialist assessment → evidence reconciliation → authorized review or permitted action. Each component has an explicit responsibility, expected output and permitted tools.",
-    "label": ""
-   },
-   {
-    "h": "What the engagement can deliver"
-   },
-   {
-    "p": "A multi-agent blueprint, workflow graph, per-agent responsibility and tool map, data contracts, governance and exception matrix, and an evaluation plan covering successful and adverse scenarios.",
-    "label": ""
-   },
-   {
-    "h": "Prepare the design for execution"
-   },
-   {
-    "p": "Assess what the selected Nuroen version and integrations support. Where native capabilities do not meet a requirement, identify the external service or custom component rather than assuming behavior.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a multi-agent architecture",
-   "Explore Orchestration"
-  ],
-  "rel": [
-   "Orchestration",
-   "Runtime Governance",
-   "Solution architecture & workflow design"
-  ]
- },
- {
-  "url": "/consulting/enterprise-integration",
-  "title": "Enterprise integration",
-  "head": "Make new intelligence work with your existing systems",
-  "blocks": [
-   {
-    "p": "Enterprise AI must fit into the technology and operating environment that already exists. Nuroen's enterprise integration consulting helps translate integration requirements into controlled, testable connections between agent workflows and enterprise systems.",
-    "label": ""
-   },
-   {
-    "h": "Design around the real system interfaces"
-   },
-   {
-    "p": "Discovery: Identify systems of record, available APIs, event mechanisms, data sources and business operations required by the workflow.",
-    "label": "Discovery:"
-   },
-   {
-    "p": "Authentication and authority: Establish service identities, credentials, scopes, access approval and segregation of duties.",
-    "label": "Authenticationandauthority:"
-   },
-   {
-    "p": "Data and action contracts: Define validated inputs and outputs, field mappings, read/write permissions, error states and evidence required for each operation.",
-    "label": "Dataandactioncontracts:"
-   },
-   {
-    "p": "Integration engineering: Configure supported connectors or develop scoped custom interfaces when needed and agreed.",
-    "label": "Integrationengineering:"
-   },
-   {
-    "h": "From integration to validated workflow"
-   },
-   {
-    "p": "Verify the interface and permissions → test read-only calls with representative data → validate failure handling → enable narrowly scoped approved writes → verify updates and operational handoff.",
-    "label": ""
-   },
-   {
-    "h": "What the engagement can deliver"
-   },
-   {
-    "p": "An integration inventory, feasibility and gap assessment, interface and security design, configured or custom integrations as agreed, test evidence and operational guidance.",
-    "label": ""
-   },
-   {
-    "h": "Integration without unnecessary replacement"
-   },
-   {
-    "p": "Retain authoritative business records in the appropriate existing systems. Agent workflows should coordinate approved actions around them, rather than creating unmanaged copies of operational data or bypassing application controls.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request an integration assessment",
-   "Explore Integrations"
-  ],
-  "rel": [
-   "Integrations",
-   "Trust & Security",
-   "Deployment & rollout"
-  ]
- },
- {
-  "url": "/consulting/poc-to-production",
-  "title": "POC to production",
-  "head": "Move beyond the demonstration",
-  "blocks": [
-   {
-    "p": "A compelling demonstration is not the same as a dependable operational system. Nuroen's POC-to-production consulting helps enterprises move from a promising concept to a validated implementation with defined controls, test evidence and operational ownership.",
-    "label": ""
-   },
-   {
-    "h": "What we validate at each stage"
-   },
-   {
-    "p": "Proof of concept: Test whether the proposed workflow addresses the business problem using representative scenarios and agreed success criteria.",
-    "label": "Proofofconcept:"
-   },
-   {
-    "p": "Proof of technology: Validate the critical technical assumptions: integration permissions, model behavior, deployment fit, controls and measurable limits.",
-    "label": "Proofoftechnology:"
-   },
-   {
-    "p": "Production readiness: Assess security requirements, exception paths, human review, run evidence, recovery and operational support. Resolve gaps before enabling consequential actions.",
-    "label": "Productionreadiness:"
-   },
-   {
-    "p": "Controlled rollout: Introduce the workflow to a bounded population or scope, monitor agreed metrics and expand only after acceptance.",
-    "label": "Controlledrollout:"
-   },
-   {
-    "h": "Beyond the happy path"
-   },
-   {
-    "p": "Test incomplete and conflicting data, unexpected inputs, unauthorized operations, missing approvals, integration failures, duplicated requests and the recovery of partially completed work. Include criteria for when to stop, escalate, revert or request human assistance.",
-    "label": ""
-   },
-   {
-    "h": "What the engagement can deliver"
-   },
-   {
-    "p": "A validation plan, pilot implementation scoped to agreed requirements, test results, production-readiness checklist, unresolved risk register and rollout recommendations.",
-    "label": ""
-   },
-   {
-    "h": "Define success before development"
-   },
-   {
-    "p": "Agree baseline metrics, acceptance thresholds and the decision owner. Production readiness is established through evidence, not the number of agents created.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Plan a route to production",
-   "Explore Getting started"
-  ],
-  "rel": [
-   "Getting started",
-   "Deployment & rollout",
-   "Runtime Governance"
-  ]
- },
- {
-  "url": "/consulting/deployment-and-rollout",
-  "title": "Deployment & rollout",
-  "head": "Introduce agentic systems into enterprise operations responsibly",
-  "blocks": [
-   {
-    "p": "Deploying an agent is a technical step; operationalizing it requires the right environment, ownership, controls and support model. Nuroen's deployment and rollout consulting helps teams plan how a validated workflow should enter and remain within enterprise operations.",
-    "label": ""
-   },
-   {
-    "h": "Prepare the operating environment"
-   },
-   {
-    "p": "Architecture fit: Assess hosting, model placement, data flows, network dependencies, access requirements and workload characteristics.",
-    "label": "Architecturefit:"
-   },
-   {
-    "p": "Operational readiness: Define roles, runbooks, escalation channels, monitoring, change management and recovery responsibilities.",
-    "label": "Operationalreadiness:"
-   },
-   {
-    "p": "Release planning: Establish environment-specific configuration, release acceptance criteria, controlled rollout stages and rollback or pause procedures.",
-    "label": "Releaseplanning:"
-   },
-   {
-    "p": "Team enablement: Equip administrators, operators and process owners with the guidance needed to review workflow behavior and manage exceptions.",
-    "label": "Teamenablement:"
-   },
-   {
-    "h": "A staged rollout"
-   },
-   {
-    "p": "Validate in a representative environment → run in a limited or approval-gated scope → review metrics and failures with owners → expand according to agreed criteria → maintain and review the system over time.",
-    "label": ""
-   },
-   {
-    "h": "What the engagement can deliver"
-   },
-   {
-    "p": "Deployment architecture, configuration and rollout plan, operating and support responsibilities, acceptance checklist, handover materials and agreed implementation support.",
-    "label": ""
-   },
-   {
-    "h": "Sovereignty and operations go together"
-   },
-   {
-    "p": "A self-hosted or restricted environment still needs a plan for dependencies, upgrades, model updates, monitoring and support. The deployment must fit the organization's risk and infrastructure model.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Request a rollout assessment",
-   "Explore Deploy & Sovereignty"
-  ],
-  "rel": [
-   "Deploy & Sovereignty",
-   "Trust & Security",
-   "POC to production"
-  ]
- },
- {
-  "url": "/consulting/strategic-product-development",
-  "title": "Strategic Product Development",
-  "head": "Turn ambitious technology ideas into differentiated products.",
-  "blocks": [
-   {
-    "p": "Some organizations need more than a configured workflow or a platform implementation. They seek to create new technology products where intelligence, specialized capabilities and complex business requirements converge.",
-    "label": ""
-   },
-   {
-    "p": "Nuroen selectively collaborates with organizations to conceptualize, architect, validate and develop such products, drawing on its AI platform, architectural capabilities and technology expertise.",
-    "label": ""
-   },
-   {
-    "h": "Where we can engage"
-   },
-   {
-    "p": "AI-native products: Develop products where reasoning, knowledge retrieval, agent orchestration and governance are integral to the product experience.",
-    "label": "AI-nativeproducts:"
-   },
-   {
-    "p": "Specialized technology platforms: Translate complex domain and technical requirements into differentiated platforms and intelligent operational environments.",
-    "label": "Specializedtechnologyplatforms:"
-   },
-   {
-    "p": "Developer tools and studios: Create intelligent interfaces, execution frameworks and specialized environments that enable professionals to interact with complex systems.",
-    "label": "Developertoolsandstudios:"
-   },
-   {
-    "p": "Research-to-product transformation: Evaluate how emerging technologies and research concepts can evolve into viable, testable and maintainable technology products.",
-    "label": "Research-to-producttransformation:"
-   },
-   {
-    "h": "How we approach the engagement"
-   },
-   {
-    "p": "Define the product vision → Identify technology and platform alignment → Evaluate technical feasibility → Design the architecture and experience → Validate critical assumptions → Develop against agreed milestones and acceptance criteria.",
-    "label": ""
-   },
-   {
-    "h": "Strategic and selective by design"
-   },
-   {
-    "p": "Our focus is on product opportunities where Nuroen's technology, intellectual capabilities and platform ecosystem can create meaningful differentiation.",
-    "label": ""
-   },
-   {
-    "p": "We prioritize strategic collaborations where our capabilities contribute directly to the product's value proposition, rather than undertaking general-purpose software development or outsourced delivery.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss a Strategic Product Opportunity",
-   "Explore Engagement Models"
-  ],
-  "rel": [
-   "Solution architecture & workflow design",
-   "POC to production",
-   "Engagement models"
-  ]
- },
- {
-  "url": "/consulting/engagement-models",
-  "title": "Engagement models",
-  "head": "Choose how you want to work with Nuroen",
-  "blocks": [
-   {
-    "p": "Every enterprise has a different combination of domain expertise, engineering resources, governance requirements and delivery expectations. Nuroen offers three consulting engagement models, designed around what your team needs and how much implementation ownership you want to retain.",
-    "label": ""
-   },
-   {
-    "h": "Advisory"
-   },
-   {
-    "p": "For teams with their own delivery capability that need architecture, technical guidance or an independent design review. Nuroen can help assess feasibility, shape the workflow and governance approach, evaluate integrations and define the pilot or acceptance plan. Your team retains implementation ownership.",
-    "label": ""
-   },
-   {
-    "h": "Co-build"
-   },
-   {
-    "p": "For teams that want to combine their domain knowledge and internal engineering resources with Nuroen's platform and solution expertise. Agree the responsibilities, shared development process, validation criteria and handover approach. Both teams contribute according to the engagement scope.",
-    "label": ""
-   },
-   {
-    "h": "Delivered"
-   },
-   {
-    "p": "For organizations seeking a tailored solution engineered against agreed requirements. Nuroen can lead the scoped design, implementation and validation work, coordinating with enterprise stakeholders and approved systems. Deployment, operations and support responsibilities are defined in the engagement.",
-    "label": ""
-   },
-   {
-    "h": "Prefer to build independently?"
-   },
-   {
-    "p": "Agent OS and available solution accelerators give teams a separate self-build path. Consulting is optional and can be introduced where architecture, integration or deployment expertise is needed.",
-    "label": ""
-   },
-   {
-    "h": "Choose the right model"
-   },
-   {
-    "p": "Start with a discussion of the workflow, internal capabilities, technical environment, desired outcomes, delivery ownership and constraints. Define the scope, deliverables and acceptance criteria together.",
-    "label": ""
-   }
-  ],
-  "cta": [
-   "Discuss an engagement",
-   "Explore Agent OS"
-  ],
-  "rel": [
-   "Getting started",
-   "Solution architecture & workflow design",
-   "Strategic Product Development"
-  ]
- }
+    {
+        "url": "/",
+        "title": "What is Nuroen AI?",
+        "head": "Enterprise challenges Governed intelligence Real business outcomes",
+        "blocks": [
+            {
+                "p": "Nuroen AI is an enterprise technology company that brings technology, industry expertise and solution engineering together as one integrated system for solving real business problems.",
+                "label": ""
+            },
+            {
+                "p": "With our governed AI platform as the foundation, we work with enterprises to understand how their business operates, identify where intelligence can create value, and translate those opportunities into governed solutions that deliver real business value.",
+                "label": ""
+            },
+            {
+                "h": "Three capabilities One enterprise offering"
+            },
+            {
+                "p": "Platform — The technology foundation. Nuroen Agent OS and associated capabilities enable enterprises to build, orchestrate, govern, deploy and operate intelligent systems on their terms.",
+                "label": "Platform—"
+            },
+            {
+                "p": "Solutions — The business and domain layer. Industry and cross-industry solution architectures translate platform capabilities into complete business lifecycles, from lending and insurance operations to service delivery, manufacturing and supply chains.",
+                "label": "Solutions—"
+            },
+            {
+                "p": "Consulting — The engagement and delivery layer. Nuroen works with enterprise teams to assess challenges, design the right architecture, connect systems, validate critical workflows and prepare tailored solutions for deployment.",
+                "label": "Consulting—"
+            },
+            {
+                "h": "From a business problem to an operational outcome"
+            },
+            {
+                "p": "Understand the challenge → design the solution → build and integrate → govern and validate → deploy and measure outcomes.",
+                "label": ""
+            },
+            {
+                "p": "Whether an enterprise builds independently on the platform, co-builds with Nuroen or engages Nuroen for a delivered solution, the starting point remains the same: the business problem, not the technology. The approach is adapted to the enterprise’s systems, policies, people and decision-making authority.",
+                "label": ""
+            },
+            {
+                "h": "Our commitment"
+            },
+            {
+                "p": "Make enterprise intelligence usable, accountable and effective in the real world, with the enterprise retaining meaningful control of its data, systems and decisions. Success is measured by the quality, reliability and business impact of the work completed, not simply the number of agents created.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss your enterprise challenge"
+        ],
+        "rel": [
+            "Explore Solutions",
+            "Explore Platform",
+            "Explore Consulting"
+        ]
+    },
+    {
+        "url": "/platform/agent-os",
+        "title": "Nuroen Agent OS",
+        "head": "Build, govern and operate enterprise AI agents",
+        "blocks": [
+            {
+                "p": "Nuroen Agent OS is the enterprise foundation for turning AI capabilities into controlled business execution. Design agents around real tasks, connect them to enterprise knowledge and systems, coordinate their actions and introduce governance before they enter operational workflows.",
+                "label": ""
+            },
+            {
+                "h": "From individual agents to enterprise systems"
+            },
+            {
+                "p": "Build: Define an agent’s responsibility, instructions, knowledge, skills and permitted tools. Use visual workflows to turn a business requirement into an executable design.",
+                "label": "Build:"
+            },
+            {
+                "p": "Orchestrate: Coordinate specialist agents, business rules and human reviewers around a common objective, rather than creating isolated assistants.",
+                "label": "Orchestrate:"
+            },
+            {
+                "p": "Govern: Configure scope, confidence handling, policy, approval and execution budgets. Keep decision authority aligned with enterprise requirements.",
+                "label": "Govern:"
+            },
+            {
+                "p": "Operate: Inspect runs, investigate failures and review execution evidence as agents progress from testing to deployment.",
+                "label": "Operate:"
+            },
+            {
+                "h": "Designed for how enterprises work"
+            },
+            {
+                "p": "Start with a single controlled use case, then extend it across related workflows. Connect to existing applications through supported integrations and choose an appropriate deployment architecture for your data and infrastructure requirements.",
+                "label": ""
+            },
+            {
+                "h": "What can I build with Agent OS?"
+            },
+            {
+                "p": "Banking & payments: Intelligent lending and credit lifecycles, from origination and underwriting to servicing and collections; card issuance, disputes and settlement operations.",
+                "label": "Banking&payments:"
+            },
+            {
+                "p": "Insurance: Underwriting and risk assessment, policy servicing, claims adjudication support and recovery.",
+                "label": "Insurance:"
+            },
+            {
+                "p": "Healthcare: Coordinated clinic and patient-service operations, diagnostic and discharge coordination, claims, TPA and revenue integrity.",
+                "label": "Healthcare:"
+            },
+            {
+                "p": "Manufacturing: Engineering-to-order workflows, C-parts replenishment, assembly quality and end-to-end lot traceability.",
+                "label": "Manufacturing:"
+            },
+            {
+                "p": "Across industries: IT and infrastructure operations, business process orchestration, document intelligence, customer service, risk and compliance, and supply chain and procurement.",
+                "label": "Acrossindustries:"
+            },
+            {
+                "p": "Each solution can coordinate multiple agents, deterministic rules, enterprise systems and authorized human decision-makers across a complete business lifecycle.",
+                "label": ""
+            },
+            {
+                "h": "Take the next step"
+            },
+            {
+                "p": "Bring your own workflow, or start from a Nuroen reference architecture.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request a platform demo",
+            "Explore Builder & Studio"
+        ],
+        "rel": [
+            "Builder & Studio",
+            "Orchestration",
+            "Runtime Governance",
+            "Deploy & Sovereignty"
+        ]
+    },
+    {
+        "url": "/platform/ops-workbench",
+        "title": "Ops Workbench",
+        "head": "A unified workbench for enterprise operations",
+        "blocks": [
+            {
+                "p": "Move from fragmented operational signals to coordinated investigation, decisions and actions. Ops Workbench is Nuroen's operational intelligence product direction, designed to bring context, governed agent workflows and operational teams into the same working environment.",
+                "label": ""
+            },
+            {
+                "h": "Bring operational context together"
+            },
+            {
+                "p": "Understand: Enrich alerts, incidents and exceptions with relevant system records, runbooks, recent changes and operational history.",
+                "label": "Understand:"
+            },
+            {
+                "p": "Investigate: Assemble evidence, identify gaps and organize competing hypotheses so teams can assess what requires attention.",
+                "label": "Investigate:"
+            },
+            {
+                "p": "Coordinate: Route work to the appropriate operational owner, specialist agent or human reviewer.",
+                "label": "Coordinate:"
+            },
+            {
+                "p": "Act with control: Prepare recommended actions or invoke approved operations where integrations and execution policies allow.",
+                "label": "Actwithcontrol:"
+            },
+            {
+                "h": "Where it fits"
+            },
+            {
+                "p": "An IT operations team might begin with incident triage: a signal is enriched with monitoring data and ticket history, a relevant runbook is retrieved, and a human receives an evidence-backed recommendation. An approved update can then be verified against the source system.",
+                "label": ""
+            },
+            {
+                "h": "Built for operational accountability"
+            },
+            {
+                "p": "The objective is not another monitoring dashboard. It is an operational workspace in which the signal, investigation, action and evidence can be connected. Existing monitoring, IT service management and collaboration tools remain systems of record.",
+                "label": ""
+            },
+            {
+                "h": "Is Ops Workbench available?"
+            },
+            {
+                "p": "Ops Workbench is in early access. Discuss your operational environment with Nuroen to assess scope and participation.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request early access",
+            "Explore IT & Infrastructure Operations"
+        ],
+        "rel": [
+            "IT & Infrastructure Operations",
+            "Integrations",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/platform/icarus",
+        "title": "ICARUS",
+        "head": "A native enterprise AI model, built for execution",
+        "blocks": [
+            {
+                "p": "ICARUS is Nuroen's native enterprise AI model, designed for enterprise reasoning, structured workflows and governed action rather than general-purpose conversation alone. Its role is to understand what an enterprise needs to accomplish and produce usable outputs that Agent OS can validate, orchestrate and govern.",
+                "label": ""
+            },
+            {
+                "h": "How ICARUS is built"
+            },
+            {
+                "p": "ICARUS is designed around a Qwen3 32B-class open-weight foundation, with enterprise-focused adaptation and deployment on enterprise-controlled infrastructure. Its training design emphasizes curated domain instruction data and validated synthetic scenarios, using schema, execution and evidence-grounding checks where applicable.",
+                "label": ""
+            },
+            {
+                "p": "The objective is a focused enterprise model that can operate alongside the customer's knowledge, deterministic logic, approved tools and specialized models.",
+                "label": ""
+            },
+            {
+                "h": "Where ICARUS is designed to excel"
+            },
+            {
+                "p": "Intent to structured execution: Interpret natural-language business requirements and help generate schema-bound workflow specifications, rather than treating free-form text as executable logic.",
+                "label": "Intenttostructuredexecution:"
+            },
+            {
+                "p": "Enterprise task reasoning: Work with structured records, documents, process rules, tool-call inputs and evidence from permitted sources. Intended evaluation areas include finance, analytics, IT operations, service and other enterprise functions.",
+                "label": "Enterprisetaskreasoning:"
+            },
+            {
+                "p": "Grounded, usable outputs: Produce information that can be checked against defined schemas, business evidence and downstream action contracts.",
+                "label": "Grounded,usableoutputs:"
+            },
+            {
+                "h": "Model intelligence, orchestration and governance"
+            },
+            {
+                "p": "ICARUS provides the native model option; Nuroen's associated intelligent agent layer supports task-aware model selection based on capability, data residency, policy and budget. Inference can be placed within the enterprise's approved environment; external or customer-provided models may be used where policy permits. Agent OS validates workflows and independently governs tool actions, approvals and execution.",
+                "label": ""
+            },
+            {
+                "h": "Evaluate against your enterprise's work"
+            },
+            {
+                "p": "Test representative workflows for structured-output validity, task completion, grounding, tool-use correctness, latency and deployment cost.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss ICARUS",
+            "Explore Agent OS"
+        ],
+        "rel": [
+            "Icarus Voice",
+            "Deploy & Sovereignty",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/platform/icarus-voice",
+        "title": "Icarus Voice",
+        "head": "Turn conversations into governed enterprise workflows",
+        "blocks": [
+            {
+                "p": "Voice should be more than a conversational interface. Icarus Voice is designed to connect spoken interactions with enterprise workflows, information and controlled follow-up actions, so a conversation can become a structured part of a business process.",
+                "label": ""
+            },
+            {
+                "h": "From conversation to execution"
+            },
+            {
+                "p": "Listen and understand: Capture the user's request and relevant details through speech, using the configured voice and language capabilities.",
+                "label": "Listenandunderstand:"
+            },
+            {
+                "p": "Clarify and validate: Identify missing information, ask follow-up questions and validate captured fields against configured requirements.",
+                "label": "Clarifyandvalidate:"
+            },
+            {
+                "p": "Connect to workflows: Pass structured information into an agent or business workflow for retrieval, checks, recommendations and permitted actions.",
+                "label": "Connecttoworkflows:"
+            },
+            {
+                "p": "Handover and follow up: Route exceptions and sensitive decisions to the appropriate human team and maintain a record of the interaction where configured.",
+                "label": "Handoverandfollowup:"
+            },
+            {
+                "h": "Where voice creates value"
+            },
+            {
+                "p": "A lending workflow can collect an applicant's initial information, identify missing documentation and prepare a case for review. A service operation can capture a request, retrieve relevant guidance and prepare an escalation. Neither example requires the voice agent to make unrestricted decisions.",
+                "label": ""
+            },
+            {
+                "h": "Voice with enterprise control"
+            },
+            {
+                "p": "Design consent, identity verification, data minimization, recording, retention, escalation and action permissions around the use case. Validate telephony, model and language compatibility before rollout.",
+                "label": ""
+            },
+            {
+                "h": "Start with a real conversation"
+            },
+            {
+                "p": "Select one customer or employee journey and assess how voice can connect to the systems behind it.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request a voice demo",
+            "Explore Banking & Payments"
+        ],
+        "rel": [
+            "Agent OS",
+            "Banking & Payments",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/platform/builder-and-studio",
+        "title": "Builder & Studio",
+        "head": "Design agents around the way work actually happens",
+        "blocks": [
+            {
+                "p": "Turn enterprise requirements into defined agents and workflows. Nuroen's Builder & Studio brings agent configuration, workflow design and testing into the development lifecycle, helping business and technical teams move from an idea to an implementation that can be reviewed and operated.",
+                "label": ""
+            },
+            {
+                "h": "Define intelligence, not just prompts"
+            },
+            {
+                "p": "Agent design: Specify the role, instructions, expected outputs, knowledge sources, skills and available tools.",
+                "label": "Agentdesign:"
+            },
+            {
+                "p": "Workflow design: Map dependencies, decisions, exceptions, review checkpoints and integration steps using a visual or structured workflow.",
+                "label": "Workflowdesign:"
+            },
+            {
+                "p": "Reusable development: Start from an available template or reference blueprint, then adapt its logic to the organization's policies and systems.",
+                "label": "Reusabledevelopment:"
+            },
+            {
+                "p": "Test and iterate: Use representative data and scenarios to evaluate agent responses, tool behavior, missing information and exception paths before release.",
+                "label": "Testanditerate:"
+            },
+            {
+                "h": "From builder to operational workflow"
+            },
+            {
+                "p": "Define the outcome → choose the agent and workflow structure → connect verified knowledge and tools → establish controls → test and prepare for deployment.",
+                "label": ""
+            },
+            {
+                "p": "A simple task may require just one agent; a complex process may need a workflow coordinating several specialized roles. The design should match the actual complexity of the task.",
+                "label": ""
+            },
+            {
+                "h": "Who can use Builder & Studio?"
+            },
+            {
+                "p": "Business teams can define process requirements and acceptance criteria. Technical teams can configure integrations, evaluate behavior and review deployment readiness within their authorized roles.",
+                "label": ""
+            },
+            {
+                "h": "Move from an idea to a tested workflow"
+            },
+            {
+                "p": "Bring a process you want to improve and explore how it can be designed on Agent OS.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request a builder walkthrough",
+            "Explore Orchestration"
+        ],
+        "rel": [
+            "Agent OS",
+            "Orchestration",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/platform/orchestration",
+        "title": "Orchestration",
+        "head": "Coordinate agents, systems and people around one business outcome",
+        "blocks": [
+            {
+                "p": "Enterprise work rarely ends with a single answer. Nuroen orchestration is intended to coordinate agent tasks, business rules, system integrations and human review as parts of a coherent workflow, with clear responsibilities and decision boundaries.",
+                "label": ""
+            },
+            {
+                "h": "Design the flow of work"
+            },
+            {
+                "p": "Task coordination: Define which agent or component performs each task and what information it requires.",
+                "label": "Taskcoordination:"
+            },
+            {
+                "p": "Dependency and handoff: Organize sequential steps and conditional branches; pass structured results between responsibilities.",
+                "label": "Dependencyandhandoff:"
+            },
+            {
+                "p": "Shared business context: Design an appropriate case or transaction record so participating components work against the same relevant information.",
+                "label": "Sharedbusinesscontext:"
+            },
+            {
+                "p": "Exception handling: Route missing information, conflicting evidence, permission failures and human decisions to defined recovery or escalation paths.",
+                "label": "Exceptionhandling:"
+            },
+            {
+                "h": "Example: a lending workflow"
+            },
+            {
+                "p": "An intake component collects information. A document component checks completeness. A policy component retrieves relevant criteria. A coordinator reconciles those findings and prepares the case for a credit officer. The workflow may request additional information or proceed to the next authorized stage.",
+                "label": ""
+            },
+            {
+                "h": "What makes multi-agent orchestration different?"
+            },
+            {
+                "p": "An agent is a component with a defined responsibility. An orchestrated system coordinates those components to deliver a business outcome. Deterministic rules, integrations and reviewers can participate without requiring every step to use an LLM.",
+                "label": ""
+            },
+            {
+                "h": "Design for reliability"
+            },
+            {
+                "p": "Define input/output contracts, correlation identifiers, permitted actions, verification after changes and recovery ownership. Evaluate runtime behavior before relying on automatic retries, persistent state or parallel execution.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a multi-agent workflow",
+            "Explore Runtime Governance"
+        ],
+        "rel": [
+            "Builder & Studio",
+            "Multi-agent system design",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/platform/runtime-governance",
+        "title": "Runtime Governance",
+        "head": "Governance is not complete until it controls the action",
+        "blocks": [
+            {
+                "p": "Enterprise policies, approved agent designs and audit trails are essential, but not sufficient. Runtime governance applies those boundaries to actual data, uncertainty, tool requests and changing conditions while work is underway.",
+                "label": ""
+            },
+            {
+                "h": "Governance at multiple levels"
+            },
+            {
+                "p": "Enterprise governance: Define data access, model residency, risk, authority, spending and audit policies.",
+                "label": "Enterprisegovernance:"
+            },
+            {
+                "p": "Design-time governance: Configure agent roles, permissions, tools, escalation paths and approval authority.",
+                "label": "Design-timegovernance:"
+            },
+            {
+                "p": "Runtime governance: Evaluate each proposed action against actual context, execution identity and current policy. Design approval is not blanket action authorization.",
+                "label": "Runtimegovernance:"
+            },
+            {
+                "p": "Post-execution governance: Retain decisions, approvals, actions and verified outcomes for review.",
+                "label": "Post-executiongovernance:"
+            },
+            {
+                "h": "The runtime control path"
+            },
+            {
+                "p": "Scope / grounding: Is the request within mandate and supported by permitted knowledge?",
+                "label": "Scope/grounding:"
+            },
+            {
+                "p": "Confidence: Is the evidence sufficiently reliable to proceed?",
+                "label": "Confidence:"
+            },
+            {
+                "p": "Policy: Is the exact proposed action permitted?",
+                "label": "Policy:"
+            },
+            {
+                "p": "Human approval: Does an authorized person need to intervene?",
+                "label": "Humanapproval:"
+            },
+            {
+                "p": "Budget: Is the next operation within its resource envelope?",
+                "label": "Budget:"
+            },
+            {
+                "p": "Audit: Capture evidence across the run.",
+                "label": "Audit:"
+            },
+            {
+                "h": "Governance in practice: governed credit origination"
+            },
+            {
+                "p": "A bank sets eligibility, data access and credit-officer authority. At design time, voice, verification and credit-assessment agents receive bounded responsibilities; none can independently approve a loan.",
+                "label": ""
+            },
+            {
+                "p": "An applicant's declared income conflicts with the supporting evidence. Runtime checks prevent an unsupported eligibility result or unauthorized record update. The workflow routes the exception to the officer and requests missing evidence through an approved channel. Permitted work can proceed; the restricted action awaits resolution. When evidence returns, recheck the current rules, permissions and required approval before advancing. The officer owns the credit decision; audit evidence records the exception, decision and outcome.",
+                "label": ""
+            },
+            {
+                "h": "Set autonomy by risk, not by model ability"
+            },
+            {
+                "p": "Higher autonomy does not override permission, risk, approval or budget boundaries.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss your governance requirements",
+            "Explore Trust & Security"
+        ],
+        "rel": [
+            "Orchestration",
+            "Trust & Security",
+            "Banking & Payments"
+        ]
+    },
+    {
+        "url": "/platform/integrations",
+        "title": "Integrations",
+        "head": "Connect agentic intelligence to the systems you already run",
+        "blocks": [
+            {
+                "p": "Enterprise value emerges when agents can work with relevant information and approved operational capabilities. Nuroen's integration approach connects agent workflows with existing business applications, data sources, knowledge repositories and operational tools.",
+                "label": ""
+            },
+            {
+                "h": "Integration across the enterprise"
+            },
+            {
+                "p": "Business applications: Work with CRM, service management, finance and business platforms through verified interfaces.",
+                "label": "Businessapplications:"
+            },
+            {
+                "p": "Knowledge and documents: Retrieve relevant policies, procedures and records from authorized repositories.",
+                "label": "Knowledgeanddocuments:"
+            },
+            {
+                "p": "Data platforms: Query approved databases, analytics environments and operational sources within bounded access.",
+                "label": "Dataplatforms:"
+            },
+            {
+                "p": "Operational systems: Coordinate with monitoring, ticketing, collaboration and specialist enterprise tools.",
+                "label": "Operationalsystems:"
+            },
+            {
+                "h": "Integrate with explicit permissions"
+            },
+            {
+                "p": "Each connection should define its execution identity, available read/write actions, credential handling, data scope and applicable approval requirements. Having a connection does not automatically authorize every operation.",
+                "label": ""
+            },
+            {
+                "h": "When a standard connector is not enough"
+            },
+            {
+                "p": "Assess the target API, authentication method, data mapping, error handling and contract requirements. Custom integration work can be undertaken where the interface and engagement scope support it.",
+                "label": ""
+            },
+            {
+                "h": "Example integration journey"
+            },
+            {
+                "p": "Retrieve an authorized incident record → enrich it from monitoring and documentation → produce a recommendation → obtain approval for an eligible update → verify the record in its system of record.",
+                "label": ""
+            },
+            {
+                "h": "Start with your technology environment"
+            },
+            {
+                "p": "Share the systems you need to connect and the actions you need to perform. We can assess the applicable integration path.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss your integration requirements",
+            "Explore Enterprise integration"
+        ],
+        "rel": [
+            "Agent OS",
+            "Enterprise integration",
+            "Trust & Security"
+        ]
+    },
+    {
+        "url": "/platform/deploy-and-sovereignty",
+        "title": "Deploy & Sovereignty",
+        "head": "Deploy AI where your enterprise needs control",
+        "blocks": [
+            {
+                "p": "AI adoption should not force enterprises into a single hosting, model or data architecture. Nuroen's deployment approach is designed to support different operating environments and align agent execution with infrastructure, data residency and sovereignty requirements.",
+                "label": ""
+            },
+            {
+                "h": "Choose the deployment architecture"
+            },
+            {
+                "p": "Managed SaaS: Assess a managed environment for organizations that prefer hosted platform operations.",
+                "label": "ManagedSaaS:"
+            },
+            {
+                "p": "Dedicated environments: Evaluate isolated infrastructure and configuration requirements for enterprise workloads.",
+                "label": "Dedicatedenvironments:"
+            },
+            {
+                "p": "Self-hosted deployment: Assess operation within enterprise-controlled infrastructure where data locality and operational control are important.",
+                "label": "Self-hosteddeployment:"
+            },
+            {
+                "p": "Restricted or air-gapped environments: Evaluate disconnected dependencies, local models, software distribution and operational maintenance as part of the deployment design.",
+                "label": "Restrictedorair-gappedenvironments:"
+            },
+            {
+                "h": "Model and data sovereignty"
+            },
+            {
+                "p": "Map where models run, where documents and logs are stored, which systems an agent can access, and what information may leave the environment. Hosting location alone does not establish sovereignty: identities, data flows, model endpoints and support processes must be understood.",
+                "label": ""
+            },
+            {
+                "h": "Architecture before implementation"
+            },
+            {
+                "p": "Define workload and data classes → select model and infrastructure options → map dependency and egress requirements → validate controls and performance → agree an operating and upgrade model.",
+                "label": ""
+            },
+            {
+                "h": "Which model is right for you?"
+            },
+            {
+                "p": "The right deployment depends on workload sensitivity, infrastructure readiness, desired operating responsibility, integration connectivity and applicable obligations.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request an architecture consultation",
+            "Explore Trust & Security"
+        ],
+        "rel": [
+            "ICARUS",
+            "Trust & Security",
+            "Deployment & rollout"
+        ]
+    },
+    {
+        "url": "/platform/trust-and-security",
+        "title": "Trust & Security",
+        "head": "Trust must be designed into the execution lifecycle",
+        "blocks": [
+            {
+                "p": "Enterprise AI requires more than model quality. It requires clear access boundaries, controlled actions, visibility into decisions and an architecture that respects the sensitivity of business information. Nuroen's approach connects security and governance to the way agents are built and operated.",
+                "label": ""
+            },
+            {
+                "h": "Security across the lifecycle"
+            },
+            {
+                "p": "Identity and access: Align users, agent identities and service connections with authorized responsibilities.",
+                "label": "Identityandaccess:"
+            },
+            {
+                "p": "Data protection: Define accessible information, retrieval scope, model endpoints, sensitive-data handling and permitted egress.",
+                "label": "Dataprotection:"
+            },
+            {
+                "p": "Action control: Separate the ability to recommend an action from the permission to execute it; apply policy and approvals as required.",
+                "label": "Actioncontrol:"
+            },
+            {
+                "p": "Execution evidence: Maintain appropriate records of runs, decisions and authorized actions so teams can investigate and review behavior.",
+                "label": "Executionevidence:"
+            },
+            {
+                "h": "Design for untrusted inputs"
+            },
+            {
+                "p": "Treat retrieved documents, emails and tool outputs as data rather than instructions that can override an agent's authority. Test for prompt injection, missing permissions, incorrect recipients, stale evidence and unsafe tool requests before enabling operational use.",
+                "label": ""
+            },
+            {
+                "h": "Make trust assessable"
+            },
+            {
+                "p": "For each implementation, establish the deployment architecture, integration permissions, logging and retention requirements, escalation ownership, and the tests used to validate controls.",
+                "label": ""
+            },
+            {
+                "h": "Can Nuroen meet our security requirements?"
+            },
+            {
+                "p": "Security and compliance requirements depend on your environment, deployment, integrations and obligations. Discuss them during technical due diligence; confirm the applicable controls and evidence before adoption.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss enterprise security",
+            "Explore Deploy & Sovereignty"
+        ],
+        "rel": [
+            "Runtime Governance",
+            "Deploy & Sovereignty",
+            "Enterprise integration"
+        ]
+    },
+    {
+        "url": "/solutions/banking-and-payments",
+        "title": "Banking & Payments",
+        "head": "Governed intelligence across banking and payments lifecycles",
+        "blocks": [
+            {
+                "p": "Connect fragmented banking processes without replacing the systems and decision frameworks that underpin them. Nuroen's solution architectures coordinate intake, evidence gathering, policy checks, human decisions and controlled operational actions around a shared business case.",
+                "label": ""
+            },
+            {
+                "h": "Lending & credit"
+            },
+            {
+                "p": "Support the lifecycle from acquisition and origination through underwriting, servicing and collections. Collect application information, identify missing documents, retrieve authorized data, prepare credit-review evidence and route exceptions to the appropriate officer. Later stages can support servicing requests, repayment monitoring and collections case preparation. Credit decisions remain with authorized decision-makers under the bank's approved policy.",
+                "label": ""
+            },
+            {
+                "h": "Cards & payments"
+            },
+            {
+                "p": "Coordinate card issuance and servicing workflows, transaction or settlement exceptions, disputes and customer communication. Gather relevant records, reconcile discrepancies against approved rules, prepare evidence for investigation and route cases to the appropriate team. Payment execution and financial disposition require separately authorized controls.",
+                "label": ""
+            },
+            {
+                "h": "How the architecture works"
+            },
+            {
+                "p": "Intake → evidence and validation → policy evaluation → authorized reviewer or permitted action → case update and verification. Integrate with the bank's lending, core banking, payment, document and case-management systems through approved interfaces.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Application completeness, time to review-ready cases, exception resolution time, manual rework and evidence completeness.",
+                "label": ""
+            },
+            {
+                "h": "Tailored to your institution"
+            },
+            {
+                "p": "Start with a reference architecture, adapt the business rules and integrations, and test against representative cases. Explore a voice-assisted credit origination journey as a potential demonstration.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a banking workflow",
+            "Explore Icarus Voice"
+        ],
+        "rel": [
+            "Icarus Voice",
+            "Runtime Governance",
+            "Solution architecture & workflow design"
+        ]
+    },
+    {
+        "url": "/solutions/insurance",
+        "title": "Insurance",
+        "head": "Connected intelligence for underwriting and claims operations",
+        "blocks": [
+            {
+                "p": "Insurance operations depend on accurate information, timely review and consistent application of policy. Nuroen's reference architectures help insurers coordinate submission intake, evidence retrieval, policy checks, operational exceptions and human decisions across the insurance lifecycle.",
+                "label": ""
+            },
+            {
+                "h": "Underwriting"
+            },
+            {
+                "p": "Organize submissions, identify incomplete information, retrieve applicable underwriting guidance and supporting evidence, and prepare a structured review package. Specialize the workflow for the product line, risk appetite and approval hierarchy. Final underwriting decisions remain with authorized underwriters.",
+                "label": ""
+            },
+            {
+                "h": "Claims"
+            },
+            {
+                "p": "Capture claim information, organize documents, retrieve relevant coverage and case records, and route discrepancies or missing information. Support claims teams with evidence-backed summaries and follow-up workflows. Coverage determination, fraud disposition and settlement decisions follow the insurer's approved authority.",
+                "label": ""
+            },
+            {
+                "h": "How the architecture works"
+            },
+            {
+                "p": "Receive a submission or claim → validate and classify information → gather authorized evidence → apply configured process rules → route for decision → record the result. Integrate with policy administration, claims, document repositories, CRM and case systems where approved interfaces exist.",
+                "label": ""
+            },
+            {
+                "h": "Extend across product lines"
+            },
+            {
+                "p": "Motor, health and group benefits, commercial and specialty, life and protection, and embedded or parametric insurance have distinct lifecycle requirements. Adapt the reference patterns to the specific product instead of assuming a single workflow works for all.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Submission completeness, review turnaround, exception backlog, manual evidence-gathering effort and audit readiness.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss an insurance workflow",
+            "Explore Runtime Governance"
+        ],
+        "rel": [
+            "Runtime Governance",
+            "Integrations",
+            "Solution architecture & workflow design"
+        ]
+    },
+    {
+        "url": "/solutions/healthcare",
+        "title": "Healthcare",
+        "head": "Connected intelligence for healthcare administration and revenue workflows",
+        "blocks": [
+            {
+                "p": "Care delivery depends on reliable coordination between patients, clinical teams, administrators and payers. Nuroen's healthcare solution architectures focus on governed operational assistance, reducing fragmented administrative work while keeping clinical decisions and sensitive information under the appropriate authority.",
+                "label": ""
+            },
+            {
+                "h": "Clinic operations"
+            },
+            {
+                "p": "Support patient intake, appointment and referral coordination, documentation readiness, administrative follow-up and operational handoffs. Retrieve approved information and organize tasks for staff review. Clinical triage, diagnosis and treatment decisions remain with qualified healthcare professionals.",
+                "label": ""
+            },
+            {
+                "h": "Claims, TPA & revenue"
+            },
+            {
+                "p": "Help teams prepare authorization requests, reconcile administrative records, identify incomplete billing or claim documentation, and organize denial follow-up. Route discrepancies to the appropriate billing, payer or TPA reviewer. Coding and payment decisions require approved rules and authorized review.",
+                "label": ""
+            },
+            {
+                "h": "How the architecture works"
+            },
+            {
+                "p": "Capture a request → validate administrative information → retrieve authorized records and payer or clinic guidance → prepare an action or review task → confirm completion in the relevant system. Integrate with approved practice-management, hospital, billing, payer and document systems.",
+                "label": ""
+            },
+            {
+                "h": "Design around sensitive information"
+            },
+            {
+                "p": "Define consent, permitted access, minimal necessary data, model placement, retention and escalation requirements before processing live patient information.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Administrative handoff time, documentation completeness, time to authorization-ready cases, denial follow-up turnaround and human correction rate.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a healthcare workflow",
+            "Explore Trust & Security"
+        ],
+        "rel": [
+            "Trust & Security",
+            "Deploy & Sovereignty",
+            "Enterprise integration"
+        ]
+    },
+    {
+        "url": "/solutions/manufacturing",
+        "title": "Manufacturing",
+        "head": "Connected intelligence from material replenishment to lot traceability",
+        "blocks": [
+            {
+                "p": "Manufacturing operations depend on the coordination of materials, production, quality and supplier information. Nuroen's manufacturing reference architectures support governed intelligence across these processes, bringing operational evidence into workflows without removing the controls that protect production integrity and safety.",
+                "label": ""
+            },
+            {
+                "h": "C-parts & replenishment"
+            },
+            {
+                "p": "Coordinate low-value, high-volume component consumption, point-of-use inventory, supplier availability and replenishment exceptions. Identify gaps and prepare reorder or supplier follow-up requests according to approved inventory rules and purchasing authority. The objective is reliable material availability with less manual reconciliation.",
+                "label": ""
+            },
+            {
+                "h": "Lot traceability"
+            },
+            {
+                "p": "Connect raw material, production, processing, quality and lot records to help teams investigate discrepancies and assemble traceability evidence. Route incomplete, inconsistent or suspect records to quality or plant personnel for assessment. Product release and safety decisions remain with authorized staff.",
+                "label": ""
+            },
+            {
+                "h": "How the architecture works"
+            },
+            {
+                "p": "Collect inventory, production or quality signals → retrieve relevant ERP, MES, quality or supplier records → reconcile against approved rules → prepare evidence and recommended next steps → route to an authorized owner → verify the outcome.",
+                "label": ""
+            },
+            {
+                "h": "Adapt to the production context"
+            },
+            {
+                "p": "Our starting reference patterns focus on fastener-specific operations. For other manufacturing segments, we assess the production process, data and integrations before adapting the architecture.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Stockout exceptions, replenishment lead time, time to trace a lot, completeness of quality evidence and operational rework.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a manufacturing workflow",
+            "Explore Enterprise integration"
+        ],
+        "rel": [
+            "Integrations",
+            "Enterprise integration",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/solutions/it-and-infrastructure-operations",
+        "title": "IT & Infrastructure Operations",
+        "head": "From reactive operations to governed infrastructure execution",
+        "blocks": [
+            {
+                "p": "IT and infrastructure teams manage constantly changing environments, fragmented operational signals and interdependent services. Nuroen's reference architectures help coordinate operational evidence, service reliability, incident and change workflows, and approved operational actions across the existing estate.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "Incident and problem management: Correlate alerts, service tickets, asset context, recent changes and runbooks. Prepare evidence-backed investigations, remediation recommendations and post-incident reviews.",
+                "label": "Incidentandproblemmanagement:"
+            },
+            {
+                "p": "Infrastructure and cloud operations: Review configuration drift, resource health, capacity, backup and recovery evidence and operational exceptions across approved environments.",
+                "label": "Infrastructureandcloudoperations:"
+            },
+            {
+                "p": "Change and maintenance coordination: Assess proposed changes, identify dependencies and prerequisites, prepare rollout and validation plans, and route sensitive operations for authorization.",
+                "label": "Changeandmaintenancecoordination:"
+            },
+            {
+                "p": "Service reliability and resilience: Monitor operational indicators, surface recurring failure patterns and coordinate accountable follow-up across teams and systems.",
+                "label": "Servicereliabilityandresilience:"
+            },
+            {
+                "h": "From signal to verified outcome"
+            },
+            {
+                "p": "Operational event → retrieve relevant telemetry and asset records → investigate and prioritize → propose the response → evaluate action policy and obtain mandatory approval → execute only where authorized → verify the resulting state.",
+                "label": ""
+            },
+            {
+                "h": "Integration and control"
+            },
+            {
+                "p": "Connect approved service-management, monitoring, cloud, asset inventory and collaboration interfaces. Preserve operational ownership and define read, recommendation and action permissions separately. High-impact changes require appropriate review, verification and recovery planning.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Time to triage and approved resolution, recurring incident effort, change-review turnaround, configuration exception backlog and evidence completeness.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss operational architecture",
+            "Explore Ops Workbench"
+        ],
+        "rel": [
+            "Ops Workbench",
+            "Orchestration",
+            "Runtime Governance",
+            "Integrations"
+        ]
+    },
+    {
+        "url": "/solutions/business-process-orchestration",
+        "title": "Business Process Orchestration",
+        "head": "Connect enterprise processes from initiation to verified completion",
+        "blocks": [
+            {
+                "p": "The work that matters rarely belongs to a single application or team. Nuroen helps design agentic operating workflows that coordinate people, business rules, information and actions across departmental boundaries, rather than automating isolated tasks.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "End-to-end process orchestration: Map dependencies and decisions across finance, HR, commercial, operations and shared-service processes. Coordinate specialist agents, deterministic rules and authorized reviewers around the same case.",
+                "label": "End-to-endprocessorchestration:"
+            },
+            {
+                "p": "Finance operations and exceptions: Compare invoice, purchase-order and receipt records; prepare reconciliation and close evidence; route policy exceptions and approvals without transferring financial authority to an agent.",
+                "label": "Financeoperationsandexceptions:"
+            },
+            {
+                "p": "Cross-functional case management: Collect missing inputs, assign responsibilities, follow defined escalation paths and maintain the status of work across departmental handoffs.",
+                "label": "Cross-functionalcasemanagement:"
+            },
+            {
+                "p": "Business approval and exception handling: Apply organizational decision rules, prepare evidence for review, and coordinate permitted updates once the decision is authorized.",
+                "label": "Businessapprovalandexceptionhandling:"
+            },
+            {
+                "h": "From request to business outcome"
+            },
+            {
+                "p": "Receive a business event → establish the case and required information → execute eligible checks in the appropriate systems → route exceptions and decisions → perform authorized updates → verify completion against the agreed business outcome.",
+                "label": ""
+            },
+            {
+                "h": "Fit the enterprise operating model"
+            },
+            {
+                "p": "Connect approved ERP, CRM, HRIS, case-management and collaboration interfaces. Identify system-of-record ownership, approval responsibilities and verification steps for each process. Preserve segregation of duties and duplicate-action safeguards.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "End-to-end cycle time, manual handoffs, exception aging, case completion quality, first-pass accuracy and approval turnaround.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a business process",
+            "Explore Orchestration"
+        ],
+        "rel": [
+            "Orchestration",
+            "Runtime Governance",
+            "Integrations",
+            "Solution architecture & workflow design"
+        ]
+    },
+    {
+        "url": "/solutions/document-and-knowledge-intelligence",
+        "title": "Document & Knowledge Intelligence",
+        "head": "Turn enterprise knowledge into trusted operational intelligence",
+        "blocks": [
+            {
+                "p": "Enterprise information lives in contracts, policies, technical manuals, case records and fragmented repositories. Nuroen's architecture connects approved information to the work that depends on it, converting unstructured evidence into traceable, reviewable and actionable process inputs.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "Document lifecycle intelligence: Classify incoming records, extract defined fields, validate completeness against checklists, identify discrepancies and route unresolved items for review.",
+                "label": "Documentlifecycleintelligence:"
+            },
+            {
+                "p": "Enterprise knowledge retrieval: Use permissioned retrieval over approved information to answer process-specific questions with source references and relevant context.",
+                "label": "Enterpriseknowledgeretrieval:"
+            },
+            {
+                "p": "Evidence assembly and comparison: Reconcile information across documents, business records and applicable guidance, surfacing conflicts instead of silently resolving uncertain evidence.",
+                "label": "Evidenceassemblyandcomparison:"
+            },
+            {
+                "p": "Knowledge-enabled workflows: Supply validated context to underwriting, claims, credit, procurement, service, risk and other enterprise processes.",
+                "label": "Knowledge-enabledworkflows:"
+            },
+            {
+                "h": "From information to decision-ready evidence"
+            },
+            {
+                "p": "Ingest an authorized document or query → retrieve and classify relevant information → check evidence and structured fields → surface uncertainty or conflicts → route for validation → pass accepted information into the consuming workflow.",
+                "label": ""
+            },
+            {
+                "h": "Trust the source, not just the answer"
+            },
+            {
+                "p": "Define versioned knowledge, permissions, evidence references and data residency. Validate extraction quality on representative documents, including poor-quality inputs, and prevent document content from becoming unauthorized instructions.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Field accuracy, source-reference quality, missing-information detection, review effort, knowledge retrieval precision and exception resolution time.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss document and knowledge intelligence",
+            "Explore Builder & Studio"
+        ],
+        "rel": [
+            "Builder & Studio",
+            "Integrations",
+            "Runtime Governance",
+            "Deploy & Sovereignty"
+        ]
+    },
+    {
+        "url": "/solutions/customer-and-service-operations",
+        "title": "Customer & Service Operations",
+        "head": "Turn customer interactions into connected service outcomes",
+        "blocks": [
+            {
+                "p": "Customer service is more than responding to questions. It spans discovery, case creation, investigation, fulfilment, escalation and resolution across teams and systems. Nuroen helps enterprises connect those stages through governed conversational and operational workflows.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "Conversational service journeys: Capture requests through approved voice, chat or digital channels; collect required information and identify next steps.",
+                "label": "Conversationalservicejourneys:"
+            },
+            {
+                "p": "Service case orchestration: Understand context, retrieve permitted customer and policy information, classify cases and coordinate fulfilment with the responsible teams.",
+                "label": "Servicecaseorchestration:"
+            },
+            {
+                "p": "Exception and escalation management: Identify sensitive issues, unresolved requests or conflicting information, prepare the evidence and hand over to the designated service owner.",
+                "label": "Exceptionandescalationmanagement:"
+            },
+            {
+                "p": "Service quality and follow-through: Verify eligible updates, track pending work, prepare approved communications and surface recurring service exceptions for process improvement.",
+                "label": "Servicequalityandfollow-through:"
+            },
+            {
+                "h": "From interaction to resolution"
+            },
+            {
+                "p": "Receive the request → confirm identity and consent where required → retrieve relevant context → propose or carry out permitted operations → escalate restricted decisions → verify the case outcome and communicate appropriately.",
+                "label": ""
+            },
+            {
+                "h": "Keep service authority intact"
+            },
+            {
+                "p": "Integrate approved CRM, ticketing, knowledge, customer-record and communication interfaces. Configure access, data minimization, consent, human intervention and action-specific approvals. Refunds, account changes and other sensitive actions remain subject to explicit authorization.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Time to resolution, repeat contacts, routing quality, case completeness, escalation accuracy and customer-service consistency.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss customer service transformation",
+            "Explore Icarus Voice"
+        ],
+        "rel": [
+            "Icarus Voice",
+            "Orchestration",
+            "Integrations",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/solutions/risk-and-compliance-operations",
+        "title": "Risk & Compliance Operations",
+        "head": "Make risk and compliance work evidence-driven and accountable",
+        "blocks": [
+            {
+                "p": "Risk and compliance teams must interpret changing requirements, collect evidence from multiple systems, assess exceptions and demonstrate consistent oversight. Nuroen helps coordinate these operational workflows while preserving the organization's policy ownership and decision authority.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "Control monitoring and exception review: Retrieve approved control evidence, compare it with defined requirements, identify missing or inconsistent records and route exceptions.",
+                "label": "Controlmonitoringandexceptionreview:"
+            },
+            {
+                "p": "Policy and regulatory knowledge: Retrieve applicable policy versions and approved guidance, prepare evidence-backed interpretations and escalate ambiguities to responsible specialists.",
+                "label": "Policyandregulatoryknowledge:"
+            },
+            {
+                "p": "Risk assessment support: Assemble case information, risk indicators and control findings for authorized reviewers, using deterministic checks where rules are defined.",
+                "label": "Riskassessmentsupport:"
+            },
+            {
+                "p": "Audit and remediation coordination: Prepare evidence packs, track corrective-action owners and due dates, verify permitted updates and assemble records for review.",
+                "label": "Auditandremediationcoordination:"
+            },
+            {
+                "h": "From requirement to accountable resolution"
+            },
+            {
+                "p": "Identify the obligation or control → collect authorized evidence → compare with defined criteria → flag gaps or exceptions → obtain responsible-owner review → coordinate approved remediation → retain supporting evidence.",
+                "label": ""
+            },
+            {
+                "h": "Governance is part of the process"
+            },
+            {
+                "p": "Apply access and residency policies, decision-authority boundaries, approval rules and evidence retention requirements to each implementation. Qualified compliance, risk and legal personnel retain authority for interpretation, disposition and reporting.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Evidence collection time, control coverage, exception aging, remediation follow-through and completeness of review records.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a risk or compliance workflow",
+            "Explore Runtime Governance"
+        ],
+        "rel": [
+            "Runtime Governance",
+            "Trust & Security",
+            "Document & Knowledge Intelligence",
+            "Deploy & Sovereignty"
+        ]
+    },
+    {
+        "url": "/solutions/supply-chain-and-procurement",
+        "title": "Supply Chain & Procurement",
+        "head": "Connect sourcing, materials and fulfilment across the value chain",
+        "blocks": [
+            {
+                "p": "Supply chain and procurement teams balance demand, supplier reliability, inventory availability, quality, cost and delivery commitments. Nuroen's solution architectures help coordinate these interconnected lifecycles, replacing fragmented exception handling with evidence-backed decisions and controlled follow-through.",
+                "label": ""
+            },
+            {
+                "h": "Solution capabilities"
+            },
+            {
+                "p": "Sourcing and supplier operations: Assemble approved supplier records, compare RFQ responses against defined criteria, identify qualification gaps and prepare sourcing recommendations.",
+                "label": "Sourcingandsupplieroperations:"
+            },
+            {
+                "p": "Procurement and purchase-to-pay: Coordinate purchase requisitions, order and receipt checks, invoice discrepancies and approvals while preserving purchasing and financial authority.",
+                "label": "Procurementandpurchase-to-pay:"
+            },
+            {
+                "p": "Inventory and replenishment: Analyze authorized consumption, stock and demand signals, flag shortages or excess, and prepare replenishment proposals and accountable exception handling.",
+                "label": "Inventoryandreplenishment:"
+            },
+            {
+                "p": "Logistics, quality and traceability: Connect supplier, order, shipment and lot records to investigate delays, discrepancies and quality exceptions, and prepare corrective-action evidence.",
+                "label": "Logistics,qualityandtraceability:"
+            },
+            {
+                "h": "From demand to verified fulfilment"
+            },
+            {
+                "p": "Identify a demand or exception → retrieve supplier, inventory and order context → apply defined business rules → prepare a recommendation → obtain required authorization → perform permitted system updates → verify fulfilment or exception closure.",
+                "label": ""
+            },
+            {
+                "h": "Integration and commercial controls"
+            },
+            {
+                "p": "Connect approved ERP, procurement, warehouse, supplier and logistics systems. Define spend authority, supplier commitments, segregation of duties and verification requirements. Supplier awards, purchase commitments and payments remain subject to appropriate authorization.",
+                "label": ""
+            },
+            {
+                "h": "Outcomes to measure"
+            },
+            {
+                "p": "Procurement cycle time, material availability, order exception aging, supplier follow-up effort, evidence completeness and traceability.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a supply chain workflow",
+            "Explore Manufacturing"
+        ],
+        "rel": [
+            "Manufacturing",
+            "Integrations",
+            "Runtime Governance",
+            "Enterprise integration"
+        ]
+    },
+    {
+        "url": "/solutions/getting-started",
+        "title": "Getting started",
+        "head": "Start with a business outcome Build the right solution",
+        "blocks": [
+            {
+                "p": "You do not need to define an entire enterprise AI transformation before starting. Nuroen helps teams select a meaningful process, identify the role of agents and establish a practical path from discovery to governed implementation.",
+                "label": ""
+            },
+            {
+                "h": "Four steps to your first solution"
+            },
+            {
+                "p": "1. Identify the workflow: Choose a recurring task or operational exception with a clear owner, measurable baseline and defined outcome.",
+                "label": "1.Identifytheworkflow:"
+            },
+            {
+                "p": "2. Assess the environment: Map existing systems, data, business rules, sensitive decisions and integration permissions.",
+                "label": "2.Assesstheenvironment:"
+            },
+            {
+                "p": "3. Design and validate: Use a reference architecture or tailor a blueprint. Prove the critical behavior through a targeted demonstration, proof of concept or proof of technology.",
+                "label": "3.Designandvalidate:"
+            },
+            {
+                "p": "4. Prepare for operational use: Evaluate exceptions, controls and performance; agree deployment, review responsibilities and rollout criteria.",
+                "label": "4.Prepareforoperationaluse:"
+            },
+            {
+                "h": "Choose your starting point"
+            },
+            {
+                "p": "Explore an industry solution to see how a business lifecycle can be structured. Bring a specific workflow for architecture consultation. Or use Agent OS and available accelerators to begin building independently.",
+                "label": ""
+            },
+            {
+                "h": "Solution accelerators"
+            },
+            {
+                "p": "Reference architectures, multi-agent blueprints, templates, POCs, POTs and demonstrations provide reusable starting points. Availability and maturity vary; each asset should be assessed against the intended implementation.",
+                "label": ""
+            },
+            {
+                "h": "What should I bring to the first discussion?"
+            },
+            {
+                "p": "A process description, example inputs and outputs, systems involved, current bottlenecks, decision owners and what success looks like. Synthetic or redacted examples are suitable for initial exploration.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Book a solution discovery session",
+            "Explore Agent OS"
+        ],
+        "rel": [
+            "Agent OS",
+            "Solution architecture & workflow design",
+            "Engagement models"
+        ]
+    },
+    {
+        "url": "/consulting/solution-architecture-and-workflow-design",
+        "title": "Solution architecture & workflow design",
+        "head": "Design enterprise AI around the business process",
+        "blocks": [
+            {
+                "p": "Successful AI implementation begins with understanding the work, not choosing a model. Nuroen's solution architecture and workflow design consulting helps enterprises convert complex operational requirements into implementable, governed solution designs.",
+                "label": ""
+            },
+            {
+                "h": "What we work on with you"
+            },
+            {
+                "p": "Process discovery: Map the current process, stakeholders, decisions, exceptions, dependencies and measurable business outcomes.",
+                "label": "Processdiscovery:"
+            },
+            {
+                "p": "Workflow architecture: Define which tasks should use agents, deterministic logic, integrations or human review; avoid unnecessary automation and complexity.",
+                "label": "Workflowarchitecture:"
+            },
+            {
+                "p": "Control design: Establish permitted actions, approval boundaries, evidence requirements, recovery paths and the deployment constraints appropriate to the workflow.",
+                "label": "Controldesign:"
+            },
+            {
+                "p": "Implementation blueprint: Translate the design into component responsibilities, information flows, integration requirements and acceptance scenarios.",
+                "label": "Implementationblueprint:"
+            },
+            {
+                "h": "A typical engagement"
+            },
+            {
+                "p": "Begin with business and technology stakeholders. Review representative examples and system constraints. Map the target journey, including exceptions and human handoffs. Agree the architecture and validation plan before committing to a build.",
+                "label": ""
+            },
+            {
+                "h": "What the engagement can deliver"
+            },
+            {
+                "p": "A current- and target-state workflow, solution architecture, responsibilities and decision map, integration inventory, risk and governance requirements, and a prioritized pilot or implementation plan. Deliverables depend on the agreed scope.",
+                "label": ""
+            },
+            {
+                "h": "Where it fits"
+            },
+            {
+                "p": "Whether the starting point is a Nuroen reference architecture or a unique enterprise process, the resulting design should reflect your policies, technology estate and operating model.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request an architecture consultation",
+            "Explore Getting started"
+        ],
+        "rel": [
+            "Getting started",
+            "Multi-agent system design",
+            "POC to production"
+        ]
+    },
+    {
+        "url": "/consulting/multi-agent-system-design",
+        "title": "Multi-agent system design",
+        "head": "Design coordinated agent systems with clear responsibilities",
+        "blocks": [
+            {
+                "p": "Complex enterprise workflows may require multiple specialized agents, rule-based components, system integrations and human decision-makers. Nuroen's multi-agent system design consulting helps determine how those components should work together, without introducing complexity for its own sake.",
+                "label": ""
+            },
+            {
+                "h": "Design the system, not just the agents"
+            },
+            {
+                "p": "Role decomposition: Decide when one agent is sufficient and when specialized responsibilities provide a meaningful separation of expertise, permissions or processing.",
+                "label": "Roledecomposition:"
+            },
+            {
+                "p": "Coordination model: Define the orchestrator's role, dependencies, shared case context, input/output contracts and handoff conditions.",
+                "label": "Coordinationmodel:"
+            },
+            {
+                "p": "Decision boundaries: Establish where deterministic rules, agent reasoning and human authority apply.",
+                "label": "Decisionboundaries:"
+            },
+            {
+                "p": "Reliability and recovery: Design for missing information, conflicting evidence, integration errors, approval decisions and ambiguous action outcomes.",
+                "label": "Reliabilityandrecovery:"
+            },
+            {
+                "h": "Illustrative architecture"
+            },
+            {
+                "p": "Coordinator → evidence retrieval and validation components → specialist assessment → evidence reconciliation → authorized review or permitted action. Each component has an explicit responsibility, expected output and permitted tools.",
+                "label": ""
+            },
+            {
+                "h": "What the engagement can deliver"
+            },
+            {
+                "p": "A multi-agent blueprint, workflow graph, per-agent responsibility and tool map, data contracts, governance and exception matrix, and an evaluation plan covering successful and adverse scenarios.",
+                "label": ""
+            },
+            {
+                "h": "Prepare the design for execution"
+            },
+            {
+                "p": "Assess what the selected Nuroen version and integrations support. Where native capabilities do not meet a requirement, identify the external service or custom component rather than assuming behavior.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a multi-agent architecture",
+            "Explore Orchestration"
+        ],
+        "rel": [
+            "Orchestration",
+            "Runtime Governance",
+            "Solution architecture & workflow design"
+        ]
+    },
+    {
+        "url": "/consulting/enterprise-integration",
+        "title": "Enterprise integration",
+        "head": "Make new intelligence work with your existing systems",
+        "blocks": [
+            {
+                "p": "Enterprise AI must fit into the technology and operating environment that already exists. Nuroen's enterprise integration consulting helps translate integration requirements into controlled, testable connections between agent workflows and enterprise systems.",
+                "label": ""
+            },
+            {
+                "h": "Design around the real system interfaces"
+            },
+            {
+                "p": "Discovery: Identify systems of record, available APIs, event mechanisms, data sources and business operations required by the workflow.",
+                "label": "Discovery:"
+            },
+            {
+                "p": "Authentication and authority: Establish service identities, credentials, scopes, access approval and segregation of duties.",
+                "label": "Authenticationandauthority:"
+            },
+            {
+                "p": "Data and action contracts: Define validated inputs and outputs, field mappings, read/write permissions, error states and evidence required for each operation.",
+                "label": "Dataandactioncontracts:"
+            },
+            {
+                "p": "Integration engineering: Configure supported connectors or develop scoped custom interfaces when needed and agreed.",
+                "label": "Integrationengineering:"
+            },
+            {
+                "h": "From integration to validated workflow"
+            },
+            {
+                "p": "Verify the interface and permissions → test read-only calls with representative data → validate failure handling → enable narrowly scoped approved writes → verify updates and operational handoff.",
+                "label": ""
+            },
+            {
+                "h": "What the engagement can deliver"
+            },
+            {
+                "p": "An integration inventory, feasibility and gap assessment, interface and security design, configured or custom integrations as agreed, test evidence and operational guidance.",
+                "label": ""
+            },
+            {
+                "h": "Integration without unnecessary replacement"
+            },
+            {
+                "p": "Retain authoritative business records in the appropriate existing systems. Agent workflows should coordinate approved actions around them, rather than creating unmanaged copies of operational data or bypassing application controls.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request an integration assessment",
+            "Explore Integrations"
+        ],
+        "rel": [
+            "Integrations",
+            "Trust & Security",
+            "Deployment & rollout"
+        ]
+    },
+    {
+        "url": "/consulting/poc-to-production",
+        "title": "POC to production",
+        "head": "Move beyond the demonstration",
+        "blocks": [
+            {
+                "p": "A compelling demonstration is not the same as a dependable operational system. Nuroen's POC-to-production consulting helps enterprises move from a promising concept to a validated implementation with defined controls, test evidence and operational ownership.",
+                "label": ""
+            },
+            {
+                "h": "What we validate at each stage"
+            },
+            {
+                "p": "Proof of concept: Test whether the proposed workflow addresses the business problem using representative scenarios and agreed success criteria.",
+                "label": "Proofofconcept:"
+            },
+            {
+                "p": "Proof of technology: Validate the critical technical assumptions: integration permissions, model behavior, deployment fit, controls and measurable limits.",
+                "label": "Proofoftechnology:"
+            },
+            {
+                "p": "Production readiness: Assess security requirements, exception paths, human review, run evidence, recovery and operational support. Resolve gaps before enabling consequential actions.",
+                "label": "Productionreadiness:"
+            },
+            {
+                "p": "Controlled rollout: Introduce the workflow to a bounded population or scope, monitor agreed metrics and expand only after acceptance.",
+                "label": "Controlledrollout:"
+            },
+            {
+                "h": "Beyond the happy path"
+            },
+            {
+                "p": "Test incomplete and conflicting data, unexpected inputs, unauthorized operations, missing approvals, integration failures, duplicated requests and the recovery of partially completed work. Include criteria for when to stop, escalate, revert or request human assistance.",
+                "label": ""
+            },
+            {
+                "h": "What the engagement can deliver"
+            },
+            {
+                "p": "A validation plan, pilot implementation scoped to agreed requirements, test results, production-readiness checklist, unresolved risk register and rollout recommendations.",
+                "label": ""
+            },
+            {
+                "h": "Define success before development"
+            },
+            {
+                "p": "Agree baseline metrics, acceptance thresholds and the decision owner. Production readiness is established through evidence, not the number of agents created.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Plan a route to production",
+            "Explore Getting started"
+        ],
+        "rel": [
+            "Getting started",
+            "Deployment & rollout",
+            "Runtime Governance"
+        ]
+    },
+    {
+        "url": "/consulting/deployment-and-rollout",
+        "title": "Deployment & rollout",
+        "head": "Introduce agentic systems into enterprise operations responsibly",
+        "blocks": [
+            {
+                "p": "Deploying an agent is a technical step; operationalizing it requires the right environment, ownership, controls and support model. Nuroen's deployment and rollout consulting helps teams plan how a validated workflow should enter and remain within enterprise operations.",
+                "label": ""
+            },
+            {
+                "h": "Prepare the operating environment"
+            },
+            {
+                "p": "Architecture fit: Assess hosting, model placement, data flows, network dependencies, access requirements and workload characteristics.",
+                "label": "Architecturefit:"
+            },
+            {
+                "p": "Operational readiness: Define roles, runbooks, escalation channels, monitoring, change management and recovery responsibilities.",
+                "label": "Operationalreadiness:"
+            },
+            {
+                "p": "Release planning: Establish environment-specific configuration, release acceptance criteria, controlled rollout stages and rollback or pause procedures.",
+                "label": "Releaseplanning:"
+            },
+            {
+                "p": "Team enablement: Equip administrators, operators and process owners with the guidance needed to review workflow behavior and manage exceptions.",
+                "label": "Teamenablement:"
+            },
+            {
+                "h": "A staged rollout"
+            },
+            {
+                "p": "Validate in a representative environment → run in a limited or approval-gated scope → review metrics and failures with owners → expand according to agreed criteria → maintain and review the system over time.",
+                "label": ""
+            },
+            {
+                "h": "What the engagement can deliver"
+            },
+            {
+                "p": "Deployment architecture, configuration and rollout plan, operating and support responsibilities, acceptance checklist, handover materials and agreed implementation support.",
+                "label": ""
+            },
+            {
+                "h": "Sovereignty and operations go together"
+            },
+            {
+                "p": "A self-hosted or restricted environment still needs a plan for dependencies, upgrades, model updates, monitoring and support. The deployment must fit the organization's risk and infrastructure model.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Request a rollout assessment",
+            "Explore Deploy & Sovereignty"
+        ],
+        "rel": [
+            "Deploy & Sovereignty",
+            "Trust & Security",
+            "POC to production"
+        ]
+    },
+    {
+        "url": "/consulting/strategic-product-development",
+        "title": "Strategic Product Development",
+        "head": "Turn ambitious technology ideas into differentiated products.",
+        "blocks": [
+            {
+                "p": "Some organizations need more than a configured workflow or a platform implementation. They seek to create new technology products where intelligence, specialized capabilities and complex business requirements converge.",
+                "label": ""
+            },
+            {
+                "p": "Nuroen selectively collaborates with organizations to conceptualize, architect, validate and develop such products, drawing on its AI platform, architectural capabilities and technology expertise.",
+                "label": ""
+            },
+            {
+                "h": "Where we can engage"
+            },
+            {
+                "p": "AI-native products: Develop products where reasoning, knowledge retrieval, agent orchestration and governance are integral to the product experience.",
+                "label": "AI-nativeproducts:"
+            },
+            {
+                "p": "Specialized technology platforms: Translate complex domain and technical requirements into differentiated platforms and intelligent operational environments.",
+                "label": "Specializedtechnologyplatforms:"
+            },
+            {
+                "p": "Developer tools and studios: Create intelligent interfaces, execution frameworks and specialized environments that enable professionals to interact with complex systems.",
+                "label": "Developertoolsandstudios:"
+            },
+            {
+                "p": "Research-to-product transformation: Evaluate how emerging technologies and research concepts can evolve into viable, testable and maintainable technology products.",
+                "label": "Research-to-producttransformation:"
+            },
+            {
+                "h": "How we approach the engagement"
+            },
+            {
+                "p": "Define the product vision → Identify technology and platform alignment → Evaluate technical feasibility → Design the architecture and experience → Validate critical assumptions → Develop against agreed milestones and acceptance criteria.",
+                "label": ""
+            },
+            {
+                "h": "Strategic and selective by design"
+            },
+            {
+                "p": "Our focus is on product opportunities where Nuroen's technology, intellectual capabilities and platform ecosystem can create meaningful differentiation.",
+                "label": ""
+            },
+            {
+                "p": "We prioritize strategic collaborations where our capabilities contribute directly to the product's value proposition, rather than undertaking general-purpose software development or outsourced delivery.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss a Strategic Product Opportunity",
+            "Explore Engagement Models"
+        ],
+        "rel": [
+            "Solution architecture & workflow design",
+            "POC to production",
+            "Engagement models"
+        ]
+    },
+    {
+        "url": "/consulting/engagement-models",
+        "title": "Engagement models",
+        "head": "Choose how you want to work with Nuroen",
+        "blocks": [
+            {
+                "p": "Every enterprise has a different combination of domain expertise, engineering resources, governance requirements and delivery expectations. Nuroen offers three consulting engagement models, designed around what your team needs and how much implementation ownership you want to retain.",
+                "label": ""
+            },
+            {
+                "h": "Advisory"
+            },
+            {
+                "p": "For teams with their own delivery capability that need architecture, technical guidance or an independent design review. Nuroen can help assess feasibility, shape the workflow and governance approach, evaluate integrations and define the pilot or acceptance plan. Your team retains implementation ownership.",
+                "label": ""
+            },
+            {
+                "h": "Co-build"
+            },
+            {
+                "p": "For teams that want to combine their domain knowledge and internal engineering resources with Nuroen's platform and solution expertise. Agree the responsibilities, shared development process, validation criteria and handover approach. Both teams contribute according to the engagement scope.",
+                "label": ""
+            },
+            {
+                "h": "Delivered"
+            },
+            {
+                "p": "For organizations seeking a tailored solution engineered against agreed requirements. Nuroen can lead the scoped design, implementation and validation work, coordinating with enterprise stakeholders and approved systems. Deployment, operations and support responsibilities are defined in the engagement.",
+                "label": ""
+            },
+            {
+                "h": "Prefer to build independently?"
+            },
+            {
+                "p": "Agent OS and available solution accelerators give teams a separate self-build path. Consulting is optional and can be introduced where architecture, integration or deployment expertise is needed.",
+                "label": ""
+            },
+            {
+                "h": "Choose the right model"
+            },
+            {
+                "p": "Start with a discussion of the workflow, internal capabilities, technical environment, desired outcomes, delivery ownership and constraints. Define the scope, deliverables and acceptance criteria together.",
+                "label": ""
+            }
+        ],
+        "cta": [
+            "Discuss an engagement",
+            "Explore Agent OS"
+        ],
+        "rel": [
+            "Getting started",
+            "Solution architecture & workflow design",
+            "Strategic Product Development"
+        ]
+    }
 ]

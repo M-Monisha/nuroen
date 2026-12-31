@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in C-parts and point-of-use logistics | Nuroen', description: 'Governed AI agents for consumption tracking, replenishment and supplier management.' }
 export default function CPartsLogistics() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Smart C-Parts &amp; Point-of-Use Logistics</div>
       <div className="lbl" style={{marginBottom:8}}>Smart C-Parts &amp; Point-of-Use Logistics</div>
-      <h1>Governed intelligence from bin to order</h1>
+      <HeroSignature title="Smart C-Parts & Point-of-Use Logistics" backHref="/manufacturing" backLabel="Back to Manufacturing" />
+      <p className="hero-tagline">Governed intelligence from bin to order</p>
       <p className="lead">From consumption sensing and stock monitoring through automatic replenishment, supplier management and goods receipt, with purchase orders and supplier changes waiting for approval.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>

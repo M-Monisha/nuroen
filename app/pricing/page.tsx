@@ -13,6 +13,7 @@ import {
   Wrench,
 } from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'AI agent pricing: Enterprise, SaaS & B2C routes | Nuroen',
@@ -138,7 +139,8 @@ export default function Pricing() {
           <div className="crumb">
             <Link href="/">Home</Link> / Pricing
           </div>
-          <h1>Pricing by adoption route</h1>
+          <HeroSignature title="Pricing" backHref="/" backLabel="Back to Home" />
+          <p className="hero-tagline">Pricing by adoption route</p>
           <p className="lead">
             Nuroen separates pricing into three clear routes — Enterprise for custom deployments,
             SaaS for small businesses, and B2C for individuals — so every team sees only what

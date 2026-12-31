@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'AI in healthcare operations and revenue cycle | Nuroen',
@@ -14,7 +15,8 @@ export default function Healthcare() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Healthcare</div>
         <div className="lbl" style={{marginBottom:8}}>Healthcare</div>
-        <h1>Hospital and clinic operations, from booking to billing</h1>
+        <HeroSignature title="Healthcare" backHref="/solutions" backLabel="Back to Solutions" />
+        <p className="hero-tagline">Hospital and clinic operations, from booking to billing</p>
         <p className="lead">Five lifecycle solutions for hospitals, clinics, laboratories and the teams that handle claims and revenue.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/consulting">Talk to a consultant</Link></div>
       </div></section>
@@ -31,11 +33,11 @@ export default function Healthcare() {
         </div>
       </div></section>
 
-      <section className="band"><div className="wrap">
+      <section className="band mist"><div className="wrap">
         <div className="sec-head" data-reveal><div><div className="lbl">AI in healthcare operations</div><h2 style={{marginTop:14}}>Where AI agents help hospitals and clinics</h2></div><div className="prose"><p>Much of healthcare's workload is administrative: scheduling, intake, coordination between departments, stock, authorizations, coding and billing. AI agents can take on that work so staff spend more time with patients.</p><p>Nuroen's healthcare solutions focus on operations and revenue, not diagnosis. Clinical decisions, dispensing and report release always stay with qualified staff. Healthcare guardrail packs add precautions for patient information, and you choose where the system runs.</p></div></div>
       </div></section>
 
-      <section className="band mist"><div className="wrap">
+      <section className="band"><div className="wrap">
         <div className="head" data-reveal><div className="lbl">How it works in Healthcare</div><h2 style={{marginTop:14}}>Agents across the lifecycle, people where it matters</h2></div>
         <div className="cards3">
           <article data-reveal><h3>One shared record</h3><p>Every agent in the lifecycle works on the same case, so nothing is re-keyed or lost between teams.</p></article>
@@ -44,7 +46,7 @@ export default function Healthcare() {
         </div>
       </div></section>
 
-      <section className="band" id="faq"><div className="wrap faq">
+      <section className="band mist" id="faq"><div className="wrap faq">
         <div className="head" style={{marginBottom:30}}><div className="lbl">FAQ</div><h2 style={{marginTop:14}}>Frequently asked questions</h2></div>
         <details><summary>How is AI used in healthcare operations?</summary><p>For scheduling, intake, care coordination, discharge paperwork, pharmacy stock, authorizations, coding support, billing and denials, with staff approving anything clinical or financial.</p></details>
         <details><summary>Does Nuroen diagnose patients?</summary><p>No. These solutions handle operations and administration. Clinical decisions stay with clinicians.</p></details>

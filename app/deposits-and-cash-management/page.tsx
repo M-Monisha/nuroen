@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in deposits, CASA and cash management | Nuroen', description: 'Governed AI agents across the deposits and cash management lifecycle.' }
 export default function DepositsAndCashManagement() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Deposits, CASA &amp; Cash Management</div>
       <div className="lbl" style={{marginBottom:8}}>Deposits, CASA &amp; Cash Management</div>
-      <h1>Connected intelligence across the account lifecycle</h1>
+      <HeroSignature title="Deposits & Cash Management" backHref="/banking" backLabel="Back to Banking & Payments" />
+      <p className="hero-tagline">Connected intelligence across the account lifecycle</p>
       <p className="lead">From account opening and KYC to liquidity management and payment operations, with every significant action approved by the right person.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>

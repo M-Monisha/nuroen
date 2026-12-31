@@ -2,6 +2,7 @@ import Image from 'next/image'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'Nuroen Agent OS: AI agent builder for the enterprise',
@@ -14,7 +15,8 @@ export default function AgentOS() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Platform / Nuroen Agent OS</div>
         <div className="lbl" style={{marginBottom:8}}>Nuroen Agent OS</div>
-        <h1>The AI agent builder and operating system for the enterprise</h1>
+        <HeroSignature title="Nuroen Agent OS" backHref="/platform" backLabel="Back to Platform" />
+        <p className="hero-tagline">The AI agent builder and operating system for the enterprise</p>
         <p className="lead">The core of the Nuroen platform. Describe an outcome in plain words, or start from one of 113 prebuilt agents. Agent OS builds, tests and runs the agent across your systems, and stops for a person's approval where you say so.</p>
         <div style={{marginTop:18}}><span className="badge">Available</span></div>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><a className="btn ghost" href="https://www.nuroen.ai/signup?source=nuroen.com">Start free</a></div>

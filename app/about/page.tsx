@@ -19,6 +19,7 @@ import {
   Workflow,
 } from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'About Nuroen',
@@ -163,7 +164,8 @@ export default function About() {
           <div className="crumb">
             <Link href="/">Home</Link> / Resources / About Nuroen
           </div>
-          <h1>An enterprise technology company for governed AI</h1>
+          <HeroSignature title="About Nuroen" backHref="/" backLabel="Back to Home" />
+          <p className="hero-tagline">An enterprise technology company for governed AI</p>
           <p className="lead">
             Nuroen builds the technology for enterprise AI agents, designs solutions for whole
             business lifecycles, and builds them alongside the companies that use them. Our

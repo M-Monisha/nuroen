@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in hospital and clinic pharmacy | Nuroen', description: 'Governed AI agents for fulfillment, inventory and refill management.' }
 export default function HospitalPharmacy() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Hospital &amp; Clinic Pharmacy</div>
       <div className="lbl" style={{marginBottom:8}}>Hospital &amp; Clinic Pharmacy</div>
-      <h1>Governed intelligence from prescription to dispensing</h1>
+      <HeroSignature title="Hospital Pharmacy" backHref="/healthcare" backLabel="Back to Healthcare" />
+      <p className="hero-tagline">Governed intelligence from prescription to dispensing</p>
       <p className="lead">From prescription intake and verification through dispensing, inventory management and refill, with dispensing decisions always with qualified pharmacists.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/healthcare">Back to Healthcare</Link></div>
     </div></section>

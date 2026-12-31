@@ -1,105 +1,17 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import {
-  ArrowRight,
-  Cpu,
-  GitBranch,
-  Layers,
-  Lock,
-  Mic,
-  Plug,
-  Server,
-  ShieldCheck,
-  Sparkles,
-  Wrench,
-} from 'lucide-react'
 import DashGallery from '@/components/DashGallery'
 import BuildStepsScroll from '@/components/BuildStepsScroll'
+import CoreProductsNetwork from '@/components/CoreProductsNetwork'
+import CapabilitiesArchitecture from '@/components/CapabilitiesArchitecture'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'Enterprise AI agent platform: Nuroen Platform',
   description:
     'Proprietary technology and capabilities that enable enterprise teams to build, orchestrate, govern and operate AI systems.',
 }
-
-const coreProducts = [
-  {
-    icon: Layers,
-    name: 'Nuroen Agent OS',
-    status: 'Available',
-    available: true,
-    headline: 'Build, govern and operate enterprise AI agents.',
-    desc: 'The enterprise foundation for turning AI capabilities into controlled business execution — design agents around real tasks, connect knowledge and systems, and govern every run.',
-    href: '/platform/agent-os',
-  },
-  {
-    icon: Wrench,
-    name: 'Operations Workbench',
-    status: 'Early Access',
-    available: false,
-    headline: 'A unified workbench for enterprise operations.',
-    desc: 'Move from fragmented operational signals to coordinated investigation, decisions and controlled actions alongside your existing monitoring and ITSM systems.',
-    href: '/platform/ops-workbench',
-  },
-  {
-    icon: Cpu,
-    name: 'ICARUS',
-    status: 'Core model layer',
-    available: false,
-    headline: 'A native enterprise AI model, built for execution.',
-    desc: 'Designed around a Qwen3 32B-class foundation for structured reasoning, schema-bound workflows and grounded outputs on enterprise-controlled infrastructure.',
-    href: '/platform/icarus',
-  },
-  {
-    icon: Mic,
-    name: 'Icarus Voice',
-    status: 'New',
-    available: false,
-    headline: 'Turn conversations into governed enterprise workflows.',
-    desc: 'Connect spoken interactions — talk, phone and live assist — with structured validation, enterprise workflows, permitted actions and human handoff.',
-    href: '/platform/icarus-voice',
-  },
-]
-
-const capabilities = [
-  {
-    icon: Sparkles,
-    name: 'Builder & Studio',
-    desc: 'Design agents around the way work actually happens — define instructions, knowledge, tools, workflows and tests before release.',
-    href: '/platform/builder-and-studio',
-  },
-  {
-    icon: GitBranch,
-    name: 'Orchestration',
-    desc: 'Coordinate specialist agents, deterministic business rules, shared case context and human reviewers around one outcome.',
-    href: '/platform/orchestration',
-  },
-  {
-    icon: ShieldCheck,
-    name: 'Runtime Governance',
-    desc: 'Evaluate every proposed action against scope, confidence, policy, human approval, budget and audit controls while work is underway.',
-    href: '/platform/runtime-governance',
-  },
-  {
-    icon: Plug,
-    name: 'Integrations',
-    desc: 'Connect agentic workflows to CRM, ERP, ticketing, data platforms and knowledge repositories with explicit read/write permissions.',
-    href: '/platform/integrations',
-  },
-  {
-    icon: Server,
-    name: 'Deploy & Sovereignty',
-    desc: 'Choose managed SaaS, dedicated environments, self-hosted or restricted deployments aligned with data and model residency.',
-    href: '/platform/deploy-and-sovereignty',
-  },
-  {
-    icon: Lock,
-    name: 'Trust & Security',
-    desc: 'Design identity boundaries, data protection, action separation, untrusted-input defense and execution evidence across the lifecycle.',
-    href: '/platform/trust-and-security',
-  },
-]
 
 export default function Platform() {
   return (
@@ -109,7 +21,8 @@ export default function Platform() {
           <div className="crumb">
             <Link href="/">Home</Link> / Platform
           </div>
-          <h1>The enterprise AI agent platform, built for control</h1>
+          <HeroSignature title="Platform" backHref="/" backLabel="Back to Home" />
+          <p className="hero-tagline">The enterprise AI agent platform, built for control</p>
           <p className="lead">
             The technology foundation. Nuroen Agent OS and associated capabilities enable
             enterprises to build, orchestrate, govern, deploy and operate intelligent systems on
@@ -134,41 +47,7 @@ export default function Platform() {
 
       <DashGallery />
 
-      <section className="band ov-band" id="products">
-        <div className="wrap">
-          <div className="ov-head">
-            <h2>Core technology, one foundation</h2>
-            <p className="lead">
-              Four integrated products turning enterprise AI requirements into governed, observable
-              execution.
-            </p>
-          </div>
-
-          <div className="ov-grid-2">
-            {coreProducts.map(item => {
-              const Icon = item.icon
-              return (
-                <Link key={item.name} href={item.href} className="ov-card">
-                  <div className="ov-card-top">
-                    <span className="ov-icon" aria-hidden="true">
-                      <Icon size={20} strokeWidth={1.8} />
-                    </span>
-                    <span className={`ov-badge${item.available ? ' is-avail' : ''}`}>
-                      {item.status}
-                    </span>
-                  </div>
-                  <span className="ov-eyebrow">{item.name}</span>
-                  <h3>{item.headline}</h3>
-                  <p>{item.desc}</p>
-                  <span className="ov-link">
-                    Explore {item.name} <ArrowRight size={15} aria-hidden="true" />
-                  </span>
-                </Link>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <CoreProductsNetwork />
 
       <section className="band mist ov-band" id="capabilities">
         <div className="wrap">
@@ -180,23 +59,7 @@ export default function Platform() {
             </p>
           </div>
 
-          <div className="ov-grid-3">
-            {capabilities.map(cap => {
-              const Icon = cap.icon
-              return (
-                <Link key={cap.name} href={cap.href} className="ov-card">
-                  <span className="ov-icon" aria-hidden="true">
-                    <Icon size={19} strokeWidth={1.8} />
-                  </span>
-                  <h3>{cap.name}</h3>
-                  <p>{cap.desc}</p>
-                  <span className="ov-link">
-                    Explore <ArrowRight size={15} aria-hidden="true" />
-                  </span>
-                </Link>
-              )
-            })}
-          </div>
+          <CapabilitiesArchitecture />
         </div>
       </section>
 

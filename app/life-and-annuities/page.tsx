@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in life insurance and annuities | Nuroen', description: 'Governed AI agents for application, underwriting, servicing and persistency.' }
 export default function LifeAndAnnuities() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Life, Annuities &amp; Protection</div>
       <div className="lbl" style={{marginBottom:8}}>Life, Annuities &amp; Protection</div>
-      <h1>Governed intelligence from application to persistency</h1>
+      <HeroSignature title="Life & Annuities" backHref="/insurance" backLabel="Back to Insurance" />
+      <p className="hero-tagline">Governed intelligence from application to persistency</p>
       <p className="lead">From application and medical underwriting through policy servicing, claims and lapse management, with every underwriting decision and claim approval controlled by your team.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/insurance">Back to Insurance</Link></div>
     </div></section>

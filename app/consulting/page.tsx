@@ -11,6 +11,8 @@ import {
   Sparkles,
 } from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
+import BulletText from '@/components/BulletText'
 
 export const metadata: Metadata = {
   title: 'Agentic AI consulting & strategic product development | Nuroen',
@@ -84,7 +86,8 @@ export default function Consulting() {
           <div className="crumb">
             <Link href="/">Home</Link> / Consulting
           </div>
-          <h1>Enterprise solutions and strategic products, delivered on Nuroen</h1>
+          <HeroSignature title="Consulting" backHref="/" backLabel="Back to Home" />
+          <p className="hero-tagline">Enterprise solutions and strategic products, delivered on Nuroen</p>
           <p className="lead">
             The engagement and delivery layer. Nuroen works with enterprise teams to assess
             challenges, design the right architecture, connect systems, validate critical workflows
@@ -129,7 +132,7 @@ export default function Consulting() {
                     <span className="ov-step-num">0{idx + 1}</span>
                   </div>
                   <h3>{svc.title}</h3>
-                  <p>{svc.desc}</p>
+                  <BulletText text={svc.desc} />
                   <span className="ov-link">
                     Explore service <ArrowRight size={15} aria-hidden="true" />
                   </span>
@@ -203,7 +206,7 @@ export default function Consulting() {
               <Link key={m.label} href="/consulting/engagement-models" className="ov-card">
                 <span className="ov-eyebrow">{m.label}</span>
                 <h3>{m.title}</h3>
-                <p>{m.desc}</p>
+                <BulletText text={m.desc} />
                 <span className="ov-link">
                   Compare models <ArrowRight size={15} aria-hidden="true" />
                 </span>

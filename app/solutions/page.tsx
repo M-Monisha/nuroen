@@ -11,6 +11,8 @@ import {
   Workflow,
 } from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
+import BulletText from '@/components/BulletText'
 
 export const metadata: Metadata = {
   title: 'Agentic AI solutions by industry | Nuroen',
@@ -122,7 +124,8 @@ export default function Solutions() {
           <div className="crumb">
             <Link href="/">Home</Link> / Solutions
           </div>
-          <h1>Domain-aligned architectures for complete business lifecycles</h1>
+          <HeroSignature title="Solutions" backHref="/" backLabel="Back to Home" />
+          <p className="hero-tagline">Domain-aligned architectures for complete business lifecycles</p>
           <p className="lead">
             The business and domain layer. Nuroen’s industry and cross-industry solution
             architectures translate platform capabilities into governed workflows adapted to your
@@ -171,7 +174,7 @@ export default function Solutions() {
                   <span className="tag">{item.tag}</span>
                   <h3>{item.title}</h3>
                   <p className="ov-modules">{item.modules}</p>
-                  <p>{item.desc}</p>
+                  <BulletText text={item.desc} />
                   <span className="more">Explore {item.tag}</span>
                 </div>
               </Link>
@@ -199,7 +202,7 @@ export default function Solutions() {
                     <Icon size={19} strokeWidth={1.8} />
                   </span>
                   <h3>{item.title}</h3>
-                  <p>{item.desc}</p>
+                  <BulletText text={item.desc} />
                   <span className="ov-link">
                     Explore solution <ArrowRight size={15} aria-hidden="true" />
                   </span>
@@ -225,7 +228,7 @@ export default function Solutions() {
               <Link key={m.label} href="/consulting/engagement-models" className="ov-card">
                 <span className="ov-eyebrow">{m.label}</span>
                 <h3>{m.title}</h3>
-                <p>{m.desc}</p>
+                <BulletText text={m.desc} />
                 <span className="ov-link">
                   View engagement models <ArrowRight size={15} aria-hidden="true" />
                 </span>

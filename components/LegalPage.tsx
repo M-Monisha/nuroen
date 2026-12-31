@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import LegalToc from '@/components/LegalToc'
+import HeroSignature from '@/components/HeroSignature'
 
 export interface LegalSection {
   id: string
@@ -37,8 +38,7 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
     <>
       <section className="phero lgl-hero">
         <div className="wrap">
-          <p className="lgl-eyebrow">Legal</p>
-          <h1>{doc.title}</h1>
+          <HeroSignature title={doc.title} backHref="/" backLabel="Back to Home" />
           <p className="lead">{doc.subtitle}</p>
           <div className="lgl-meta">
             <span><strong>Effective:</strong> {doc.effective}</span>

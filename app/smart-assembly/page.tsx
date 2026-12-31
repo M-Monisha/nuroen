@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in smart assembly and joint integrity | Nuroen', description: 'Governed AI agents for assembly monitoring, fault diagnosis and process tuning.' }
 export default function SmartAssembly() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Smart Assembly &amp; Joint Integrity</div>
       <div className="lbl" style={{marginBottom:8}}>Smart Assembly &amp; Joint Integrity</div>
-      <h1>Governed intelligence from torque to sign-off</h1>
+      <HeroSignature title="Smart Assembly" backHref="/manufacturing" backLabel="Back to Manufacturing" />
+      <p className="hero-tagline">Governed intelligence from torque to sign-off</p>
       <p className="lead">From tool data capture and joint monitoring through fault diagnosis, process adjustment and sign-off, with every process change and non-conformance requiring engineer approval.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>

@@ -98,7 +98,7 @@ export default function BuildStepsScroll() {
   }, [])
 
   return (
-    <section ref={sectionRef} className="band mist build-scroll" data-scroll-section>
+    <section ref={sectionRef} className="band build-scroll" data-scroll-section>
       <div ref={wrapRef} className="wrap build-scroll-wrap">
         <div className="head">
           <div className="lbl">How it works</div>

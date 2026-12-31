@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'ICARUS: the intelligence and model layer | Nuroen',
@@ -13,7 +14,8 @@ export default function Icarus() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Platform / ICARUS</div>
         <div className="lbl" style={{marginBottom:8}}>ICARUS</div>
-        <h1>The intelligence and model layer</h1>
+        <HeroSignature title="ICARUS" backHref="/platform" backLabel="Back to Platform" />
+        <p className="hero-tagline">The intelligence and model layer</p>
         <p className="lead">ICARUS is the engine inside Nuroen. It turns plain-English instructions into step-by-step workflows and picks the right AI model for each task.</p>
         <div style={{marginTop:18}}><span className="badge soft">Status to be confirmed</span></div>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link></div>

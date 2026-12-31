@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in inpatient, surgery and discharge | Nuroen', description: 'Governed AI agents for admission, care coordination, billing and recovery.' }
 export default function InpatientSurgeryAndDischarge() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Inpatient, Surgery &amp; Discharge</div>
       <div className="lbl" style={{marginBottom:8}}>Inpatient, Surgery &amp; Discharge</div>
-      <h1>Governed intelligence from admission to billing</h1>
+      <HeroSignature title="Inpatient, Surgery & Discharge" backHref="/healthcare" backLabel="Back to Healthcare" />
+      <p className="hero-tagline">Governed intelligence from admission to billing</p>
       <p className="lead">From admission and surgical scheduling through care coordination, discharge planning and billing, with every clinical and financial decision controlled by qualified staff.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/healthcare">Back to Healthcare</Link></div>
     </div></section>

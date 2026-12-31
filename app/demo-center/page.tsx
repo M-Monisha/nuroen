@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
+import { EdBand, EdEyebrow, EdPillRows } from '@/components/EditorialSections'
 
 export const metadata: Metadata = {
   title: 'AI agent demos: Demo Center | Nuroen',
@@ -10,29 +12,63 @@ export const metadata: Metadata = {
 export default function DemoCenter() {
   return (
     <>
-      <section className="phero"><div className="wrap">
-        <div className="crumb"><Link href="/">Home</Link> / Resources / Demo Center</div>
-        <div className="lbl" style={{marginBottom:8}}>Demo Center</div>
-        <h1>See Nuroen solutions working</h1>
-        <p className="lead">Watch a solution run, or ask for a live demo on your own workflow, with your approvals and record.</p>
-        <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link></div>
-      </div></section>
-
-      <section className="band"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">How demos work</div><h2 style={{marginTop:14}}>Three ways to see it</h2></div>
-        <div className="cards3">
-          <article data-reveal><h3>Watch</h3><p>Short recorded walkthroughs of solutions and products.</p></article>
-          <article data-reveal><h3>Try</h3><p>Start free in Nuroen and build your first agent.</p></article>
-          <article data-reveal><h3>Bring your workflow</h3><p>A live session built around one process your team runs today.</p></article>
+      <section className="phero">
+        <div className="wrap">
+          <div className="crumb">
+            <Link href="/">Home</Link> / Resources / Demo Center
+          </div>
+          <HeroSignature title="Demo Center" backHref="/" backLabel="Back to Home" />
+          <div className="hs-body">
+            <p className="cp-intro">
+              Watch a solution run, or ask for a live demo on your own workflow, with your approvals and record.
+            </p>
+            <div className="cp-ctas">
+              <Link className="btn solid" href="/contact">
+                Book a workflow demo
+              </Link>
+              <Link className="btn ghost" href="/accelerators">
+                Solution Accelerators
+              </Link>
+            </div>
+          </div>
         </div>
-        <div className="ph">Nuroen to supply the list of recorded demos for this page.</div>
-      </div></section>
+      </section>
 
-      <section className="band mist" id="faq"><div className="wrap faq">
-        <div className="head" style={{marginBottom:30}}><div className="lbl">FAQ</div><h2 style={{marginTop:14}}>Frequently asked questions</h2></div>
-        <details><summary>What happens in a workflow demo?</summary><p>A 30-minute session built around one process your team runs today, showing it with your approvals, freedom levels and the step-by-step record.</p></details>
-        <details><summary>Can we try Nuroen ourselves?</summary><p>Yes. Start free from the Pricing page and build your first agent.</p></details>
-      </div></section>
+      <EdPillRows
+        tone="cream"
+        eyebrow="How demos work"
+        heading="Three ways to see it"
+        icon="eye"
+        items={[
+          { title: 'Watch', body: 'Short recorded walkthroughs of solutions and products.', icon: 'eye' },
+          { title: 'Try', body: 'Start free in Nuroen and build your first agent.', icon: 'zap' },
+          {
+            title: 'Bring your workflow',
+            body: 'A live session built around one process your team runs today.',
+            icon: 'workflow',
+          },
+        ]}
+        footerNote="Nuroen to supply the list of recorded demos for this page."
+      />
+
+      <EdBand tone="stone" id="faq">
+        <div className="faq">
+          <div style={{ marginBottom: 24 }}>
+            <EdEyebrow label="FAQ" icon="compass" />
+            <h2 className="ed-h2">Frequently asked questions</h2>
+          </div>
+          <details>
+            <summary>What happens in a workflow demo?</summary>
+            <p>
+              A 30-minute session built around one process your team runs today, showing it with your approvals, freedom levels and the step-by-step record.
+            </p>
+          </details>
+          <details>
+            <summary>Can we try Nuroen ourselves?</summary>
+            <p>Yes. Start free from the Pricing page and build your first agent.</p>
+          </details>
+        </div>
+      </EdBand>
 
       <CtaBand />
     </>

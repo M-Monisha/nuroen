@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 
 export const metadata: Metadata = {
   title: 'AI in insurance: underwriting and claims | Nuroen',
@@ -14,7 +15,8 @@ export default function Insurance() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Insurance</div>
         <div className="lbl" style={{marginBottom:8}}>Insurance</div>
-        <h1>From quote to claim to renewal, with a person in charge of every decision that matters</h1>
+        <HeroSignature title="Insurance" backHref="/solutions" backLabel="Back to Solutions" />
+        <p className="hero-tagline">From quote to claim to renewal, with a person in charge of every decision that matters</p>
         <p className="lead">Five lifecycle solutions for insurers, covering motor, health, commercial, life and embedded insurance.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/consulting">Talk to a consultant</Link></div>
       </div></section>
@@ -31,11 +33,11 @@ export default function Insurance() {
         </div>
       </div></section>
 
-      <section className="band"><div className="wrap">
+      <section className="band mist"><div className="wrap">
         <div className="sec-head" data-reveal><div><div className="lbl">AI in insurance</div><h2 style={{marginTop:14}}>Where AI agents help insurers</h2></div><div className="prose"><p>Insurance is a chain of judgements supported by a mountain of paperwork: submissions, evidence, claims documents, estimates and renewals. AI agents can read, check and organise that material at volume, so underwriters and adjusters spend their time on decisions.</p><p>On Nuroen, payouts above your limits, fraud signals, declines and coverage exceptions always stop for a person. A full record of each agent step and approval supports regulatory oversight.</p></div></div>
       </div></section>
 
-      <section className="band mist"><div className="wrap">
+      <section className="band"><div className="wrap">
         <div className="head" data-reveal><div className="lbl">How it works in Insurance</div><h2 style={{marginTop:14}}>Agents across the lifecycle, people where it matters</h2></div>
         <div className="cards3">
           <article data-reveal><h3>One shared record</h3><p>Every agent in the lifecycle works on the same case, so nothing is re-keyed or lost between teams.</p></article>
@@ -44,7 +46,7 @@ export default function Insurance() {
         </div>
       </div></section>
 
-      <section className="band" id="faq"><div className="wrap faq">
+      <section className="band mist" id="faq"><div className="wrap faq">
         <div className="head" style={{marginBottom:30}}><div className="lbl">FAQ</div><h2 style={{marginTop:14}}>Frequently asked questions</h2></div>
         <details><summary>How is AI used in insurance?</summary><p>AI agents read submissions and claims, check cover and appetite, compare estimates, flag fraud signals and prepare files for underwriters and adjusters. People make the decisions.</p></details>
         <details><summary>Can an AI agent pay a claim?</summary><p>Only within limits you set. Payouts above your limit, and any claim with a fraud signal, wait for a named approver.</p></details>

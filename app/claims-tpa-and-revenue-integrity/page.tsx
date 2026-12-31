@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in claims, TPA and revenue integrity | Nuroen', description: 'Governed AI agents for authorization, coding, billing and denial recovery.' }
 export default function ClaimsTpaAndRevenueIntegrity() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Claims, TPA &amp; Revenue Integrity</div>
       <div className="lbl" style={{marginBottom:8}}>Claims, TPA &amp; Revenue Integrity</div>
-      <h1>Governed intelligence across the revenue cycle</h1>
+      <HeroSignature title="Claims, TPA & Revenue Integrity" backHref="/healthcare" backLabel="Back to Healthcare" />
+      <p className="hero-tagline">Governed intelligence across the revenue cycle</p>
       <p className="lead">From prior authorization and coding through claims submission, denial management and revenue integrity, with every financial decision approved by the right person.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/healthcare">Back to Healthcare</Link></div>
     </div></section>

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import {
   ArrowRight,
+  Box,
   Compass,
   Cpu,
   Database,
@@ -13,15 +14,41 @@ import {
   Mic,
   Plug,
   Server,
+  Share2,
   ShieldCheck,
   Sparkles,
   Target,
   UserCheck,
   Workflow,
+  Zap,
 } from 'lucide-react'
 import type { ComponentType } from 'react'
 import pages from '@/data/content.json'
 import VoiceVisual from '@/components/VoiceVisual'
+import HeroSignature from '@/components/HeroSignature'
+import BulletText from '@/components/BulletText'
+import PageVisual from '@/components/visuals/PageVisual'
+import AgentLifecycleCycle from '@/components/AgentLifecycleCycle'
+import OpsWorkflowTimeline from '@/components/OpsWorkflowTimeline'
+import OpsAccountabilityTimelines from '@/components/OpsAccountabilityTimelines'
+import IcarusOverview from '@/components/IcarusOverview'
+import ModelGovernanceSplit from '@/components/ModelGovernanceSplit'
+import IcarusVoiceCapabilities from '@/components/IcarusVoiceCapabilities'
+import IcarusVoiceWorkflow from '@/components/IcarusVoiceWorkflow'
+import OrchestrationDarkGrid from '@/components/OrchestrationDarkGrid'
+import RuntimeControlPath from '@/components/RuntimeControlPath'
+import CreditOriginationFlow from '@/components/CreditOriginationFlow'
+import OrchestrationCloserLook from '@/components/OrchestrationCloserLook'
+import ContinuedContentPage from '@/components/ContinuedContentPage'
+
+const COMPLETED_CONTENT_PAGES = new Set([
+  '/platform/agent-os',
+  '/platform/ops-workbench',
+  '/platform/icarus',
+  '/platform/icarus-voice',
+  '/platform/orchestration',
+  '/platform/runtime-governance',
+])
 
 const norm = (s: string) => s.replace(/^Explore /, '').toLowerCase()
 const overview: Record<string, string> = { solutions: '/solutions', platform: '/platform', consulting: '/consulting' }
@@ -56,6 +83,9 @@ const isArrowChain = (text?: string) => !!text && text.split('→').length >= 3
 const isSequentialHeading = (h: string) => /^(from |how |the runtime control path)/i.test(h)
 
 export default function ContentPage({ url }: { url: string }) {
+  if (!COMPLETED_CONTENT_PAGES.has(url)) {
+    return <ContinuedContentPage url={url} />
+  }
   const page = find(url)
   if (!page) notFound()
   const [primary, secondary] = page.cta
@@ -84,6 +114,38 @@ export default function ContentPage({ url }: { url: string }) {
     const cardItems = x.items.map(split).filter((m): m is RegExpMatchArray => !!m)
     const numbered = isSequentialHeading(x.h)
 
+    if (x.h === 'Designed for how enterprises work') {
+      return (
+        <div className="cp-block" key={x.h} id={anchors[x.h]}>
+          <h2>{x.h}</h2>
+          <div className="cp-duo">
+            <div className="cp-duo-item">
+              <span className="cp-duo-icon" aria-hidden="true">
+                <Layers size={22} strokeWidth={1.75} />
+              </span>
+              <p className="cp-duo-copy">
+                <strong>Start with a single controlled use case,</strong>{' '}
+                <span>then extend it across related workflows.</span>
+              </p>
+            </div>
+            <span className="cp-duo-div" aria-hidden="true" />
+            <div className="cp-duo-item">
+              <span className="cp-duo-icon" aria-hidden="true">
+                <Share2 size={22} strokeWidth={1.75} />
+              </span>
+              <p className="cp-duo-copy">
+                <strong>Connect to existing applications</strong>{' '}
+                <span>
+                  through supported integrations and choose an appropriate deployment architecture
+                  for your data and infrastructure requirements.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
     return (
       <div className={`cp-block${isPaired ? ' cp-block-pair' : ''}`} key={x.h} id={anchors[x.h]}>
         {isPaired && (
@@ -91,8 +153,53 @@ export default function ContentPage({ url }: { url: string }) {
             <HeadingIcon size={20} strokeWidth={1.8} />
           </div>
         )}
-        <h2>{x.h}</h2>
+        {!(url === '/platform/runtime-governance' && (x.h === 'Governance at multiple levels' || x.h === 'The runtime control path')) && <h2>{x.h}</h2>}
         {showVoiceVisual && voiceSteps.length > 0 && <VoiceVisual steps={voiceSteps} />}
+        {showVoiceVisual && url !== '/platform/icarus-voice' && <PageVisual url={url} />}
+        {url === '/platform/agent-os' && x.h === 'From individual agents to enterprise systems' ? (
+          <AgentLifecycleCycle />
+        ) : url === '/platform/ops-workbench' && x.h === 'Bring operational context together' ? (
+          <OpsWorkflowTimeline />
+        ) : url === '/platform/icarus' && x.h === 'How ICARUS is built' ? (
+          <IcarusOverview />
+        ) : url === '/platform/orchestration' && x.h === 'Design the flow of work' ? (
+          <OrchestrationDarkGrid />
+        ) : url === '/platform/runtime-governance' && x.h === 'The runtime control path' ? (
+          <RuntimeControlPath />
+        ) : url === '/platform/runtime-governance' && x.h === 'Governance at multiple levels' ? (
+          <div className="grp-list">
+            {x.items.map((b, i) => {
+              const m = split(b)
+              if (!m) return null
+              const rowIcons = [ShieldCheck, Box, Zap, Layers]
+              const RowIcon = rowIcons[i % rowIcons.length]
+              return (
+                <div key={m[1]} className="grp-row">
+                  <div className="grp-head">
+                    <span className="grp-icon" aria-hidden="true">
+                      <RowIcon size={18} strokeWidth={1.85} />
+                    </span>
+                    <h3 className="grp-title">{m[1]}</h3>
+                  </div>
+                  <span className="grp-divider" aria-hidden="true" />
+                  <div className="grp-desc">
+                    <BulletText text={m[2]} />
+                  </div>
+                  <svg
+                    className="grp-arcs"
+                    viewBox="0 0 140 80"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <circle cx="136" cy="84" r="46" stroke="currentColor" strokeWidth="1" />
+                    <circle cx="136" cy="84" r="70" stroke="currentColor" strokeWidth="1" />
+                    <circle cx="136" cy="84" r="94" stroke="currentColor" strokeWidth="1" />
+                  </svg>
+                </div>
+              )
+            })}
+          </div>
+        ) : (
         <div className={isPlain ? 'cp-text' : `cp-cards cp-cards-v2${cardItems.length === 4 ? ' cp-grid-2' : ''}`}>
           {x.items.map((b, i) => {
             const m = split(b)
@@ -107,7 +214,7 @@ export default function ContentPage({ url }: { url: string }) {
                     {numbered && <span className="cp-vcard-num">0{i + 1}</span>}
                   </div>
                   <h3>{m[1]}</h3>
-                  <p>{m[2]}</p>
+                  <BulletText text={m[2]} />
                 </div>
               )
             }
@@ -137,26 +244,79 @@ export default function ContentPage({ url }: { url: string }) {
                 </div>
               )
             }
-            return <p key={i}>{b.p}</p>
+            return <BulletText key={i} text={b.p} />
           })}
         </div>
+        )}
       </div>
     )
   }
 
+  const sectionKey = url.split('/')[1]
+  const parentMap: Record<string, { href: string; label: string }> = {
+    platform: { href: '/platform', label: 'Back to Platform' },
+    solutions: { href: '/solutions', label: 'Back to Solutions' },
+    consulting: { href: '/consulting', label: 'Back to Consulting' },
+  }
+  const parent = parentMap[sectionKey] ?? { href: '/', label: 'Back to Home' }
+
   return (
     <>
-      <section className="phero"><div className="wrap">
-        <p className="lbl">{page.title}</p>
-        <h1 className="cp-h1">{page.head}</h1>
-        {intro.map((b, i) => <p key={i} className="cp-intro">{b.p}</p>)}
-        <div className="cp-ctas">
-          <Link className="btn solid" href="/contact">{primary}</Link>
-          {secondary && <Link className="btn ghost" href={href(secondary)}>{secondary}</Link>}
+      <section className="phero">
+        <div className="wrap">
+          <HeroSignature title={page.title} backHref={parent.href} backLabel={parent.label} />
+          <div className="hs-body">
+            {intro.map((b, i) => (
+              <p key={i} className="cp-intro">{b.p}</p>
+            ))}
+            <div className="cp-ctas">
+              <Link className="btn solid" href="/contact">{primary}</Link>
+              {secondary && <Link className="btn ghost" href={href(secondary)}>{secondary}</Link>}
+            </div>
+          </div>
         </div>
-      </div></section>
+      </section>
       {rows.map((row, rowIdx) => (
-        <section className="cp-sec" key={row[0].h}><div className={`wrap${row.length > 1 ? ' cp-pair' : ''}`}>{row.map(x => block(x, row.length > 1, rowIdx === 0 && url === '/platform/icarus-voice'))}</div></section>
+        <section
+          className={`cp-sec${
+            url === '/platform/runtime-governance' && row[0].h === 'Governance at multiple levels'
+              ? ' glv-sec'
+              : url === '/platform/runtime-governance' && row[0].h === 'The runtime control path'
+                ? ' rcpg-sec'
+                : url === '/platform/runtime-governance' && row[0].h === 'Governance in practice: governed credit origination'
+                  ? ' cof-sec'
+                  : ''
+          }`}
+          key={row[0].h}
+        >
+          {url === '/platform/runtime-governance' && row[0].h === 'Governance in practice: governed credit origination' ? (
+            <div className="wrap">
+              <CreditOriginationFlow />
+            </div>
+          ) : url === '/platform/ops-workbench' && row[0].h === 'Where it fits' ? (
+            <div className="wrap">
+              <OpsAccountabilityTimelines />
+            </div>
+          ) : url === '/platform/icarus' && row[0].h === 'Model intelligence, orchestration and governance' ? (
+            <div className="wrap">
+              <ModelGovernanceSplit />
+            </div>
+          ) : url === '/platform/orchestration' && row[0].h === 'Example: a lending workflow' ? (
+            <div className="wrap">
+              <OrchestrationCloserLook />
+            </div>
+          ) : url === '/platform/icarus-voice' && row[0].h === 'From conversation to execution' ? (
+            <div className="wrap">
+              <IcarusVoiceWorkflow />
+            </div>
+          ) : url === '/platform/icarus-voice' && row[0].h === 'Where voice creates value' ? (
+            <div className="wrap">
+              <IcarusVoiceCapabilities />
+            </div>
+          ) : (
+            <div className={`wrap${row.length > 1 ? ' cp-pair' : ''}`}>{row.map((x, colIdx) => block(x, row.length > 1, rowIdx === 0 && colIdx === 0))}</div>
+          )}
+        </section>
       ))}
       <section className="cp-end"><div className="wrap"><div className="cp-box">
         {block(last)}

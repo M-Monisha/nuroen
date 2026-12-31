@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in trade finance and working capital | Nuroen', description: 'Governed AI agents for trade execution, compliance and financing.' }
 export default function TradeFinance() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Trade Finance &amp; Working Capital</div>
       <div className="lbl" style={{marginBottom:8}}>Trade Finance &amp; Working Capital</div>
-      <h1>Governed agents for trade and working capital</h1>
+      <HeroSignature title="Trade Finance & Working Capital" backHref="/banking" backLabel="Back to Banking & Payments" />
+      <p className="hero-tagline">Governed agents for trade and working capital</p>
       <p className="lead">Trade finance runs on documents: letters of credit, invoices, bills of lading and certificates that must agree with each other and with the rules. Nuroen agents read and compare them, run the checks your compliance team requires and prepare each transaction for a decision.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>

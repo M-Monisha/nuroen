@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import CtaBand from '@/components/CtaBand'
+import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in engineered and custom fasteners | Nuroen', description: 'Governed AI agents for RFQ, feasibility, tooling and qualification.' }
 export default function EngineeredFasteners() {
   return (<>
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Engineered &amp; Custom Fasteners</div>
       <div className="lbl" style={{marginBottom:8}}>Engineered &amp; Custom Fasteners</div>
-      <h1>Governed intelligence from RFQ to qualified part</h1>
+      <HeroSignature title="Engineered & Custom Fasteners" backHref="/manufacturing" backLabel="Back to Manufacturing" />
+      <p className="hero-tagline">Governed intelligence from RFQ to qualified part</p>
       <p className="lead">From request for quote and drawing intake through feasibility, tooling, production and qualification, with engineering approvals at every stage that carries quality or cost risk.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>
