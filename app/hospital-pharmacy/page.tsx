@@ -7,12 +7,12 @@ export default function HospitalPharmacy() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Hospital &amp; Clinic Pharmacy</div>
       <div className="lbl" style={{marginBottom:8}}>Hospital &amp; Clinic Pharmacy</div>
-      <h1>Governed intelligence from prescription to dispensing.</h1>
+      <h1>Governed intelligence from prescription to dispensing</h1>
       <p className="lead">From prescription intake and verification through dispensing, inventory management and refill, with dispensing decisions always with qualified pharmacists.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/healthcare">Back to Healthcare</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one prescription record.</h2></div>
+      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one prescription record</h2></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Prescription intake</h3><p>Verification · Drug interactions · Insurance</p></div>
         <div><b>02</b><h3>Fulfillment</h3><p>Picking · Dispensing · Labelling</p></div>

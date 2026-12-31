@@ -1,47 +1,300 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import {
+  ArrowRight,
+  Building2,
+  Check,
+  Clock,
+  Cpu,
+  Layers,
+  Mic,
+  User,
+  Users,
+  Wrench,
+} from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
 
 export const metadata: Metadata = {
-  title: 'AI agent pricing: plans and credits | Nuroen',
-  description: 'Free, Starter, Growth, Max and Enterprise plans, with credit top-ups and 15% off annual billing.',
+  title: 'AI agent pricing: Enterprise, SaaS & B2C routes | Nuroen',
+  description:
+    'Nuroen pricing is structured into three routes: Enterprise (custom quotes), SaaS for small businesses (coming soon), and B2C for individuals (coming soon), including product-specific pricing for Agent OS and Operations Workbench.',
 }
+
+const routes = [
+  {
+    id: 'enterprise',
+    name: 'Enterprise route',
+    badge: 'Custom quotes',
+    audience: 'For large and regulated organizations',
+    icon: Building2,
+    dark: true,
+    summary:
+      'Tailored agreements scoped to your deployment model, compliance obligations, volumes and SLAs.',
+    features: [
+      'Custom capacity, credits and contractual SLA',
+      'Private VPC, own-cloud, on-premises or offline deployment',
+      'Bring your own models and providers',
+      'Enterprise SSO, secrets vault integration and audit logs',
+      'Dedicated governance controls and solution engineering',
+    ],
+    footerLabel: 'Enterprise pricing',
+    footerValue: 'Custom quote',
+    href: '/contact',
+    linkText: 'Request a custom quote',
+  },
+  {
+    id: 'saas',
+    name: 'SaaS route',
+    badge: 'Coming soon',
+    audience: 'For small businesses & growing teams',
+    icon: Users,
+    dark: false,
+    summary:
+      'Managed cloud pricing for teams running governed workflows and product-specific tools without custom infrastructure.',
+    features: [
+      'Hosted on Nuroen cloud (AWS Mumbai)',
+      'Shared team workspaces and multi-agent workflows',
+      'Product-specific plans (e.g. Agent OS & Operations Workbench)',
+      'Monthly credit allowances with optional top-ups',
+      'Built-in approvals, audit records and budget limits',
+    ],
+    footerLabel: 'SaaS pricing',
+    footerValue: 'Coming soon',
+  },
+  {
+    id: 'b2c',
+    name: 'B2C route',
+    badge: 'Coming soon',
+    audience: 'For individuals, solo builders & evaluators',
+    icon: User,
+    dark: false,
+    summary:
+      'Simple individual pricing for exploring Agent OS, prototyping workflows and running personal automations.',
+    features: [
+      'Self-serve personal workspace',
+      'Accessible entry tier for building and testing agents',
+      'Clear usage limits and spend protection',
+      'Optional credit packs when usage grows',
+      'Seamless upgrade path into the SaaS route',
+    ],
+    footerLabel: 'B2C pricing',
+    footerValue: 'Coming soon',
+  },
+]
+
+const products = [
+  {
+    icon: Layers,
+    name: 'Agent OS',
+    status: 'Available',
+    desc: 'Build, orchestrate, govern and deploy enterprise AI agents.',
+    href: '/platform/agent-os',
+    tiers: [
+      { route: 'B2C', value: 'Coming soon' },
+      { route: 'SaaS', value: 'Coming soon' },
+      { route: 'Enterprise', value: 'Custom quote' },
+    ],
+  },
+  {
+    icon: Wrench,
+    name: 'Operations Workbench',
+    status: 'Early Access',
+    desc: 'Operational intelligence, visibility and management for running workflows.',
+    href: '/platform/ops-workbench',
+    tiers: [
+      { route: 'SaaS', value: 'Coming soon' },
+      { route: 'Enterprise', value: 'Custom quote' },
+    ],
+  },
+  {
+    icon: Cpu,
+    name: 'Icarus',
+    status: 'Core layer',
+    desc: 'Nuroen’s intelligence and model layer powering routing and workflow execution.',
+    href: '/platform/icarus',
+    tiers: [
+      { route: 'B2C / SaaS', value: 'Bundled · Coming soon' },
+      { route: 'Enterprise', value: 'Custom quote (BYOM)' },
+    ],
+  },
+  {
+    icon: Mic,
+    name: 'Icarus Voice',
+    status: 'New',
+    desc: 'Voice agents for talk, phone and live assist connected to governed workflows.',
+    href: '/platform/icarus-voice',
+    tiers: [
+      { route: 'SaaS', value: 'Coming soon' },
+      { route: 'Enterprise', value: 'Custom quote' },
+    ],
+  },
+]
 
 export default function Pricing() {
   return (
     <>
-      <section className="phero"><div className="wrap">
-        <div className="crumb"><Link href="/">Home</Link> / Pricing</div>
-        <div className="lbl" style={{marginBottom:8}}>Pricing</div>
-        <h1>Plans and credits.</h1>
-        <p className="lead">Start free, pay monthly as you grow, or talk to us about Enterprise. Save 15% when you pay annually.</p>
-        <div className="ctas" style={{marginTop:30}}><a className="btn solid" href="https://www.nuroen.ai/signup?source=nuroen.com">Start free</a><Link className="btn ghost" href="/contact">Book a workflow demo</Link></div>
-      </div></section>
-
-      <section className="band" id="trial"><div className="wrap">
-        <div className="plans">
-          <article data-reveal><div className="lbl">Free</div><div className="price">$0<small></small></div><ul><li>1,500 trial credits</li><li>5 agents · 1 seat</li><li>Hard stop at limit</li><li>No top-ups</li></ul><a className="btn solid" href="https://www.nuroen.ai/signup?source=nuroen.com">Start free</a></article>
-          <article data-reveal><div className="lbl">Starter</div><div className="price">$15<small>/mo</small></div><ul><li>5,000 credits / month</li><li>20 agents · 1 seat</li><li>Top-ups on</li></ul><a className="btn ghost" href="https://www.nuroen.ai/signup?source=nuroen.com">Choose Starter</a></article>
-          <article className="hl" data-reveal><div className="lbl">Growth</div><div className="price">$49<small>/mo</small></div><ul><li>20,000 credits / month</li><li>50 agents · 3 seats</li><li>Team collaboration</li><li>Multi-agent orchestration</li></ul><a className="btn solid" href="https://www.nuroen.ai/signup?source=nuroen.com">Choose Growth</a></article>
-          <article data-reveal><div className="lbl">Max</div><div className="price">$199<small>/mo</small></div><ul><li>90,000 credits / month</li><li>100 agents · 10 seats</li><li>Top-ups on</li><li>Priority routing</li></ul><a className="btn ghost" href="https://www.nuroen.ai/signup?source=nuroen.com">Choose Max</a></article>
-          <article data-reveal id="enterprise"><div className="lbl">Enterprise</div><div className="price">Custom<small></small></div><ul><li>Custom credits</li><li>Unlimited agents</li><li>Bring your own models and providers</li><li>On-premises · SSO · SLA per contract</li><li>Icarus Voice: talk, phone, live assist</li></ul><Link className="btn solid" href="/contact">Talk to sales</Link></article>
+      <section className="phero pr-hero">
+        <div className="wrap">
+          <div className="crumb">
+            <Link href="/">Home</Link> / Pricing
+          </div>
+          <h1>Pricing by adoption route</h1>
+          <p className="lead">
+            Nuroen separates pricing into three clear routes — Enterprise for custom deployments,
+            SaaS for small businesses, and B2C for individuals — so every team sees only what
+            applies to them.
+          </p>
+          <div className="toc2">
+            <a href="#enterprise">Enterprise route</a>
+            <a href="#saas">SaaS route</a>
+            <a href="#b2c">B2C route</a>
+            <a href="#products">Product-specific pricing</a>
+            <a href="#faq">FAQ</a>
+          </div>
         </div>
-        <div className="ph">Plans and prices as shown in the Nuroen app, December 2026, in US dollars. Nuroen to confirm before launch.</div>
-      </div></section>
+      </section>
 
-      <section className="band mist"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">Credit top-ups</div><h2 style={{marginTop:14}}>Need more credits? Top up any time.</h2></div>
-        <div className="tblbox" data-reveal><table className="tbl"><thead><tr><th>Top-up</th><th>Credits</th><th>Price</th></tr></thead><tbody><tr><td>Small</td><td>4,000</td><td>$10</td></tr><tr><td>Medium</td><td>18,000</td><td>$40</td></tr><tr><td>Large</td><td>75,000</td><td>$150</td></tr></tbody></table></div>
-        <p className="lead" style={{marginTop:18,fontSize:15}}>Credits are used each time an agent runs. You can set warning and blocking limits, a monthly budget and a limit for each agent.</p>
-      </div></section>
+      <section className="band pr-band" id="routes">
+        <div className="wrap">
+          <div className="pr-head">
+            <span className="pr-pill">
+              <Clock size={13} aria-hidden="true" /> Public SaaS &amp; B2C pricing coming soon
+            </span>
+            <h2>Three clear pricing routes</h2>
+            <p className="lead">
+              Enterprises receive custom quotes. Public pricing for SaaS and B2C routes is being
+              finalized and will be listed directly under each route below.
+            </p>
+          </div>
 
-      <section className="band mist" id="faq"><div className="wrap faq">
-        <div className="head" style={{marginBottom:30}}><div className="lbl">FAQ</div><h2 style={{marginTop:14}}>Frequently asked questions</h2></div>
-        <details><summary>How does AI agent pricing work at Nuroen?</summary><p>Plans include a monthly allowance of credits. Credits are used each time an agent runs. You can top up any time, and set warning limits, a monthly budget and a limit for each agent.</p></details>
-        <details><summary>Is there a free plan?</summary><p>Yes. The Free plan includes 1,500 trial credits, 5 agents and 1 seat, with a hard stop at the limit.</p></details>
-        <details><summary>Is there a discount for annual billing?</summary><p>Yes, 15% when you pay annually.</p></details>
-        <details><summary>What does Enterprise add?</summary><p>Custom credits, unlimited agents, your own models and providers, on-premises deployment, single sign-on, a contractual SLA and Icarus Voice.</p></details>
-      </div></section>
+          <div className="pr-routes">
+            {routes.map(route => {
+              const Icon = route.icon
+              return (
+                <article
+                  key={route.id}
+                  id={route.id}
+                  className={`pr-route${route.dark ? ' is-ent' : ''}`}
+                >
+                  <div className="pr-route-top">
+                    <span className="pr-route-icon" aria-hidden="true">
+                      <Icon size={19} strokeWidth={1.8} />
+                    </span>
+                    <span className="pr-route-badge">{route.badge}</span>
+                  </div>
+
+                  <div>
+                    <h3>{route.name}</h3>
+                    <p className="pr-route-aud">{route.audience}</p>
+                    <p className="pr-route-sum">{route.summary}</p>
+                  </div>
+
+                  <ul className="pr-route-list">
+                    {route.features.map(item => (
+                      <li key={item}>
+                        <Check size={15} aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="pr-route-foot">
+                    <div>
+                      <span className="pr-foot-lbl">{route.footerLabel}</span>
+                      <strong>{route.footerValue}</strong>
+                    </div>
+                    {route.href && route.linkText && (
+                      <Link href={route.href} className="pr-route-link">
+                        {route.linkText} <ArrowRight size={14} aria-hidden="true" />
+                      </Link>
+                    )}
+                  </div>
+                </article>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="band mist pr-band" id="products">
+        <div className="wrap">
+          <div className="pr-head">
+            <h2>Product-specific pricing</h2>
+            <p className="lead">
+              How each Nuroen product maps across the Enterprise, SaaS and B2C routes.
+            </p>
+          </div>
+
+          <div className="pr-products">
+            {products.map(product => {
+              const Icon = product.icon
+              return (
+                <article key={product.name} className="pr-prod">
+                  <div className="pr-prod-top">
+                    <span className="pr-route-icon" aria-hidden="true">
+                      <Icon size={18} strokeWidth={1.8} />
+                    </span>
+                    <span className="pr-prod-status">{product.status}</span>
+                  </div>
+
+                  <div>
+                    <h3>
+                      <Link href={product.href}>{product.name}</Link>
+                    </h3>
+                    <p className="pr-prod-desc">{product.desc}</p>
+                  </div>
+
+                  <dl className="pr-prod-tiers">
+                    {product.tiers.map(t => (
+                      <div key={t.route}>
+                        <dt>{t.route}</dt>
+                        <dd>{t.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </article>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="band pr-band" id="faq">
+        <div className="wrap faq">
+          <div className="head" style={{ marginBottom: 24 }}>
+            <h2>Frequently asked questions</h2>
+          </div>
+          <details>
+            <summary>Why is pricing divided into Enterprise, SaaS and B2C routes?</summary>
+            <p>
+              Individual builders, small businesses and large enterprises buy and deploy AI very
+              differently. Separating B2C, SaaS and Enterprise keeps self-serve rates clear while
+              letting enterprises scope custom infrastructure, governance and SLAs.
+            </p>
+          </details>
+          <details>
+            <summary>When will SaaS and B2C prices be published?</summary>
+            <p>
+              Public SaaS and B2C pricing — including product-specific rates for Agent OS and
+              Operations Workbench — is coming soon and will be listed directly under each route.
+            </p>
+          </details>
+          <details>
+            <summary>How is Operations Workbench priced?</summary>
+            <p>
+              Operations Workbench is currently in Early Access and will carry dedicated pricing
+              under the SaaS route, with custom scoping included under the Enterprise route.
+            </p>
+          </details>
+          <details>
+            <summary>How do enterprises get a quote?</summary>
+            <p>
+              Enterprise pricing is quoted per deployment based on required products, hosting model
+              (private cloud, own cloud or on-premises), model providers, seats and SLA terms.
+            </p>
+          </details>
+        </div>
+      </section>
 
       <CtaBand />
     </>

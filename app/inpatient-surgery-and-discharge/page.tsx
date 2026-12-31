@@ -7,12 +7,12 @@ export default function InpatientSurgeryAndDischarge() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Inpatient, Surgery &amp; Discharge</div>
       <div className="lbl" style={{marginBottom:8}}>Inpatient, Surgery &amp; Discharge</div>
-      <h1>Governed intelligence from admission to billing.</h1>
+      <h1>Governed intelligence from admission to billing</h1>
       <p className="lead">From admission and surgical scheduling through care coordination, discharge planning and billing, with every clinical and financial decision controlled by qualified staff.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/healthcare">Back to Healthcare</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one inpatient record.</h2></div>
+      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one inpatient record</h2></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Admission</h3><p>Pre-auth · Bed management · Intake</p></div>
         <div><b>02</b><h3>Care coordination</h3><p>Orders · Consults · Monitoring</p></div>

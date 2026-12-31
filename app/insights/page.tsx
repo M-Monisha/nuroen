@@ -13,7 +13,7 @@ export default function Insights() {
     <>
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Resources / Blog</div>
-        <h1>Plain answers for teams putting AI agents to work.</h1>
+        <h1>Plain answers for teams putting AI agents to work</h1>
         <p className="lead">Articles by Nuroen's product, security and industry specialists. Each one is written for decision-makers, in plain language, and names its author.</p>
         <div className="chips" role="group" aria-label="Filter articles by topic">
           <button type="button" className="chip on" data-f="All">All</button>

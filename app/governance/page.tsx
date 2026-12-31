@@ -14,13 +14,13 @@ export default function Governance() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Platform / Runtime Governance</div>
         <div className="lbl" style={{marginBottom:8}}>Runtime Governance</div>
-        <h1>Control built into every agent, at run time.</h1>
+        <h1>Control built into every agent, at run time</h1>
         <p className="lead">You decide what each agent may do, what it may spend and who must approve. The rules are checked at the moment an agent acts, not afterwards, and every step is written down.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/trust">Trust &amp; Security</Link></div>
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">Freedom levels</div><h2 style={{marginTop:14}}>Four levels, from manual to full.</h2></div><p className="lead">Each agent has a freedom level. You raise it only when you are ready.</p></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">Freedom levels</div><h2 style={{marginTop:14}}>Four levels, from manual to full</h2></div><p className="lead">Each agent has a freedom level. You raise it only when you are ready.</p></div>
         <div className="cards2">
           <article data-reveal><div className="lbl">L0</div><h3>Manual</h3><p>A person runs every step.</p></article>
           <article data-reveal><div className="lbl">L1</div><h3>Assisted</h3><p>The agent suggests; a person acts.</p></article>
@@ -31,7 +31,7 @@ export default function Governance() {
       </div></section>
 
       <section className="band mist"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">Controls</div><h2 style={{marginTop:14}}>Every way you stay in control.</h2></div>
+        <div className="head" data-reveal><div className="lbl">Controls</div><h2 style={{marginTop:14}}>Every way you stay in control</h2></div>
         <div className="ctl">
           <div data-reveal><h3>Approval steps</h3><p>Important actions pause until a named person approves them.</p></div>
           <div data-reveal><h3>Risk × freedom gate</h3><p>Which risk levels stop an agent at each freedom level.</p></div>
@@ -43,7 +43,7 @@ export default function Governance() {
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">Industry guardrail packs</div><h2 style={{marginTop:14}}>Precautions for regulated work, applied per agent.</h2></div><p className="lead">Packs stack with your own policy controls.</p></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">Industry guardrail packs</div><h2 style={{marginTop:14}}>Precautions for regulated work, applied per agent</h2></div><p className="lead">Packs stack with your own policy controls.</p></div>
         <div className="cards3">
           <article data-reveal><div className="lbl">Healthcare</div><h3>PHI</h3><p>Precautions for patient health information.</p></article>
           <article data-reveal><div className="lbl">Finance</div><h3>SOX</h3><p>Precautions for financial reporting controls.</p></article>
@@ -56,7 +56,7 @@ export default function Governance() {
         <div className="stage"><div className="wrap">
           <div>
             <div className="lbl">Accountability</div>
-            <h2 style={{marginTop:14}}>Every step, on the record.</h2>
+            <h2 style={{marginTop:14}}>Every step, on the record</h2>
             <p className="lead" style={{marginTop:18}}>When an auditor asks what an agent did and who allowed it, the answer is already written down, in order, with evidence.</p>
           </div>
           <div>
@@ -67,7 +67,7 @@ export default function Governance() {
       </section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">Human in the loop</div><h2 style={{marginTop:14}}>Human-in-the-loop AI, designed in rather than bolted on.</h2></div><div className="prose"><p>Human-in-the-loop AI means a person reviews or approves certain AI actions before they take effect. Most companies agree with the idea; the difficulty is making it work at scale without slowing everything down.</p><p>Nuroen does it with freedom levels and a risk-by-freedom gate: you decide which risk levels stop an agent at each level of freedom. Low-risk steps flow; high-risk ones wait for the named approver. Every decision is recorded with who made it and when.</p></div></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">Human in the loop</div><h2 style={{marginTop:14}}>Human-in-the-loop AI, designed in rather than bolted on</h2></div><div className="prose"><p>Human-in-the-loop AI means a person reviews or approves certain AI actions before they take effect. Most companies agree with the idea; the difficulty is making it work at scale without slowing everything down.</p><p>Nuroen does it with freedom levels and a risk-by-freedom gate: you decide which risk levels stop an agent at each level of freedom. Low-risk steps flow; high-risk ones wait for the named approver. Every decision is recorded with who made it and when.</p></div></div>
       </div></section>
 
       <section className="band mist" id="faq"><div className="wrap faq">

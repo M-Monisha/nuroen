@@ -1,16 +1,21 @@
-import Image from 'next/image'
+import { ImagesScrollingAnimation } from '@/components/ui/images-scrolling-animation'
 
-const shots = [[2, 'Agent OS home dashboard'], [3, 'Describe an agent'], [1, 'Agent builder canvas'], [6, 'Set rules and limits'], [4, 'Action waiting for approval'], [7, 'Audit trail of a run'], [5, 'Ops Workbench unified view']] as const
+const shots = [
+  { title: 'Agent OS home dashboard', src: '/img/dash/2.png' },
+  { title: 'Describe an agent', src: '/img/dash/3.png' },
+  { title: 'Agent builder canvas', src: '/img/dash/1.png' },
+  { title: 'Set rules and limits', src: '/img/dash/6.png' },
+  { title: 'Action waiting for approval', src: '/img/dash/4.png' },
+  { title: 'Audit trail of a run', src: '/img/dash/7.png' },
+  { title: 'Ops Workbench unified view', src: '/img/dash/5.png' },
+]
 
 export default function DashGallery() {
   return (
-    <section className="dg"><div className="wrap dg-grid">
-      {shots.map(([n, name]) => (
-        <figure key={n}>
-          <Image src={`/img/dash/${n}.png`} alt={name} width={2000} height={1250} sizes="(max-width: 800px) 100vw, 560px" />
-          <figcaption>{name}</figcaption>
-        </figure>
-      ))}
-    </div></section>
+    <section className="dg isa-section">
+      <div className="wrap">
+        <ImagesScrollingAnimation items={shots} />
+      </div>
+    </section>
   )
 }

@@ -12,13 +12,13 @@ export default function Trust() {
     <>
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Platform / Trust &amp; Security</div>
-        <h1>Clear about where we stand.</h1>
+        <h1>Clear about where we stand</h1>
         <p className="lead">Security reviews go faster with facts. Here is what is in place today, what is in progress, and how to reach our security team.</p>
         <div className="ctas" style={{marginTop:30}}><a className="btn solid" href="#pack">Request the security pack</a><a className="btn ghost" href="mailto:security@nuroen.ai">security@nuroen.ai</a></div>
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">Security questions answered</div><h2 style={{marginTop:14}}>The first questions your security team will ask.</h2></div><p className="lead">Answers as published by Nuroen, December 2026.</p></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">Security questions answered</div><h2 style={{marginTop:14}}>The first questions your security team will ask</h2></div><p className="lead">Answers as published by Nuroen, December 2026.</p></div>
         <table className="qa" data-reveal>
           <thead><tr><th>Question</th><th>Answer</th></tr></thead>
           <tbody>
@@ -31,7 +31,7 @@ export default function Trust() {
             <tr><td>Card payments</td><td><span className="st">VIA PARTNER</span>Card payments are handled by Razorpay, which holds PCI DSS. Nuroen never stores card data.</td></tr>
             <tr><td>Audit logs</td><td><span className="st">AVAILABLE</span>Download your company's activity record from the portal.</td></tr>
             <tr><td>Uptime</td><td>Set in your contract. No public uptime percentage is published.</td></tr>
-            <tr><td>Contracts</td><td>Governed by the <a href="https://www.nuroen.com/terms">Terms of Use</a>, under Indian law.</td></tr>
+            <tr><td>Contracts</td><td>Governed by the <Link href="/terms">Terms of Use</Link>, under Indian law.</td></tr>
             <tr><td>Reporting a vulnerability</td><td>Email <a href="mailto:security@nuroen.ai">security@nuroen.ai</a>. Reports are acknowledged within 3 business days; confirmed critical issues are fixed within 7 days, high within 30 and medium within 90.</td></tr>
           </tbody>
         </table>
@@ -40,7 +40,7 @@ export default function Trust() {
       <section className="band mist" id="pack"><div className="wrap demo">
         <div data-reveal>
           <div className="lbl">Security pack</div>
-          <h2 style={{marginTop:14}}>Get the security pack for your review.</h2>
+          <h2 style={{marginTop:14}}>Get the security pack for your review</h2>
           <p className="lead" style={{marginTop:18}}>Architecture, data handling and deployment details for your security and procurement teams.</p>
         </div>
         <form data-form noValidate data-reveal>

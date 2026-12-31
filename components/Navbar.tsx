@@ -16,7 +16,7 @@ export default function Navbar() {
   }, [path])
 
   const groups = (m: (typeof menu)[number]) => m.groups.map(g => (
-    <div className={`nv-group${g.links.length > 4 ? ' wide' : ''}`} key={g.name}>
+    <div className="nv-group" key={g.name}>
       {g.name && <span className="nv-name">{g.name}</span>}
       {g.links.map(l => (
         <Link key={l.label} href={l.href} className="nv-item" onClick={() => {

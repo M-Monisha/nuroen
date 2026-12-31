@@ -21,10 +21,10 @@ export default function Footer() {
         </div>
         <div className="ft-legal">
           <Link href="/pricing">Pricing</Link>
-          <a href="https://www.nuroen.com/privacy">Privacy</a>
-          <a href="https://www.nuroen.com/terms">Terms</a>
-          <a href="https://www.nuroen.com/refund-policy">Refund Policy</a>
-          <span>© 2026 Atlasiops Technologies Private Limited. All rights reserved.</span>
+          <Link href="/privacy">Privacy</Link>
+          <Link href="/terms">Terms</Link>
+          <Link href="/refund-policy">Refund Policy</Link>
+          <span>© 2027 Atlasiops Technologies Private Limited. All rights reserved.</span>
         </div>
       </div>
     </footer>

@@ -14,14 +14,14 @@ export default function Banking() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Banking &amp; Payments</div>
         <div className="lbl" style={{marginBottom:8}}>Banking &amp; Payments</div>
-        <h1>Connected intelligence across banking product lifecycles.</h1>
+        <h1>Connected intelligence across banking product lifecycles</h1>
         <p className="lead">Five lifecycle solutions for banks, lenders and payment companies, from the first application to collections and retention.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/consulting">Talk to a consultant</Link></div>
       </div></section>
 
       <section className="band"><div className="wrap">
         <figure className="ibanner" data-reveal><Image src="/img/ind_bank.jpg" alt="Classical bank building" loading="lazy" width={1200} height={687} /></figure>
-        <div style={{marginTop:46}}><div className="sec-head" data-reveal><div><div className="lbl">Solutions</div><h2 style={{marginTop:14}}>5 lifecycle solutions for banking and payments.</h2></div><p className="lead">Each solution covers a whole lifecycle, with the agents, controls and approvals it needs.</p></div></div>
+        <div style={{marginTop:46}}><div className="sec-head" data-reveal><div><div className="lbl">Solutions</div><h2 style={{marginTop:14}}>5 lifecycle solutions for banking and payments</h2></div><p className="lead">Each solution covers a whole lifecycle, with the agents, controls and approvals it needs.</p></div></div>
         <div className="sols">
           <Link className="sol" href="/lending-and-credit" data-reveal><h3>Lending &amp; Credit</h3><p>Origination, underwriting, servicing and collections</p><span className="more">View solution →</span></Link>
           <Link className="sol" href="/cards-and-payments" data-reveal><h3>Cards &amp; Payments</h3><p>Issuance, disputes, settlement and retention</p><span className="more">View solution →</span></Link>
@@ -32,11 +32,11 @@ export default function Banking() {
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">AI in banking</div><h2 style={{marginTop:14}}>Where AI agents help banks and payment companies.</h2></div><div className="prose"><p>Most banking work is preparation: reading documents, checking them against policy, reconciling records and assembling a case for someone to decide. That is where AI agents help most. On Nuroen, specialised agents do that preparation across the whole product lifecycle, from the first application to collections, and every decision that carries credit, fraud or compliance risk waits for the person you name.</p><p>Because the agents share one record per customer or product, a lending file or a card dispute keeps its full history as it moves between teams. Your auditors and regulators can see what each agent did and who approved it.</p></div></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">AI in banking</div><h2 style={{marginTop:14}}>Where AI agents help banks and payment companies</h2></div><div className="prose"><p>Most banking work is preparation: reading documents, checking them against policy, reconciling records and assembling a case for someone to decide. That is where AI agents help most. On Nuroen, specialised agents do that preparation across the whole product lifecycle, from the first application to collections, and every decision that carries credit, fraud or compliance risk waits for the person you name.</p><p>Because the agents share one record per customer or product, a lending file or a card dispute keeps its full history as it moves between teams. Your auditors and regulators can see what each agent did and who approved it.</p></div></div>
       </div></section>
 
       <section className="band mist"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">How it works in Banking &amp; Payments</div><h2 style={{marginTop:14}}>Agents across the lifecycle, people where it matters.</h2></div>
+        <div className="head" data-reveal><div className="lbl">How it works in Banking &amp; Payments</div><h2 style={{marginTop:14}}>Agents across the lifecycle, people where it matters</h2></div>
         <div className="cards3">
           <article data-reveal><h3>One shared record</h3><p>Every agent in the lifecycle works on the same case, so nothing is re-keyed or lost between teams.</p></article>
           <article data-reveal><h3>Your policies at every step</h3><p>Your rules are checked when an agent acts, and important decisions wait for the right person.</p></article>

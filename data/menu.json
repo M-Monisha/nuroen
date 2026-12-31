@@ -4,81 +4,70 @@
   "href": "/platform",
   "groups": [
    {
-    "name": "Platform",
-    "links": [
-     {
-      "href": "/platform",
-      "label": "Overview & architecture",
-      "badge": "",
-      "sub": ""
-     }
-    ]
-   },
-   {
-    "name": "Products",
+    "name": "Core Technology",
     "links": [
      {
       "href": "/platform/agent-os",
       "label": "Agent OS",
       "badge": "Available",
-      "sub": ""
+      "sub": "Build, orchestrate, govern and deploy enterprise AI agents."
      },
      {
       "href": "/platform/ops-workbench",
-      "label": "Ops Workbench",
+      "label": "Operations Workbench",
       "badge": "Early Access",
-      "sub": ""
+      "sub": "Operational intelligence, visibility and management."
      },
      {
       "href": "/platform/icarus",
-      "label": "ICARUS",
+      "label": "Icarus",
       "badge": "",
-      "sub": ""
+      "sub": "Nuroen’s intelligence and model layer."
      },
      {
       "href": "/platform/icarus-voice",
       "label": "Icarus Voice",
       "badge": "New",
-      "sub": ""
+      "sub": "Voice agents: talk, phone and live assist."
      }
     ]
    },
    {
-    "name": "Capabilities",
+    "name": "Platform Capabilities",
     "links": [
      {
-      "href": "/platform/builder-and-studio",
-      "label": "Builder & Studio",
-      "badge": "",
-      "sub": ""
-     },
-     {
       "href": "/platform/orchestration",
-      "label": "Orchestration",
+      "label": "Agent & Multi-Agent Orchestration",
       "badge": "",
       "sub": ""
      },
      {
       "href": "/platform/runtime-governance",
-      "label": "Runtime Governance",
+      "label": "AI Governance & Runtime Controls",
       "badge": "",
       "sub": ""
      },
      {
       "href": "/platform/integrations",
-      "label": "Integrations",
-      "badge": "",
-      "sub": ""
-     },
-     {
-      "href": "/platform/deploy-and-sovereignty",
-      "label": "Deploy & Sovereignty",
+      "label": "Enterprise Integrations",
       "badge": "",
       "sub": ""
      },
      {
       "href": "/platform/trust-and-security",
-      "label": "Trust & Security",
+      "label": "Observability & Auditability",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/governance",
+      "label": "AI FinOps & Cost Management",
+      "badge": "",
+      "sub": ""
+     },
+     {
+      "href": "/platform/deploy-and-sovereignty",
+      "label": "Sovereign AI & Deployment",
       "badge": "",
       "sub": ""
      }
@@ -200,8 +189,8 @@
       "sub": ""
      },
      {
-      "href": "/consulting/selective-product-engineering",
-      "label": "Selective product engineering",
+      "href": "/consulting/strategic-product-development",
+      "label": "Strategic Product Development",
       "badge": "",
       "sub": ""
      }

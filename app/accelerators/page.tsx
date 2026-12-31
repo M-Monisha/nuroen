@@ -13,13 +13,13 @@ export default function Accelerators() {
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Resources / Solution Accelerators</div>
         <div className="lbl" style={{marginBottom:8}}>Solution Accelerators</div>
-        <h1>AI agent templates, blueprints and demos.</h1>
+        <h1>AI agent templates, blueprints and demos</h1>
         <p className="lead">Demos, templates, blueprints and reference architectures for each industry solution. Every asset is labelled honestly by how mature it is.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/demo-center">Visit the Demo Center</Link></div>
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">Types of accelerator</div><h2 style={{marginTop:14}}>Six ways to start faster.</h2></div>
+        <div className="head" data-reveal><div className="lbl">Types of accelerator</div><h2 style={{marginTop:14}}>Six ways to start faster</h2></div>
         <div className="cards3">
           <article data-reveal><h3>Proof of Concept (POC)</h3><p>Shows that a use case works and is worth it for your business.</p></article>
           <article data-reveal><h3>Proof of Technology (POT)</h3><p>Tests integration, performance, governance or execution in your environment.</p></article>
@@ -31,7 +31,7 @@ export default function Accelerators() {
       </div></section>
 
       <section className="band mist"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">Maturity labels</div><h2 style={{marginTop:14}}>You always know what you are looking at.</h2></div>
+        <div className="head" data-reveal><div className="lbl">Maturity labels</div><h2 style={{marginTop:14}}>You always know what you are looking at</h2></div>
         <div className="grid4">
           <article data-reveal><h3>Reference architecture</h3><p>A design pattern to adapt, not a finished product.</p></article>
           <article data-reveal><h3>Available template</h3><p>Built and ready to install.</p></article>
@@ -42,7 +42,7 @@ export default function Accelerators() {
       </div></section>
 
       <section className="band"><div className="wrap">
-        <div className="sec-head" data-reveal><div><div className="lbl">Prebuilt agents</div><h2 style={{marginTop:14}}>113 agents ready in the Nuroen catalog.</h2></div><p className="lead">Across HR, IT, Finance, Manufacturing and Marketing, installed in one click, then edited and published under your rules.</p></div>
+        <div className="sec-head" data-reveal><div><div className="lbl">Prebuilt agents</div><h2 style={{marginTop:14}}>113 agents ready in the Nuroen catalog</h2></div><p className="lead">Across HR, IT, Finance, Manufacturing and Marketing, installed in one click, then edited and published under your rules.</p></div>
         <div className="ctas" data-reveal><a className="btn solid" href="https://www.nuroen.ai/signup?source=nuroen.com">Browse the catalog in Nuroen</a></div>
       </div></section>
 

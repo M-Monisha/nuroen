@@ -7,12 +7,12 @@ export default function FastenerCatalog() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Standard &amp; Branded Fastener Catalog</div>
       <div className="lbl" style={{marginBottom:8}}>Standard &amp; Branded Fastener Catalog</div>
-      <h1>Governed intelligence from part inquiry to delivery.</h1>
+      <h1>Governed intelligence from part inquiry to delivery</h1>
       <p className="lead">From part matching and availability checks through order execution, delivery tracking and returns, with procurement approvals at the thresholds you set.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one order record.</h2></div>
+      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one order record</h2></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Part matching</h3><p>Search · Cross-reference · Selection</p></div>
         <div><b>02</b><h3>Availability &amp; pricing</h3><p>Stock check · Lead time · Quote</p></div>

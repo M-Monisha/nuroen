@@ -9,7 +9,6 @@ export default function SiteScripts() {
     const rows = [...document.querySelectorAll<HTMLElement>('#log .row')]
     const ledger = document.getElementById('ledger')
     const mobile = () => window.innerWidth < 900
-    const scrollSections = [...document.querySelectorAll<HTMLElement>('[data-scroll-section]')]
 
     function tick() {
       raf = null
@@ -32,22 +31,6 @@ export default function SiteScripts() {
       document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => {
         const r = el.getBoundingClientRect()
         el.style.setProperty('--p', clamp((vh * .92 - r.top) / (vh * .55)).toFixed(3))
-      })
-      scrollSections.forEach(section => {
-        const steps = section.querySelector<HTMLElement>('[data-scroll-steps]')
-        if (!steps) return
-        const articles = [...steps.querySelectorAll<HTMLElement>('article')]
-        let p = 1
-        if (!mobile()) {
-          const r = section.getBoundingClientRect()
-          const range = section.offsetHeight - vh
-          p = range > 0 ? clamp((90 - r.top) / range) : 1
-        }
-        steps.style.setProperty('--p', p.toFixed(4))
-        articles.forEach((article, i) => {
-          const threshold = i === 0 ? 0 : i / 3
-          article.classList.toggle('on', p >= threshold)
-        })
       })
     }
 

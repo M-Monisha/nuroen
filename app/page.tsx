@@ -13,7 +13,7 @@ export default function Home() {
     <>
       <section className="h-hero"><div className="wrap">
         <h1>{page.head}</h1>
-        <p className="h-sub">{b[0].p}</p>
+        <p className="h-sub">{b[0].p} {b[1].p}</p>
         <div className="h-ctas">
           <Link className="btn solid" href="/contact">{page.cta[0]}</Link>
           <Link className="btn ghost" href="/platform">Explore Platform</Link>
@@ -22,7 +22,6 @@ export default function Home() {
       <DashStack />
 
       <section className="h-sec"><div className="wrap">
-        <p className="h-lead">{b[1].p}</p>
         <h2>{b[2].h}</h2>
         <div className="h-three">
           {b.slice(3, 6).map((x, i) => {

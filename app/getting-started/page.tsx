@@ -12,7 +12,7 @@ export default function GettingStarted() {
     <>
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Getting started</div>
-        <h1>From one workflow and an AI proof of concept to a running solution.</h1>
+        <h1>From one workflow and an AI proof of concept to a running solution</h1>
         <p className="lead">Most companies start small: one workflow, shown working under their own rules, then a proof of concept, then a governed rollout.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><a className="btn ghost" href="https://www.nuroen.ai/signup?source=nuroen.com">Start free</a></div>
       </div></section>
@@ -28,7 +28,7 @@ export default function GettingStarted() {
       </div></section>
 
       <section className="band mist"><div className="wrap">
-        <div className="head" data-reveal><div className="lbl">Choose how to build</div><h2 style={{marginTop:14}}>Three engagement models.</h2></div>
+        <div className="head" data-reveal><div className="lbl">Choose how to build</div><h2 style={{marginTop:14}}>Three engagement models</h2></div>
         <div className="cards3">
           <article data-reveal><div className="lbl">Advisory</div><h3>Build with Nuroen</h3><p>Your team builds and adapts the solution on the Nuroen platform, starting from our templates and architectures, with our experts advising.</p></article>
           <article data-reveal><div className="lbl">Co-build</div><h3>Build together</h3><p>Your team and Nuroen's engineers build the solution side by side, so your people own it when it goes live.</p></article>

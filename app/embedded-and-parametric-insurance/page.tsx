@@ -7,12 +7,12 @@ export default function EmbeddedAndParametricInsurance() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Embedded &amp; Parametric Insurance</div>
       <div className="lbl" style={{marginBottom:8}}>Embedded &amp; Parametric Insurance</div>
-      <h1>Governed intelligence for event-driven cover.</h1>
+      <h1>Governed intelligence for event-driven cover</h1>
       <p className="lead">From event detection and policy issuance through verification and automatic settlement, with override decisions and exception handling always waiting for a named approver.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/insurance">Back to Insurance</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one event record.</h2></div>
+      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one event record</h2></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Issuance</h3><p>Trigger · Quote · Bind</p></div>
         <div><b>02</b><h3>Event monitoring</h3><p>Data feeds · Thresholds · Alerts</p></div>

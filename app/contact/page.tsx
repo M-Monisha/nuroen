@@ -11,7 +11,7 @@ export default function Contact() {
     <>
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Contact</div>
-        <h1>Bring one workflow. We'll show you how it runs under your rules.</h1>
+        <h1>Bring one workflow We'll show you how it runs under your rules</h1>
         <p className="lead">Tell us the process you have in mind. We'll come prepared to show it with your approvals, freedom levels and record.</p>
       </div></section>
 

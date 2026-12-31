@@ -7,12 +7,12 @@ export default function SmartAssembly() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Smart Assembly &amp; Joint Integrity</div>
       <div className="lbl" style={{marginBottom:8}}>Smart Assembly &amp; Joint Integrity</div>
-      <h1>Governed intelligence from torque to sign-off.</h1>
+      <h1>Governed intelligence from torque to sign-off</h1>
       <p className="lead">From tool data capture and joint monitoring through fault diagnosis, process adjustment and sign-off, with every process change and non-conformance requiring engineer approval.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/manufacturing">Back to Manufacturing</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one assembly record.</h2></div>
+      <div className="head" data-reveal><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one assembly record</h2></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Tool data capture</h3><p>Torque · Angle · Traceability</p></div>
         <div><b>02</b><h3>Joint monitoring</h3><p>Pass/fail · Trend · Alerts</p></div>

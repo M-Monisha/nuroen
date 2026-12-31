@@ -7,12 +7,12 @@ export default function CardsAndPayments() {
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Cards &amp; Payments</div>
       <div className="lbl" style={{marginBottom:8}}>Cards &amp; Payments</div>
-      <h1>Governed intelligence across the card lifecycle.</h1>
+      <h1>Governed intelligence across the card lifecycle</h1>
       <p className="lead">From issuance and onboarding to disputes, settlement and retention, with fraud and compliance decisions always waiting for a person.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>
     <section className="band"><div className="wrap">
-      <div className="sec-head" data-reveal><div><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one card state.</h2></div><p className="lead">Each stage has a specialised agent working on the same record.</p></div>
+      <div className="sec-head" data-reveal><div><div className="lbl">Lifecycle coverage</div><h2 style={{marginTop:14}}>Four stages, one card state</h2></div><p className="lead">Each stage has a specialised agent working on the same record.</p></div>
       <div className="life" data-reveal>
         <div><b>01</b><h3>Issuance &amp; onboarding</h3><p>KYC · Credit limit · Card activation</p></div>
         <div><b>02</b><h3>Transactions &amp; fraud</h3><p>Monitoring · Alerts · Decline handling</p></div>
