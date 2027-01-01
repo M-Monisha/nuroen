@@ -1,26 +1,34 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 
 /* VOICE: quiet authority — a trusted infrastructure partner
-   COLOUR and TYPE: pure black #000, white #fff, graphite #333, mist #F1EFEA only; Inter 400/500/600 */
+   COLOUR and TYPE: black #000, white #fff and lilac-tinted neutrals; Inter 400/500/600
+   LILAC RULE: pale surfaces carry a faint lilac pink undertone, and the saturated lilac
+   (--lilac on dark, --lilac-deep on light) marks only live, active or focused points.
+   Hovers on black or light controls turn lilac with black text, never black.
+   Photos and body text stay black and white, as do buttons at rest. Overrides: end of file. */
 :root {
   color-scheme: light;
   --ink: #000;
   --paper: #fff;
   --graphite: #333;
-  --mist: #F1EFEA;
+  --mist: #F4ECF5;
   --line: #d9d9d9;
   --mut: #5c5c5c;
   --surface-black: #000000;
   --surface-charcoal: #1E1E1E;
-  --surface-stone-deep: #D1CEC8;
-  --surface-stone-deep-edge: #CBC8C3;
+  --surface-stone-deep: #DAC8DA;
+  --surface-stone-deep-edge: #D4C2D4;
   --surface-white: #ffffff;
   --surface-rule-light: rgba(0, 0, 0, 0.12);
   --surface-rule-dark: rgba(255, 255, 255, 0.14);
+  --lilac: #DDB4E0;
+  --lilac-soft: #EBD3ED;
+  --lilac-deep: #87498D;
+  --plum: #2A1D2C;
   --t-hover: .22s;
   --ease-hover: cubic-bezier(.22, 1, .36, 1);
-  --hover-light-bg: #F4F1EC;
-  --hover-light-border: #1b1b1b;
+  --hover-light-bg: #F6EFF6;
+  --hover-light-border: #C98FCE;
   --hover-dark-bg: #2A2A2A;
   --hover-dark-border: rgba(255, 255, 255, .42)
 }
@@ -128,7 +136,7 @@ p {
 }
 
 .btn.solid:hover {
-  background: var(--graphite)
+  background: var(--lilac)
 }
 
 .btn.ghost {
@@ -1996,9 +2004,9 @@ details p {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -2014,9 +2022,9 @@ details p {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -3610,9 +3618,9 @@ textarea {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -3628,9 +3636,9 @@ textarea {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -3769,9 +3777,9 @@ textarea {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -3787,9 +3795,9 @@ textarea {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -3832,7 +3840,7 @@ textarea {
   --navy: #16203d;
   --blue: #2f55b5;
   --ink: #16203d;
-  --mist: #F1EFEA;
+  --mist: #F4ECF5;
   --line: #dde2ea;
   --graphite: #3d4660
 }
@@ -3855,7 +3863,7 @@ main {
 }
 
 .btn.solid:hover {
-  background: #264694
+  background: var(--lilac)
 }
 
 .nv {
@@ -4251,7 +4259,7 @@ a.nv-head:hover {
 }
 
 .phero .btn.ghost:hover {
-  background: #263255
+  background: var(--lilac)
 }
 
 .phero .badge {
@@ -4312,7 +4320,7 @@ a.nv-head:hover {
 }
 
 .cp-rel a:hover {
-  border-color: var(--navy)
+  border-color: var(--lilac)
 }
 
 .ft {
@@ -4725,7 +4733,7 @@ a.nv-head:hover {
 /* light heroes, so the navy header stands apart */
 .phero,
 .hm-hero {
-  background: radial-gradient(#ccd3e0 1px, transparent 1px) 0 0/24px 24px, #F1EFEA;
+  background: radial-gradient(#ccd3e0 1px, transparent 1px) 0 0/24px 24px, #F4ECF5;
   color: var(--navy);
   border-bottom: 1px solid var(--line)
 }
@@ -4807,8 +4815,8 @@ a.nv-head:hover {
 }
 
 .fx-pill:hover {
-  background: var(--navy);
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .fx-run {
@@ -4930,7 +4938,7 @@ main .cta-band.dark {
 }
 
 .btn.solid:hover {
-  background: #2a3660
+  background: var(--lilac)
 }
 
 .nv-cta {
@@ -5345,7 +5353,7 @@ main .cta-band.dark {
   --blue: #000;
   --ink: #000;
   --graphite: #333;
-  --mist: #F1EFEA;
+  --mist: #F4ECF5;
   --line: #e2e2e2;
   --accent: #000;
   --accent-hover: #000
@@ -5375,16 +5383,16 @@ a.nv-head:hover {
 }
 
 .nv-item:hover {
-  background: #16203d;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .nv-item:hover small {
-  color: #cccccc
+  color: #000
 }
 
 .nv-item:hover .nv-badge {
-  color: #fff;
+  color: #000;
   border-color: #fff
 }
 
@@ -5400,9 +5408,9 @@ a.nv-head:hover {
 .cp-rel a:hover,
 .chip:hover,
 .chip.on {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 /* black heroes, n8n-style product canvas */
@@ -5451,7 +5459,7 @@ a.nv-head:hover {
 }
 
 .h-hero .btn.ghost:hover {
-  background: #000;
+  background: var(--lilac);
   border-color: #fff
 }
 
@@ -5492,8 +5500,8 @@ a.nv-head:hover {
 
 .phero .chip.on,
 .phero .chip:hover {
-  background: var(--accent);
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   border-color: #8791b0
 }
 
@@ -5617,9 +5625,9 @@ a.nv-head:hover {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -5635,9 +5643,9 @@ a.nv-head:hover {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -5730,8 +5738,8 @@ a.nv-head:hover {
 }
 
 .nv-item:hover {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .btn,
@@ -5764,9 +5772,9 @@ a.nv-head:hover {
 
 .btn.ghost:hover,
 .btn.ghost:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac)
 }
 
 .phero .btn.solid:hover,
@@ -5775,8 +5783,8 @@ a.nv-head:hover {
 .hm-hero .btn.solid:focus-visible,
 .h-hero .btn.solid:hover,
 .h-hero .btn.solid:focus-visible {
-  background: #000;
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   border-color: #fff
 }
 
@@ -6003,9 +6011,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -6021,9 +6029,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -6159,8 +6167,8 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   transform: translateY(-50%) scale(1.04)
 }
 
@@ -6308,9 +6316,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -6326,9 +6334,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -6862,8 +6870,8 @@ span.status.available {
 
 .lgl-toc-list a:hover,
 .lgl-toc-list a.active {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .lgl-toc-list a.active {
@@ -6872,7 +6880,7 @@ span.status.available {
 
 .lgl-toc-list a:hover .lgl-toc-num,
 .lgl-toc-list a.active .lgl-toc-num {
-  color: #d4d4d4
+  color: #000
 }
 
 .lgl-toc-num {
@@ -6905,8 +6913,8 @@ span.status.available {
 }
 
 .lgl-other-link:hover {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .lgl-mobile-toc {
@@ -7164,7 +7172,7 @@ span.status.available {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #000;
+  background: var(--lilac);
   border: 2px solid transparent;
   background-clip: content-box
 }
@@ -7188,7 +7196,7 @@ span.status.available {
 }
 
 .lgl-aside::-webkit-scrollbar-thumb:hover {
-  background: #000
+  background: var(--lilac)
 }
 
 @supports not selector(::-webkit-scrollbar) {
@@ -7638,9 +7646,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -7656,9 +7664,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -8697,9 +8705,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -8715,9 +8723,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -8875,9 +8883,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -8893,9 +8901,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -9173,8 +9181,8 @@ span.status.available {
 
 .ov-dark-btn:hover,
 .ov-dark-btn:focus-visible {
-  background: #000;
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   border-color: #fff
 }
 
@@ -9242,9 +9250,9 @@ span.status.available {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -9260,9 +9268,9 @@ span.status.available {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -9346,7 +9354,7 @@ span.status.available {
 }
 
 .h-hero.h-hero-amber .h-sub {
-  color: #efe6d5;
+  color: #EEE3EF;
   text-shadow: 0 2px 18px rgba(0, 0, 0, .82)
 }
 
@@ -9367,7 +9375,7 @@ span.status.available {
 .amber-rain-scrim {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 68% 64% at 50% 48%, rgba(9, 5, 2, .68) 0%, rgba(9, 5, 2, .28) 58%, rgba(9, 5, 2, .52) 100%);
+  background: radial-gradient(ellipse 68% 64% at 50% 48%, rgba(8, 4, 8, .68) 0%, rgba(8, 4, 8, .28) 58%, rgba(8, 4, 8, .52) 100%);
   pointer-events: none
 }
 
@@ -9378,7 +9386,7 @@ span.status.available {
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  background: #F7F3EB
+  background: #F8F1F8
 }
 
 .cg-dotfield-bg canvas {
@@ -9413,7 +9421,7 @@ span.status.available {
 
 html,
 body {
-  background: #F7F5F1
+  background: #F9F3F9
 }
 
 main#top,
@@ -9442,7 +9450,7 @@ main .pf-track+.h-sec {
 main .band.mist:not(.dark),
 main .cp-sec:nth-of-type(even),
 .ds-cf-section+.h-sec {
-  background: linear-gradient(180deg, #D9D6D0 0%, var(--surface-stone-deep-edge) 100%);
+  background: linear-gradient(180deg, #E5D9E7 0%, #DBCCDC 100%);
   border-top: 1px solid var(--surface-rule-light);
   border-bottom: 1px solid var(--surface-rule-light)
 }
@@ -9489,8 +9497,8 @@ main .cta-band.dark .btn.solid {
 
 main .cta-band.dark .btn.solid:hover,
 main .cta-band.dark .btn.solid:focus-visible {
-  background: #000;
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   border-color: #fff
 }
 
@@ -9677,8 +9685,8 @@ h1.hs-sig-title {
 .phero .btn.solid:focus-visible,
 .h-hero .btn.solid:hover,
 .h-hero .btn.solid:focus-visible {
-  background: #000;
-  color: #fff;
+  background: var(--lilac);
+  color: #000;
   border-color: #fff
 }
 
@@ -9764,7 +9772,7 @@ h1.hs-sig-title {
 .pf-track {
   position: relative;
   min-height: 390vh;
-  background: #050607;
+  background: #060507;
   color: #fff
 }
 
@@ -9778,7 +9786,7 @@ h1.hs-sig-title {
   height: calc(100vh - 68px);
   min-height: 0;
   overflow: hidden;
-  background: #050607
+  background: #060507
 }
 
 .pf-canvas {
@@ -9906,7 +9914,7 @@ h1.hs-sig-title {
   flex-direction: column;
   gap: 0;
   padding: 0 clamp(24px, 3.6vw, 54px) clamp(16px, 2.2vh, 22px);
-  background: linear-gradient(180deg, rgba(5, 6, 7, 0) 0%, rgba(5, 6, 7, .72) 28%, rgba(5, 6, 7, .94) 100%);
+  background: linear-gradient(180deg, rgba(6, 5, 7, 0) 0%, rgba(6, 5, 7, .72) 28%, rgba(6, 5, 7, .94) 100%);
   pointer-events: none
 }
 
@@ -10040,9 +10048,9 @@ h1.hs-sig-title {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -10058,9 +10066,9 @@ h1.hs-sig-title {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -10827,9 +10835,9 @@ h1.hs-sig-title {
 .pv-node-card:not(.is-solid):hover .pv-icon-box,
 .pv-layer:not(.is-solid):hover .pv-icon-box,
 .pv-mini:hover .pv-icon-box {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .pv-node-card.is-solid:hover,
@@ -10909,14 +10917,14 @@ h1.hs-sig-title {
 }
 
 .pv-lane-step:hover {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .pv-lane-step:hover em,
 .pv-lane-step:hover i {
-  color: #cfcfcf
+  color: #000
 }
 
 .pv-matrix tbody tr:hover {
@@ -11019,9 +11027,9 @@ h1.hs-sig-title {
 .ab-card:hover .ab-icon,
 .pr-route:not(.is-ent):hover .pr-route-icon,
 .pr-prod:hover .pr-route-icon {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 /* Arrow & directional link feedback (subtle 3px nudge) */
@@ -11087,9 +11095,9 @@ h1.hs-sig-title {
 .chip:focus-visible,
 .fx-pill:hover,
 .fx-pill:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -11105,9 +11113,9 @@ h1.hs-sig-title {
 
 .cf-nav:hover,
 .cf-nav:focus-visible {
-  background: #000;
-  color: #fff;
-  border-color: #000;
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac);
   box-shadow: none
 }
 
@@ -11246,9 +11254,9 @@ h1.hs-sig-title {
 .cap-node:hover .cap-node-icon,
 .cap-node:focus-visible .cap-node-icon,
 .cap-node.is-active .cap-node-icon {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .cap-node-body {
@@ -11442,40 +11450,40 @@ h1.hs-sig-title {
 .cap-layer-0 {
   --ly: -68px;
   z-index: 4;
-  background: linear-gradient(145deg, #ffffff 0%, #f4f3f0 100%);
+  background: linear-gradient(145deg, #ffffff 0%, #F7F1F7 100%);
   border: 1.5px solid rgba(255, 255, 255, .95);
   box-shadow:
-    0 5px 0 #dad8d3,
+    0 5px 0 #E2D2E2,
     0 18px 34px -12px rgba(0, 0, 0, .24)
 }
 
 .cap-layer-1 {
   --ly: -22px;
   z-index: 3;
-  background: linear-gradient(145deg, #efeeeb 0%, #dedcd7 100%);
+  background: linear-gradient(145deg, #F4EBF4 0%, #E5D7E6 100%);
   border: 1.5px solid rgba(255, 255, 255, .75);
   box-shadow:
-    0 5px 0 #c6c3bc,
+    0 5px 0 #CEBDCF,
     0 16px 30px -12px rgba(0, 0, 0, .22)
 }
 
 .cap-layer-2 {
   --ly: 24px;
   z-index: 2;
-  background: linear-gradient(145deg, #d2d0ca 0%, #bcb9b2 100%);
+  background: linear-gradient(145deg, #DBCADC 0%, #C4B3C5 100%);
   border: 1.5px solid rgba(255, 255, 255, .45);
   box-shadow:
-    0 5px 0 #a3a098,
+    0 5px 0 #AB9AAB,
     0 16px 28px -12px rgba(0, 0, 0, .24)
 }
 
 .cap-layer-3 {
   --ly: 70px;
   z-index: 1;
-  background: linear-gradient(145deg, #989690 0%, #6f6d68 100%);
+  background: linear-gradient(145deg, #A090A1 0%, #766876 100%);
   border: 1.5px solid rgba(255, 255, 255, .28);
   box-shadow:
-    0 6px 0 #55534e,
+    0 6px 0 #5A4F5B,
     0 20px 36px -10px rgba(0, 0, 0, .35)
 }
 
@@ -11704,8 +11712,8 @@ h1.hs-sig-title {
 .pnet-item:hover .pnet-icon,
 .pnet-item:focus-visible .pnet-icon,
 .pnet-item.is-hovered .pnet-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .pnet-label {
@@ -12282,9 +12290,9 @@ h1.hs-sig-title {
 
 .alc-item.is-active .alc-item-icon,
 .alc-item:focus-visible .alc-item-icon {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .alc-item:focus-visible {
@@ -12587,7 +12595,7 @@ h1.hs-sig-title {
   gap: 10px;
   padding: 26px 24px 28px;
   border-radius: 16px;
-  background: #f8f7f5;
+  background: #FAF5FA;
   border: 1px solid rgba(0, 0, 0, .07);
   box-shadow: 0 10px 26px -22px rgba(0, 0, 0, .26);
   text-align: left;
@@ -12630,7 +12638,7 @@ h1.hs-sig-title {
   width: 44px;
   height: 44px;
   border-radius: 11px;
-  background: #eeece8;
+  background: #F2E9F3;
   color: #000;
   display: inline-flex;
   align-items: center;
@@ -12641,8 +12649,8 @@ h1.hs-sig-title {
 .owt-panel:hover .owt-icon,
 .owt-panel:focus-visible .owt-icon,
 .owt-panel.is-focused .owt-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .owt-num {
@@ -12801,7 +12809,7 @@ h1.hs-sig-title {
   width: 44px;
   height: 44px;
   border-radius: 11px;
-  background: #f2f0ec;
+  background: #F5EDF5;
   border: 1px solid rgba(0, 0, 0, .08);
   display: inline-flex;
   align-items: center;
@@ -12891,7 +12899,7 @@ h1.hs-sig-title {
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  background: #f8f7f5;
+  background: #FAF5FA;
   border: 1px solid rgba(0, 0, 0, .14);
   color: #111;
   font-size: 13px;
@@ -12907,9 +12915,9 @@ h1.hs-sig-title {
 }
 
 .oat-item:hover .oat-num {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .oat-copy {
@@ -13075,7 +13083,7 @@ h1.hs-sig-title {
   width: 48px;
   height: 48px;
   border-radius: 13px;
-  background: #f2f0ec;
+  background: #F5EDF5;
   border: 1px solid rgba(0, 0, 0, .07);
   color: #000;
   display: inline-flex;
@@ -13093,8 +13101,8 @@ h1.hs-sig-title {
 }
 
 .ico-feature:hover .ico-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .ico-copy {
@@ -13318,7 +13326,7 @@ h1.hs-sig-title {
   width: 48px;
   height: 48px;
   border-radius: 13px;
-  background: #f2f0ec;
+  background: #F5EDF5;
   border: 1px solid rgba(0, 0, 0, .07);
   color: #000;
   display: inline-flex;
@@ -13336,8 +13344,8 @@ h1.hs-sig-title {
 }
 
 .mgs-row:hover .mgs-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .mgs-copy {
@@ -13456,7 +13464,7 @@ h1.hs-sig-title {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: #eceae5;
+  background: #F1E6F1;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #1f1f1f;
   font-size: 11.5px;
@@ -13582,7 +13590,7 @@ h1.hs-sig-title {
   width: 52px;
   height: 52px;
   border-radius: 13px;
-  background: #f0eeea;
+  background: #F4EBF4;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #000;
   display: inline-flex;
@@ -13592,8 +13600,8 @@ h1.hs-sig-title {
 }
 
 .ivc-light:hover .ivc-icon-tile {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .ivc-icon-dark {
@@ -13778,7 +13786,7 @@ h1.hs-sig-title {
   gap: 8px;
   padding: 7px 15px;
   border-radius: 999px;
-  background: #eceae5;
+  background: #F1E6F1;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #1f1f1f;
   font-size: 12px;
@@ -13927,7 +13935,7 @@ h1.hs-sig-title {
 .ivw-stage.is-active,
 .ivw-stage:hover,
 .ivw-stage:focus-visible {
-  background: rgba(235, 232, 226, .75);
+  background: rgba(239, 228, 240, .75);
   opacity: 1
 }
 
@@ -13957,9 +13965,9 @@ h1.hs-sig-title {
 .ivw-stage.is-active .ivw-icon-box,
 .ivw-stage:hover .ivw-icon-box,
 .ivw-stage:focus-visible .ivw-icon-box {
-  background: #111;
-  border-color: #111;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .ivw-num {
@@ -14118,7 +14126,7 @@ h1.hs-sig-title {
   width: 44px;
   height: 44px;
   border-radius: 11px;
-  background: #f1efeb;
+  background: #F5ECF5;
   color: #000;
   display: inline-flex;
   align-items: center;
@@ -14127,8 +14135,8 @@ h1.hs-sig-title {
 }
 
 .oa-node:hover .oa-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .oa-copy {
@@ -14762,7 +14770,7 @@ h1.hs-sig-title {
   width: 42px;
   height: 42px;
   border-radius: 11px;
-  background: #eceae5;
+  background: #F1E6F1;
   color: #000;
   display: inline-flex;
   align-items: center;
@@ -14855,8 +14863,8 @@ h1.hs-sig-title {
 }
 
 .ocl-step:hover .ocl-step-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .ocl-step-copy {
@@ -14912,7 +14920,7 @@ h1.hs-sig-title {
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background: #f2f0ec;
+  background: #F5EDF5;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #000;
   display: inline-flex;
@@ -14922,8 +14930,8 @@ h1.hs-sig-title {
 }
 
 .ocl-row:hover .ocl-row-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .ocl-row-div {
@@ -15066,7 +15074,7 @@ h1.hs-sig-title {
   gap: 7px;
   padding: 12px 8px;
   border-radius: 14px;
-  background: #F5F2EC;
+  background: #F7F0F7;
   border: 1px solid rgba(0, 0, 0, .065);
   box-shadow: 0 2px 10px -8px rgba(0, 0, 0, .16);
   color: #171717;
@@ -15078,9 +15086,9 @@ h1.hs-sig-title {
 }
 
 .rcp-tile:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .rcp-tile span {
@@ -15147,7 +15155,7 @@ h1.hs-sig-title {
    ============================================================================ */
 .cp-sec.glv-sec {
   position: relative;
-  background: #F9F7F3 !important;
+  background: #FAF5FB !important;
   padding-top: clamp(28px, 3vw, 40px) !important;
   padding-bottom: clamp(26px, 2.8vw, 38px) !important;
   border-top: 1px solid rgba(0, 0, 0, .07);
@@ -15211,7 +15219,7 @@ h1.hs-sig-title {
   gap: 8px;
   padding: 6px 13px;
   border-radius: 999px;
-  background: #F2EFE9;
+  background: #F5ECF5;
   border: 1px solid rgba(0, 0, 0, .065);
   font-size: 11px;
   font-weight: 700;
@@ -15234,7 +15242,7 @@ h1.hs-sig-title {
   margin: 14px 0 0;
   font-size: 15px;
   line-height: 1.45;
-  color: #625d56
+  color: #655966
 }
 
 .glv-rule {
@@ -15277,7 +15285,7 @@ h1.hs-sig-title {
   gap: 7px;
   font-size: 13px;
   font-weight: 500;
-  color: #2f2d2a
+  color: #322A32
 }
 
 .glv-stage {
@@ -15318,7 +15326,7 @@ h1.hs-sig-title {
   min-height: 52px;
   padding: 9px 24px 9px 18px;
   border-radius: 999px;
-  background: #F5F2EC;
+  background: #F7F0F7;
   border: 1px solid rgba(0, 0, 0, .075);
   box-shadow: 0 2px 10px -8px rgba(0, 0, 0, .14);
   color: #171717;
@@ -15340,9 +15348,9 @@ h1.hs-sig-title {
 
 .glv-row:hover,
 .glv-row.is-hovered {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .5)
 }
 
@@ -15383,20 +15391,20 @@ h1.hs-sig-title {
 
 .glv-row:hover .glv-row-divider,
 .glv-row.is-hovered .glv-row-divider {
-  background: rgba(255, 255, 255, .22)
+  background: rgba(255, 255, 255, .45)
 }
 
 .glv-row-desc {
   font-size: 14px;
   line-height: 1.4;
-  color: #2f2d2a;
+  color: #322A32;
   position: relative;
   z-index: 2
 }
 
 .glv-row:hover .glv-row-desc,
 .glv-row.is-hovered .glv-row-desc {
-  color: rgba(255, 255, 255, .9)
+  color: rgba(0, 0, 0, .9)
 }
 
 .glv-row-lines {
@@ -15475,7 +15483,7 @@ h1.hs-sig-title {
   width: 100vw;
   margin: 34px 0 -40px calc(50% - 50vw);
   padding: clamp(28px, 3vw, 42px) max(24px, calc(50vw - 660px));
-  background: #E2DFD9;
+  background: #E8DAE8;
   border-top: 1px solid rgba(0, 0, 0, .1)
 }
 
@@ -15487,7 +15495,7 @@ h1.hs-sig-title {
   gap: clamp(16px, 2.2vw, 30px);
   padding: 16px 32px 16px 18px;
   border-radius: 999px;
-  background: #FBF8F3;
+  background: #FBF7FB;
   border: 1px solid rgba(0, 0, 0, .09);
   box-shadow: 0 3px 12px -8px rgba(0, 0, 0, .18);
   color: #171717;
@@ -15501,9 +15509,9 @@ h1.hs-sig-title {
 }
 
 .grp-row:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 12px 26px -14px rgba(0, 0, 0, .48)
 }
 
@@ -15523,7 +15531,7 @@ h1.hs-sig-title {
   width: 40px;
   height: 40px;
   border-radius: 11px;
-  background: #E8E4DC;
+  background: #ECE0ED;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #171717;
   flex-shrink: 0;
@@ -15531,9 +15539,9 @@ h1.hs-sig-title {
 }
 
 .grp-row:hover .grp-icon {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .16);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .grp-title {
@@ -15555,7 +15563,7 @@ h1.hs-sig-title {
 }
 
 .grp-row:hover .grp-divider {
-  background: rgba(255, 255, 255, .24)
+  background: rgba(255, 255, 255, .45)
 }
 
 .grp-desc {
@@ -15563,7 +15571,7 @@ h1.hs-sig-title {
   z-index: 2;
   font-size: 14.5px;
   line-height: 1.48;
-  color: #2f2d2a;
+  color: #322A32;
   transition: color .24s ease
 }
 
@@ -15584,7 +15592,7 @@ h1.hs-sig-title {
 }
 
 .grp-row:hover .grp-desc {
-  color: rgba(255, 255, 255, .9)
+  color: rgba(0, 0, 0, .9)
 }
 
 .grp-arcs {
@@ -15600,7 +15608,7 @@ h1.hs-sig-title {
 }
 
 .grp-row:hover .grp-arcs {
-  color: rgba(255, 255, 255, .14)
+  color: rgba(0, 0, 0, .72)
 }
 
 @media(max-width:860px) {
@@ -15733,8 +15741,8 @@ h1.hs-sig-title {
 }
 
 .rcpg-card:hover {
-  background: #FBF9F5;
-  border-color: #FBF9F5;
+  background: #FCF8FC;
+  border-color: #FCF8FC;
   color: #171717;
   box-shadow: 0 14px 32px -14px rgba(0, 0, 0, .65)
 }
@@ -15760,7 +15768,7 @@ h1.hs-sig-title {
 }
 
 .rcpg-card:hover .rcpg-icon {
-  background: #F0ECE3;
+  background: #F2E9F3;
   border-color: rgba(0, 0, 0, .08);
   color: #171717
 }
@@ -15774,7 +15782,7 @@ h1.hs-sig-title {
 }
 
 .rcpg-card:hover .rcpg-num {
-  color: #77736c
+  color: #7C6E7D
 }
 
 .rcpg-title {
@@ -15795,7 +15803,7 @@ h1.hs-sig-title {
 }
 
 .rcpg-card:hover .rcpg-desc {
-  color: #4f4b46
+  color: #524853
 }
 
 .rcpg-arrow {
@@ -15839,7 +15847,7 @@ h1.hs-sig-title {
    Warm cream editorial timeline; light cards by default, dark charcoal on hover
    ============================================================================ */
 .cp-sec.cof-sec {
-  background: #F2EFEA !important;
+  background: #F5ECF5 !important;
   color: #171717
 }
 
@@ -15869,7 +15877,7 @@ h1.hs-sig-title {
   gap: 7px;
   padding: 6px 13px;
   border-radius: 999px;
-  background: #E5E2DC;
+  background: #EADEEB;
   border: 1px solid rgba(0, 0, 0, .08);
   font-size: 11px;
   font-weight: 700;
@@ -15889,7 +15897,7 @@ h1.hs-sig-title {
 
 .cof-heading span {
   font-weight: 500;
-  color: #5c5750
+  color: #5F535F
 }
 
 .cof-guardrail {
@@ -15898,7 +15906,7 @@ h1.hs-sig-title {
   gap: 9px;
   padding: 10px 16px;
   border-radius: 999px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .12);
   font-size: 13px;
   font-weight: 600;
@@ -15933,7 +15941,7 @@ h1.hs-sig-title {
   flex-direction: column;
   padding: 26px 22px 24px;
   border-radius: 18px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .09);
   box-shadow: 0 4px 16px -12px rgba(0, 0, 0, .18);
   color: #171717;
@@ -15961,14 +15969,14 @@ h1.hs-sig-title {
   height: 10px;
   border-radius: 50%;
   background: #171717;
-  border: 2px solid #F2EFEA;
+  border: 2px solid #F5ECF5;
   transition: transform .24s ease
 }
 
 .cof-card:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 16px 32px -16px rgba(0, 0, 0, .5)
 }
 
@@ -15990,28 +15998,28 @@ h1.hs-sig-title {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #EAE6DF;
+  background: #EEE2EE;
   border: 1px solid rgba(0, 0, 0, .06);
   color: #171717;
   transition: background-color .24s ease, border-color .24s ease, color .24s ease
 }
 
 .cof-card:hover .cof-icon {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .16);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .cof-num {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: .08em;
-  color: #77726a;
+  color: #7C6D7C;
   transition: color .24s ease
 }
 
 .cof-card:hover .cof-num {
-  color: rgba(255, 255, 255, .56)
+  color: rgba(0, 0, 0, .72)
 }
 
 .cof-phase {
@@ -16019,13 +16027,13 @@ h1.hs-sig-title {
   font-weight: 700;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: #736d65;
+  color: #776977;
   margin-bottom: 6px;
   transition: color .24s ease
 }
 
 .cof-card:hover .cof-phase {
-  color: rgba(255, 255, 255, .62)
+  color: rgba(0, 0, 0, .72)
 }
 
 .cof-title {
@@ -16041,12 +16049,12 @@ h1.hs-sig-title {
   margin: 10px 0 0;
   font-size: 13.8px;
   line-height: 1.54;
-  color: #4f4b45;
+  color: #524853;
   transition: color .24s ease
 }
 
 .cof-card:hover .cof-desc {
-  color: rgba(255, 255, 255, .86)
+  color: rgba(0, 0, 0, .86)
 }
 
 @media(max-width:1100px) {
@@ -16165,9 +16173,9 @@ h1.hs-sig-title {
 
 .alc-item.is-active .alc-item-icon,
 .alc-item:focus-visible .alc-item-icon {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .alc-item:focus-visible {
@@ -16470,7 +16478,7 @@ h1.hs-sig-title {
   gap: 10px;
   padding: 26px 24px 28px;
   border-radius: 16px;
-  background: #f8f7f5;
+  background: #FAF5FA;
   border: 1px solid rgba(0, 0, 0, .07);
   box-shadow: 0 10px 26px -22px rgba(0, 0, 0, .26);
   text-align: left;
@@ -16513,7 +16521,7 @@ h1.hs-sig-title {
   width: 44px;
   height: 44px;
   border-radius: 11px;
-  background: #eeece8;
+  background: #F2E9F3;
   color: #000;
   display: inline-flex;
   align-items: center;
@@ -16524,8 +16532,8 @@ h1.hs-sig-title {
 .owt-panel:hover .owt-icon,
 .owt-panel:focus-visible .owt-icon,
 .owt-panel.is-focused .owt-icon {
-  background: #000;
-  color: #fff
+  background: var(--lilac);
+  color: #000
 }
 
 .owt-num {
@@ -16684,7 +16692,7 @@ h1.hs-sig-title {
   width: 44px;
   height: 44px;
   border-radius: 11px;
-  background: #f2f0ec;
+  background: #F5EDF5;
   border: 1px solid rgba(0, 0, 0, .08);
   display: inline-flex;
   align-items: center;
@@ -16774,7 +16782,7 @@ h1.hs-sig-title {
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  background: #f8f7f5;
+  background: #FAF5FA;
   border: 1px solid rgba(0, 0, 0, .14);
   color: #111;
   font-size: 13px;
@@ -16790,9 +16798,9 @@ h1.hs-sig-title {
 }
 
 .oat-item:hover .oat-num {
-  background: #000;
-  border-color: #000;
-  color: #fff
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .oat-copy {
@@ -16852,7 +16860,7 @@ h1.hs-sig-title {
 /* ============================================================================
    Continuation Editorial Design System (.ed-*)
    Matches the completed redesign language through AI Governance & Runtime
-   Controls: warm cream #F9F7F3 / warm stone #E2DFD9 / deep charcoal #0F0F0F,
+   Controls: warm cream #FAF5FB / warm stone #E8DAE8 / deep charcoal #0F0F0F,
    strict monochrome, hover-only light<->dark inversion, zero rounded bloat.
    ============================================================================ */
 .ed-band {
@@ -16864,12 +16872,12 @@ h1.hs-sig-title {
 }
 
 .ed-band.ed-tone-cream {
-  background: #F9F7F3;
+  background: #FAF5FB;
   color: #171717
 }
 
 .ed-band.ed-tone-stone {
-  background: #E2DFD9;
+  background: #E8DAE8;
   color: #171717
 }
 
@@ -16919,11 +16927,11 @@ h1.hs-sig-title {
 }
 
 .ed-tone-cream .ed-eyebrow {
-  background: #EEEAE3
+  background: #F1E7F1
 }
 
 .ed-tone-stone .ed-eyebrow {
-  background: #F5F2EC
+  background: #F7F0F7
 }
 
 .ed-tone-dark .ed-eyebrow {
@@ -16946,7 +16954,7 @@ h1.hs-sig-title {
   margin: 12px 0 0;
   font-size: 15px;
   line-height: 1.54;
-  color: #57524b;
+  color: #5A4F5A;
   max-width: 56ch
 }
 
@@ -16997,7 +17005,7 @@ h1.hs-sig-title {
   margin: 0;
   font-size: 15px;
   line-height: 1.52;
-  color: #57524b;
+  color: #5A4F5A;
   max-width: 44ch
 }
 
@@ -17012,7 +17020,7 @@ h1.hs-sig-title {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #E8E4DC;
+  background: #ECE0ED;
   border: 1px solid rgba(0, 0, 0, .07);
   color: #171717;
   flex-shrink: 0;
@@ -17030,7 +17038,7 @@ h1.hs-sig-title {
   font-weight: 700;
   letter-spacing: .08em;
   font-variant-numeric: tabular-nums;
-  color: #77726a;
+  color: #7C6D7C;
   transition: color .22s ease
 }
 
@@ -17061,7 +17069,7 @@ h1.hs-sig-title {
   margin-top: 8px;
   font-size: 14.2px;
   line-height: 1.54;
-  color: #4f4a43;
+  color: #514752;
   transition: color .22s ease
 }
 
@@ -17096,7 +17104,7 @@ h1.hs-sig-title {
 .ed-pill-row:hover .pt-list li,
 .ed-flow-card:hover .pt-list li,
 .ed-board-card:hover .pt-list li {
-  color: rgba(255, 255, 255, .88) !important
+  color: rgba(0, 0, 0, .88) !important
 }
 
 .ed-matrix-cell:hover .pt-list li::before,
@@ -17110,7 +17118,7 @@ h1.hs-sig-title {
 .ed-tone-dark .ed-pill-row:hover .pt-list li,
 .ed-tone-dark .ed-flow-card:hover .pt-list li,
 .ed-tone-dark .ed-board-card:hover .pt-list li {
-  color: #3f3b35 !important
+  color: #413842 !important
 }
 
 .ed-tone-dark .ed-matrix-cell:hover .pt-list li::before,
@@ -17164,7 +17172,7 @@ h1.hs-sig-title {
   margin: 22px 0 0;
   font-size: 13.5px;
   line-height: 1.52;
-  color: #635d55
+  color: #665966
 }
 
 .ed-tone-dark .ed-foot-note {
@@ -17192,7 +17200,7 @@ h1.hs-sig-title {
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, .1);
-  background: #FBF9F5
+  background: #FCF8FC
 }
 
 .ed-tone-dark .ed-matrix-grid {
@@ -17240,41 +17248,41 @@ h1.hs-sig-title {
 }
 
 .ed-matrix-cell:hover {
-  background: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  color: #000
 }
 
 .ed-matrix-cell:hover .ed-icon-box {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .18);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .ed-matrix-cell:hover .ed-num {
-  color: rgba(255, 255, 255, .58)
+  color: rgba(0, 0, 0, .72)
 }
 
 .ed-matrix-cell:hover .ed-cell-body {
-  color: rgba(255, 255, 255, .86)
+  color: rgba(0, 0, 0, .86)
 }
 
 .ed-tone-dark .ed-matrix-cell:hover {
-  background: #FBF9F5;
+  background: #FCF8FC;
   color: #171717
 }
 
 .ed-tone-dark .ed-matrix-cell:hover .ed-icon-box {
-  background: #E8E4DC;
+  background: #ECE0ED;
   border-color: rgba(0, 0, 0, .08);
   color: #171717
 }
 
 .ed-tone-dark .ed-matrix-cell:hover .ed-num {
-  color: #77726a
+  color: #7C6D7C
 }
 
 .ed-tone-dark .ed-matrix-cell:hover .ed-cell-body {
-  color: #4f4a43
+  color: #514752
 }
 
 /* 2. Pill Rows (modeled on .grp-list) */
@@ -17292,7 +17300,7 @@ h1.hs-sig-title {
   gap: clamp(16px, 2.2vw, 28px);
   padding: 15px 30px 15px 18px;
   border-radius: 999px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .085);
   box-shadow: 0 3px 12px -9px rgba(0, 0, 0, .18);
   color: #171717;
@@ -17307,7 +17315,7 @@ h1.hs-sig-title {
 }
 
 .ed-tone-cream .ed-pill-row {
-  background: #EEEAE3
+  background: #F1E7F1
 }
 
 .ed-tone-dark .ed-pill-row {
@@ -17371,16 +17379,16 @@ h1.hs-sig-title {
 }
 
 .ed-pill-row:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 12px 26px -14px rgba(0, 0, 0, .5)
 }
 
 .ed-pill-row:hover .ed-icon-box {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .18);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .ed-pill-row:hover .ed-pill-div {
@@ -17388,21 +17396,21 @@ h1.hs-sig-title {
 }
 
 .ed-pill-row:hover .ed-pill-body {
-  color: rgba(255, 255, 255, .9)
+  color: rgba(0, 0, 0, .9)
 }
 
 .ed-pill-row:hover .ed-pill-arcs {
-  color: rgba(255, 255, 255, .14)
+  color: rgba(0, 0, 0, .72)
 }
 
 .ed-tone-dark .ed-pill-row:hover {
-  background: #FBF9F5;
-  border-color: #FBF9F5;
+  background: #FCF8FC;
+  border-color: #FCF8FC;
   color: #171717
 }
 
 .ed-tone-dark .ed-pill-row:hover .ed-icon-box {
-  background: #E8E4DC;
+  background: #ECE0ED;
   border-color: rgba(0, 0, 0, .08);
   color: #171717
 }
@@ -17412,7 +17420,7 @@ h1.hs-sig-title {
 }
 
 .ed-tone-dark .ed-pill-row:hover .ed-pill-body {
-  color: #4f4a43
+  color: #514752
 }
 
 .ed-tone-dark .ed-pill-row:hover .ed-pill-arcs {
@@ -17426,7 +17434,7 @@ h1.hs-sig-title {
   gap: 8px;
   padding: 9px 15px;
   border-radius: 999px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .12);
   font-size: 13px;
   font-weight: 600;
@@ -17486,7 +17494,7 @@ h1.hs-sig-title {
   flex-direction: column;
   padding: 22px 20px;
   border-radius: 17px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .09);
   box-shadow: 0 4px 16px -12px rgba(0, 0, 0, .18);
   color: #171717;
@@ -17519,11 +17527,11 @@ h1.hs-sig-title {
   height: 10px;
   border-radius: 50%;
   background: #171717;
-  border: 2px solid #F9F7F3
+  border: 2px solid #FAF5FB
 }
 
 .ed-tone-stone .ed-flow-dot {
-  border-color: #E2DFD9
+  border-color: #E8DAE8
 }
 
 .ed-tone-dark .ed-flow-dot {
@@ -17536,7 +17544,7 @@ h1.hs-sig-title {
   font-weight: 700;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: #77726a;
+  color: #7C6D7C;
   margin-bottom: 5px
 }
 
@@ -17572,44 +17580,44 @@ h1.hs-sig-title {
 }
 
 .ed-flow-card:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .5)
 }
 
 .ed-flow-card:hover .ed-icon-box {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .18);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .ed-flow-card:hover .ed-num {
-  color: rgba(255, 255, 255, .58)
+  color: rgba(0, 0, 0, .72)
 }
 
 .ed-flow-card:hover .ed-flow-body {
-  color: rgba(255, 255, 255, .86)
+  color: rgba(0, 0, 0, .86)
 }
 
 .ed-tone-dark .ed-flow-card:hover {
-  background: #FBF9F5;
-  border-color: #FBF9F5;
+  background: #FCF8FC;
+  border-color: #FCF8FC;
   color: #171717
 }
 
 .ed-tone-dark .ed-flow-card:hover .ed-icon-box {
-  background: #E8E4DC;
+  background: #ECE0ED;
   border-color: rgba(0, 0, 0, .08);
   color: #171717
 }
 
 .ed-tone-dark .ed-flow-card:hover .ed-num {
-  color: #77726a
+  color: #7C6D7C
 }
 
 .ed-tone-dark .ed-flow-card:hover .ed-flow-body {
-  color: #4f4a43
+  color: #514752
 }
 
 .ed-note-strip {
@@ -17638,7 +17646,7 @@ h1.hs-sig-title {
   margin: 0;
   font-size: 14.2px;
   line-height: 1.54;
-  color: #4f4a43;
+  color: #514752;
   max-width: 82ch
 }
 
@@ -17692,7 +17700,7 @@ h1.hs-sig-title {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .12);
   color: #171717;
   display: inline-flex;
@@ -17703,9 +17711,9 @@ h1.hs-sig-title {
 }
 
 .ed-vtl-item:hover .ed-vtl-icon {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .ed-tone-dark .ed-vtl-icon {
@@ -17715,8 +17723,8 @@ h1.hs-sig-title {
 }
 
 .ed-tone-dark .ed-vtl-item:hover .ed-vtl-icon {
-  background: #FBF9F5;
-  border-color: #FBF9F5;
+  background: #FCF8FC;
+  border-color: #FCF8FC;
   color: #171717
 }
 
@@ -17745,7 +17753,7 @@ h1.hs-sig-title {
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: .1em;
-  color: #77726a;
+  color: #7C6D7C;
   margin-bottom: 4px
 }
 
@@ -17764,7 +17772,7 @@ h1.hs-sig-title {
   margin: 0;
   font-size: 15px;
   line-height: 1.58;
-  color: #3f3b35
+  color: #413842
 }
 
 .ed-tone-dark .ed-vtl-content p {
@@ -17782,13 +17790,13 @@ h1.hs-sig-title {
 .ed-dual-col {
   padding: clamp(24px, 2.6vw, 32px);
   border-radius: 20px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .09);
   box-shadow: 0 4px 18px -14px rgba(0, 0, 0, .18)
 }
 
 .ed-tone-stone .ed-dual-col {
-  background: #FBF9F5
+  background: #FCF8FC
 }
 
 .ed-dual-head {
@@ -17839,7 +17847,7 @@ h1.hs-sig-title {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: #F2EFEA;
+  background: #F5ECF5;
   border: 1px solid rgba(0, 0, 0, .18);
   font-size: 11px;
   font-weight: 700;
@@ -17852,9 +17860,9 @@ h1.hs-sig-title {
 }
 
 .ed-dual-item:hover .ed-dual-num {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .ed-dual-line {
@@ -17870,7 +17878,7 @@ h1.hs-sig-title {
   padding: 4px 0 18px;
   font-size: 14.5px;
   line-height: 1.56;
-  color: #3f3b35
+  color: #413842
 }
 
 .ed-dual-item:last-child p {
@@ -17900,7 +17908,7 @@ h1.hs-sig-title {
   flex-direction: column;
   padding: clamp(20px, 2vw, 26px);
   border-radius: 18px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .09);
   box-shadow: 0 4px 16px -12px rgba(0, 0, 0, .16);
   color: #171717;
@@ -17925,44 +17933,44 @@ h1.hs-sig-title {
 }
 
 .ed-board-card:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF;
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000;
   box-shadow: 0 14px 28px -14px rgba(0, 0, 0, .48)
 }
 
 .ed-board-card:hover .ed-icon-box {
-  background: rgba(255, 255, 255, .1);
-  border-color: rgba(255, 255, 255, .18);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .ed-board-card:hover .ed-num {
-  color: rgba(255, 255, 255, .58)
+  color: rgba(0, 0, 0, .72)
 }
 
 .ed-board-card:hover .ed-cell-body {
-  color: rgba(255, 255, 255, .86)
+  color: rgba(0, 0, 0, .86)
 }
 
 .ed-tone-dark .ed-board-card:hover {
-  background: #FBF9F5;
-  border-color: #FBF9F5;
+  background: #FCF8FC;
+  border-color: #FCF8FC;
   color: #171717
 }
 
 .ed-tone-dark .ed-board-card:hover .ed-icon-box {
-  background: #E8E4DC;
+  background: #ECE0ED;
   border-color: rgba(0, 0, 0, .08);
   color: #171717
 }
 
 .ed-tone-dark .ed-board-card:hover .ed-num {
-  color: #77726a
+  color: #7C6D7C
 }
 
 .ed-tone-dark .ed-board-card:hover .ed-cell-body {
-  color: #4f4a43
+  color: #514752
 }
 
 /* 7. Unboxed Editorial Statement Split */
@@ -17995,7 +18003,7 @@ h1.hs-sig-title {
 .ed-stmt-p {
   font-size: clamp(15px, 1.15vw, 17px);
   line-height: 1.62;
-  color: #2f2b26
+  color: #302931
 }
 
 .ed-tone-dark .ed-stmt-p {
@@ -18012,7 +18020,7 @@ h1.hs-sig-title {
   overflow-x: auto;
   border-radius: 18px;
   border: 1px solid rgba(0, 0, 0, .1);
-  background: #FBF9F5
+  background: #FCF8FC
 }
 
 .ed-tbl {
@@ -18034,7 +18042,7 @@ h1.hs-sig-title {
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
-  background: #ECE8E0;
+  background: #F0E4F0;
   color: #171717
 }
 
@@ -18052,12 +18060,12 @@ h1.hs-sig-title {
 }
 
 .ed-tbl tbody tr:hover {
-  background: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  color: #000
 }
 
 .ed-tbl tbody tr:hover td:first-child {
-  color: #FFFFFF
+  color: #000
 }
 
 /* End CTA Band */
@@ -18118,8 +18126,8 @@ h1.hs-sig-title {
 }
 
 .ed-end .btn.solid:hover {
-  background: #0B0B0B;
-  color: #FFFFFF;
+  background: var(--lilac);
+  color: #000;
   border-color: #FFFFFF
 }
 
@@ -18168,12 +18176,12 @@ h1.hs-sig-title {
 /* Monochrome editorial polish for remaining standalone/legacy subpages only */
 .ed-mono-band {
   padding: clamp(44px, 5vw, 66px) 0;
-  background: #F9F7F3;
+  background: #FAF5FB;
   border-top: 1px solid rgba(0, 0, 0, .07)
 }
 
 .ed-mono-band.is-stone {
-  background: #E2DFD9
+  background: #E8DAE8
 }
 
 .ed-mono-band.is-dark {
@@ -18190,7 +18198,7 @@ h1.hs-sig-title {
   border: 1px solid rgba(0, 0, 0, .1);
   font-size: 13.5px;
   line-height: 1.5;
-  color: #4f4a43
+  color: #514752
 }
 
 .ed-tone-dark .ed-note-callout,
@@ -18213,16 +18221,16 @@ h1.hs-sig-title {
   gap: 18px;
   padding: 16px 22px;
   border-radius: 16px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .085);
   color: #171717;
   transition: background-color .2s ease, border-color .2s ease, color .2s ease
 }
 
 .ed-qa-row:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .ed-qa-q {
@@ -18241,7 +18249,7 @@ h1.hs-sig-title {
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
-  background: #E5E2DC;
+  background: #EADEEB;
   border: 1px solid rgba(0, 0, 0, .08);
   color: #171717;
   white-space: nowrap;
@@ -18249,20 +18257,20 @@ h1.hs-sig-title {
 }
 
 .ed-qa-row:hover .ed-qa-status {
-  background: rgba(255, 255, 255, .14);
-  border-color: rgba(255, 255, 255, .2);
-  color: #FFFFFF
+  background: rgba(255, 255, 255, .45);
+  border-color: rgba(0, 0, 0, .12);
+  color: #000
 }
 
 .ed-qa-a {
   font-size: 14.2px;
   line-height: 1.5;
-  color: #4f4a43;
+  color: #514752;
   transition: color .2s ease
 }
 
 .ed-qa-row:hover .ed-qa-a {
-  color: rgba(255, 255, 255, .88)
+  color: rgba(0, 0, 0, .88)
 }
 
 .ed-qa-a a {
@@ -18274,7 +18282,7 @@ h1.hs-sig-title {
 .ed-form-card {
   padding: clamp(24px, 2.8vw, 34px);
   border-radius: 20px;
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .1);
   color: #171717
 }
@@ -18289,7 +18297,7 @@ h1.hs-sig-title {
 .cards3>article,
 .grid4>article,
 .sols>.sol {
-  background: #FBF9F5;
+  background: #FCF8FC;
   border: 1px solid rgba(0, 0, 0, .09);
   border-radius: 18px;
   transition: background-color .22s ease, border-color .22s ease, color .22s ease
@@ -18298,9 +18306,9 @@ h1.hs-sig-title {
 .cards3>article:hover,
 .grid4>article:hover,
 .sols>.sol:hover {
-  background: #171717;
-  border-color: #171717;
-  color: #FFFFFF
+  background: var(--lilac);
+  border-color: var(--lilac);
+  color: #000
 }
 
 .cards3>article:hover p,
@@ -18309,7 +18317,7 @@ h1.hs-sig-title {
 .grid4>article:hover .n,
 .sols>.sol:hover p,
 .sols>.sol:hover .more {
-  color: rgba(255, 255, 255, .84)
+  color: rgba(0, 0, 0, .84)
 }
 
 /* Responsive */
@@ -18415,3 +18423,545 @@ h1.hs-sig-title {
   }
 }
 
+/* ── Lilac accent layer ─────────────────────────────────────────────────────
+   The dot at the centre of the Nuroen symbol is the source of the colour.
+   Every live point on the site (active step, reached node, hub, current slide)
+   repeats it, and dark bands pick up its glow. Keep it off everything else. */
+::selection {
+  background: var(--lilac);
+  color: #000
+}
+
+/* dark surfaces: a low glow along the hero's lower edge, plum in the charcoal */
+.phero,
+.h-hero {
+  background-image:
+    radial-gradient(62% 78% at 50% 112%, rgba(221, 180, 224, .26) 0%, rgba(221, 180, 224, .09) 46%, rgba(221, 180, 224, 0) 76%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 420' fill='none' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M-80 360 C 260 120, 680 460, 1080 180 C 1260 60, 1410 110, 1540 80' stroke='rgba(221,180,224,0.2)' stroke-width='1'/%3E%3Cpath d='M-80 390 C 300 180, 720 480, 1140 210 C 1300 100, 1430 140, 1540 120' stroke='rgba(221,180,224,0.14)' stroke-width='1'/%3E%3Cpath d='M-80 120 C 280 280, 640 -40, 1040 190 C 1240 300, 1390 250, 1540 290' stroke='rgba(221,180,224,0.11)' stroke-width='1'/%3E%3C/svg%3E")
+}
+
+.phero h1.hs-sig-title,
+.h-hero h1.hs-sig-title,
+h1.hs-sig-title {
+  color: var(--lilac-soft)
+}
+
+main .cta-band.dark,
+main .cp-end,
+.ab-vision {
+  background: linear-gradient(180deg, var(--plum) 0%, #171118 100%)
+}
+
+/* buttons keep their black and white rest state and answer in lilac */
+.phero .btn.solid:hover,
+.phero .btn.solid:focus-visible,
+.h-hero .btn.solid:hover,
+.h-hero .btn.solid:focus-visible,
+main .cta-band.dark .btn.solid:hover,
+main .cta-band.dark .btn.solid:focus-visible {
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac)
+}
+
+.ft a:hover {
+  color: var(--lilac)
+}
+
+/* live points on light surfaces */
+.cf-dot.on,
+.build-scroll .steps .rail i,
+.build-scroll .steps article.on::before,
+.owt-line-fill,
+.owt-vline-fill,
+.owt-dot-slot.is-reached .owt-dot-core,
+.owt-dot-slot.is-focused .owt-dot-core,
+.owt-panel.is-reached .owt-vdot .owt-dot-core,
+.owt-panel.is-focused .owt-vdot .owt-dot-core,
+.cof-dot,
+.ed-flow-dot {
+  background: var(--lilac-deep)
+}
+
+.build-scroll .steps article.on::before,
+.owt-dot-slot.is-focused .owt-dot-ring,
+.owt-panel.is-focused .owt-vdot {
+  border-color: var(--lilac-deep)
+}
+
+.pnet-hub-dot,
+.pnet-out-dot,
+.pnet-pulse {
+  fill: var(--lilac-deep)
+}
+
+.pnet-wire.is-hovered .pnet-path-draw {
+  stroke: var(--lilac-deep)
+}
+
+.alc-node.is-active .alc-node-circle {
+  fill: var(--lilac-deep);
+  stroke: var(--lilac-deep)
+}
+
+details[open] summary::after {
+  color: var(--lilac-deep)
+}
+
+/* live points on dark surfaces */
+.ed-tone-dark .ed-flow-dot,
+.pf-progress i,
+.pf-note-tag i {
+  background: var(--lilac)
+}
+
+.pf-stage-row.is-active .pf-row-num {
+  color: var(--lilac)
+}
+
+/* ── Cursor-following lilac glow on cards ───────────────────────────────────
+   Hovering a card lights its edge nearest the cursor: a soft lilac blob sits
+   behind a near-opaque glass face. Built from background layers, face (padding
+   box) over blob (border box), so card markup is untouched. SiteScripts.tsx
+   sets --mx / --my and data-glow; keep its CARDS list in step with this one. */
+@property --glow {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0
+}
+
+@keyframes card-glow-in {
+  to { --glow: 1 }
+}
+
+@keyframes card-glow-out {
+  from { --glow: 1 }
+}
+
+main :is(
+  .h-three > a,
+  .ov-card,
+  .ab-card,
+  .ab-person,
+  .ab-rec-card,
+  .ab-company-card,
+  .ab-pillar,
+  .pr-route,
+  .pr-prod,
+  .cp-vcard,
+  .icard,
+  .post,
+  .ed-dual-col,
+  .cards3 > article,
+  .grid4 > article,
+  .ed-board-card,
+  .ed-flow-card,
+  .cof-card,
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+) {
+  --card-face: rgba(255, 255, 255, .93);
+  --card-rim: rgba(255, 255, 255, .72);
+  --card-hairline: rgba(42, 29, 44, .1);
+  border: 4px solid transparent !important;
+  background-color: var(--card-rim) !important;
+  background-image:
+    linear-gradient(var(--card-face), var(--card-face)),
+    radial-gradient(circle 320px at var(--mx, 50%) var(--my, 0%), rgb(178 84 189 / var(--glow)) 0%, rgb(201 133 209 / var(--glow)) 40%, rgb(221 180 224 / calc(var(--glow) * .6)) 68%, rgb(221 180 224 / 0) 100%) !important;
+  background-repeat: no-repeat !important;
+  background-origin: padding-box, border-box !important;
+  background-clip: padding-box, border-box !important
+}
+
+main :is(
+  .h-three > a,
+  .ov-card,
+  .ab-card,
+  .ab-person,
+  .ab-rec-card,
+  .ab-company-card,
+  .ab-pillar,
+  .pr-route,
+  .pr-prod,
+  .cp-vcard,
+  .icard,
+  .post,
+  .ed-dual-col,
+  .cards3 > article,
+  .grid4 > article,
+  .ed-board-card,
+  .ed-flow-card,
+  .cof-card,
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+):not(:focus-visible) {
+  outline: 1px solid var(--card-hairline);
+  outline-offset: -1px
+}
+
+main :is(
+  .h-three > a,
+  .ov-card,
+  .ab-card,
+  .ab-person,
+  .ab-rec-card,
+  .ab-company-card,
+  .ab-pillar,
+  .pr-route,
+  .pr-prod,
+  .cp-vcard,
+  .icard,
+  .post,
+  .ed-dual-col,
+  .cards3 > article,
+  .grid4 > article,
+  .ed-board-card,
+  .ed-flow-card,
+  .cof-card,
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+)[data-glow=on] {
+  animation: card-glow-in .25s ease-out forwards
+}
+
+main :is(
+  .h-three > a,
+  .ov-card,
+  .ab-card,
+  .ab-person,
+  .ab-rec-card,
+  .ab-company-card,
+  .ab-pillar,
+  .pr-route,
+  .pr-prod,
+  .cp-vcard,
+  .icard,
+  .post,
+  .ed-dual-col,
+  .cards3 > article,
+  .grid4 > article,
+  .ed-board-card,
+  .ed-flow-card,
+  .cof-card,
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+)[data-glow=off] {
+  animation: card-glow-out .4s ease-out
+}
+
+/* Panels whose face is an image, a diagram or nested rows can't show a glow
+   from behind, so the same light is drawn as a ring on top. */
+main :is(
+  .cap-node,
+  .ocl-panel,
+  .oat-card,
+  .cp-box,
+  .pv-shell,
+  .oa-frame,
+  .odg-grid,
+  .ed-matrix-grid,
+  .ed-tbl-wrap,
+  .ivc-panel,
+  .ed-form-card,
+  .chan,
+  .life,
+  .idline,
+  .sol,
+  .ov-callout
+) {
+  position: relative
+}
+
+main :is(
+  .cap-node,
+  .ocl-panel,
+  .oat-card,
+  .cp-box,
+  .pv-shell,
+  .oa-frame,
+  .odg-grid,
+  .ed-matrix-grid,
+  .ed-tbl-wrap,
+  .ivc-panel,
+  .ed-form-card,
+  .chan,
+  .life,
+  .idline,
+  .sol,
+  .ov-callout,
+  .isa-card,
+  .cf-card,
+  .owt-panel,
+  .pv-node-card,
+  .ed-pill-row,
+  .ivw-board,
+  .grp-row,
+  .glv-row
+)[data-glow]::after {
+  --glow: inherit;
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  padding: 3px;
+  border-radius: inherit;
+  background: radial-gradient(circle 320px at var(--mx, 50%) var(--my, 0%), rgb(178 84 189 / var(--glow)) 0%, rgb(201 133 209 / var(--glow)) 40%, rgb(221 180 224 / calc(var(--glow) * .6)) 68%, rgb(221 180 224 / 0) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none
+}
+
+main :is(
+  .cap-node,
+  .ocl-panel,
+  .oat-card,
+  .cp-box,
+  .pv-shell,
+  .oa-frame,
+  .odg-grid,
+  .ed-matrix-grid,
+  .ed-tbl-wrap,
+  .ivc-panel,
+  .ed-form-card,
+  .chan,
+  .life,
+  .idline,
+  .sol,
+  .ov-callout,
+  .isa-card,
+  .cf-card,
+  .owt-panel,
+  .pv-node-card,
+  .ed-pill-row,
+  .ivw-board,
+  .grp-row,
+  .glv-row
+)[data-glow=on] {
+  animation: card-glow-in .25s ease-out forwards
+}
+
+main :is(
+  .cap-node,
+  .ocl-panel,
+  .oat-card,
+  .cp-box,
+  .pv-shell,
+  .oa-frame,
+  .odg-grid,
+  .ed-matrix-grid,
+  .ed-tbl-wrap,
+  .ivc-panel,
+  .ed-form-card,
+  .chan,
+  .life,
+  .idline,
+  .sol,
+  .ov-callout,
+  .isa-card,
+  .cf-card,
+  .owt-panel,
+  .pv-node-card,
+  .ed-pill-row,
+  .ivw-board,
+  .grp-row,
+  .glv-row
+)[data-glow=off] {
+  animation: card-glow-out .4s ease-out
+}
+
+/* the capability tiles trade their black hover outline for the light */
+main .cap-node[data-glow=on] {
+  border-color: rgba(135, 73, 141, .25)
+}
+
+/* keyboard users get the same light, resting on the top edge */
+main :is(
+  .h-three > a,
+  .ov-card,
+  .ab-card,
+  .ab-person,
+  .ab-rec-card,
+  .ab-company-card,
+  .ab-pillar,
+  .pr-route,
+  .pr-prod,
+  .cp-vcard,
+  .icard,
+  .post,
+  .ed-dual-col,
+  .cards3 > article,
+  .grid4 > article,
+  .ed-board-card,
+  .ed-flow-card,
+  .cof-card,
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+):focus-visible {
+  --glow: 1
+}
+
+main :is(
+  .pr-route.is-ent,
+  .ab-stage,
+  .ov-dark-card,
+  .rcpg-card,
+  .ed-tone-dark .ed-flow-card,
+  .ed-tone-dark .ed-board-card
+) {
+  --card-face: rgba(18, 14, 19, .93);
+  --card-rim: #2E2431;
+  --card-hairline: rgba(255, 255, 255, .1)
+}
+
+/* some cards swap tone on hover; the glass face follows their text colour */
+main :is(.cards3 > article, .grid4 > article, .ed-board-card, .ed-flow-card, .cof-card):is(:hover, :focus-visible) {
+  --card-face: rgba(225, 187, 228, .95);
+  --card-rim: #E6CBE8;
+  --card-hairline: rgba(135, 73, 141, .18)
+}
+
+main :is(.rcpg-card, .ed-tone-dark .ed-flow-card, .ed-tone-dark .ed-board-card):is(:hover, :focus-visible) {
+  --card-face: rgba(255, 255, 255, .93);
+  --card-rim: rgba(255, 255, 255, .72);
+  --card-hairline: rgba(42, 29, 44, .1)
+}
+
+/* timeline dots sit on the card's outer edge, past the wider rim */
+main .cof-card .cof-dot,
+main .ed-flow-card .ed-flow-dot {
+  top: -8px
+}
+
+@media(prefers-reduced-motion:reduce) {
+  main [data-glow] {
+    animation-duration: .01s !important
+  }
+}
+
+/* NEGATIVE SPACE. Desktop only: narrower screens have no empty sides to fill.
+   FAQ: pale halves of the logo symbol sit in the empty sides. */
+@media(min-width:1240px) {
+  main section:has(> .wrap.faq) {
+    --faq-side: min(225px, calc(50vw - 478px));
+    position: relative;
+    overflow: clip
+  }
+
+  main section:has(> .wrap.faq)::before,
+  main section:has(> .wrap.faq)::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    width: var(--faq-side);
+    aspect-ratio: 1 / 2;
+    pointer-events: none
+  }
+
+  main section:has(> .wrap.faq)::before {
+    left: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 200'%3E%3Cdefs%3E%3ClinearGradient id='q' x2='0' y2='1'%3E%3Cstop stop-color='%23fff' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.22'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23q)' transform='translate(0 100)'%3E%3Cpath d='M-97-24A100 100 0 0 1 97-24Q45-5 0-5-45-5-97-24Z'/%3E%3Cpath d='M-97 24A100 100 0 0 0 97 24Q45 5 0 5-45 5-97 24Z'/%3E%3C/g%3E%3C/svg%3E") left top / 100% 100% no-repeat
+  }
+
+  main section:has(> .wrap.faq)::after {
+    right: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 200'%3E%3Cdefs%3E%3ClinearGradient id='q' x2='0' y2='1'%3E%3Cstop stop-color='%23fff' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.22'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23q)' transform='translate(100 100) scale(-1 1)'%3E%3Cpath d='M-97-24A100 100 0 0 1 97-24Q45-5 0-5-45-5-97-24Z'/%3E%3Cpath d='M-97 24A100 100 0 0 0 97 24Q45 5 0 5-45 5-97 24Z'/%3E%3C/g%3E%3C/svg%3E") right top / 100% 100% no-repeat
+  }
+
+  main section > .wrap.faq {
+    position: relative;
+    z-index: 1
+  }
+
+  /* these FAQs are left aligned, so only the right side is empty */
+  main .ed-band:has(.faq) {
+    position: relative;
+    overflow: clip
+  }
+
+  main .ed-band:has(.faq)::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    right: 0;
+    height: min(450px, calc(100% - 60px));
+    aspect-ratio: 1 / 2;
+    pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 200'%3E%3Cdefs%3E%3ClinearGradient id='q' x2='0' y2='1'%3E%3Cstop stop-color='%23fff' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.22'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23q)' transform='translate(100 100) scale(-1 1)'%3E%3Cpath d='M-97-24A100 100 0 0 1 97-24Q45-5 0-5-45-5-97-24Z'/%3E%3Cpath d='M-97 24A100 100 0 0 0 97 24Q45 5 0 5-45 5-97 24Z'/%3E%3C/g%3E%3C/svg%3E") right top / 100% 100% no-repeat
+  }
+
+  main .ed-band.ed-tone-cream:has(.faq)::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 200'%3E%3Cdefs%3E%3ClinearGradient id='q' x2='0' y2='1'%3E%3Cstop stop-color='%23DAC8DA' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%23DAC8DA' stop-opacity='.2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23q)' transform='translate(100 100) scale(-1 1)'%3E%3Cpath d='M-97-24A100 100 0 0 1 97-24Q45-5 0-5-45-5-97-24Z'/%3E%3Cpath d='M-97 24A100 100 0 0 0 97 24Q45 5 0 5-45 5-97 24Z'/%3E%3C/g%3E%3C/svg%3E")
+  }
+}
+
+/* black buttons answer in lilac with black text wherever they sit */
+.btn.solid:hover,
+.btn.solid:focus-visible,
+.btn.ghost:hover,
+.btn.ghost:focus-visible,
+.nv-cta:hover,
+.nv-cta:focus-visible {
+  background: var(--lilac);
+  color: #000;
+  border-color: var(--lilac)
+}
+
+/* the one dark grid whose cells lit up in black */
+.odg-cell:hover {
+  background: var(--lilac)
+}
+
+.odg-cell:hover :is(h3, p, li, span, svg) {
+  color: #000
+}
+
+.odg-cell:hover li::before {
+  background: #000
+}
+
+/* hero back arrow: no circle, just the arrow, glowing lilac on hover */
+.hs-sig-back,
+.hs-sig-back:hover,
+.hs-sig-back:focus-visible {
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  box-shadow: none
+}
+
+.hs-sig-back svg {
+  transition: filter .25s ease, stroke-width .25s ease
+}
+
+/* tight blurs only: a wider one turns into a round halo at this size */
+.hs-sig-back:hover,
+.hs-sig-back:focus-visible {
+  color: #E3A6E8
+}
+
+.hs-sig-back:hover svg,
+.hs-sig-back:focus-visible svg {
+  stroke-width: 2.4;
+  filter: drop-shadow(0 0 1px #E3A6E8) drop-shadow(0 0 2.5px rgba(227, 166, 232, .75))
+}

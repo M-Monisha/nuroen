@@ -1,6 +1,55 @@
 'use client'
 import { useEffect } from 'react'
 
+// Cards that light up under the cursor. Same list as the card glow rules in app/globals.css.
+const CARDS = [
+  '.h-three > a',
+  '.ov-card',
+  '.ab-card',
+  '.ab-person',
+  '.ab-rec-card',
+  '.ab-company-card',
+  '.ab-pillar',
+  '.pr-route',
+  '.pr-prod',
+  '.cp-vcard',
+  '.icard',
+  '.post',
+  '.ed-dual-col',
+  '.cards3 > article',
+  '.grid4 > article',
+  '.ed-board-card',
+  '.ed-flow-card',
+  '.cof-card',
+  '.ab-stage',
+  '.ov-dark-card',
+  '.rcpg-card',
+  '.cap-node',
+  '.ocl-panel',
+  '.oat-card',
+  '.cp-box',
+  '.pv-shell',
+  '.oa-frame',
+  '.odg-grid',
+  '.ed-matrix-grid',
+  '.ed-tbl-wrap',
+  '.ivc-panel',
+  '.ed-form-card',
+  '.chan',
+  '.life',
+  '.idline',
+  '.sol',
+  '.ov-callout',
+  '.isa-card',
+  '.cf-card',
+  '.owt-panel',
+  '.pv-node-card',
+  '.ed-pill-row',
+  '.ivw-board',
+  '.grp-row',
+  '.glv-row',
+].map(s => `main ${s}`).join(', ')
+
 export default function SiteScripts() {
   useEffect(() => {
     // ── Scroll-driven CSS variable animations ──────────────────────────────
@@ -38,6 +87,37 @@ export default function SiteScripts() {
     window.addEventListener('scroll', on, { passive: true, capture: true })
     window.addEventListener('resize', on)
     tick()
+
+    // ── Card glow follows the cursor ───────────────────────────────────────
+    // Listens on document so cards on client-navigated pages work too.
+    let lit: HTMLElement | null = null
+    let glowRaf = 0
+    let mx = 0
+    let my = 0
+    const placeGlow = () => {
+      glowRaf = 0
+      if (!lit) return
+      const r = lit.getBoundingClientRect()
+      lit.style.setProperty('--mx', `${(mx - r.left).toFixed(1)}px`)
+      lit.style.setProperty('--my', `${(my - r.top).toFixed(1)}px`)
+    }
+    const light = (card: HTMLElement | null) => {
+      if (card === lit) return
+      if (lit) lit.dataset.glow = 'off'
+      lit = card
+      if (lit) lit.dataset.glow = 'on'
+    }
+    const onPointer = (e: PointerEvent) => {
+      if (e.pointerType === 'touch') return
+      mx = e.clientX
+      my = e.clientY
+      light(e.target instanceof Element ? e.target.closest<HTMLElement>(CARDS) : null)
+      if (lit && !glowRaf) glowRaf = requestAnimationFrame(placeGlow)
+    }
+    const onPointerGone = () => light(null)
+    document.addEventListener('pointermove', onPointer, { passive: true })
+    document.addEventListener('pointerover', onPointer, { passive: true })
+    document.documentElement.addEventListener('pointerleave', onPointerGone)
 
     // ── Hero run widget ────────────────────────────────────────────────────
     const run = document.querySelector<HTMLElement>('.run')
@@ -119,6 +199,10 @@ export default function SiteScripts() {
     return () => {
       window.removeEventListener('scroll', on)
       window.removeEventListener('resize', on)
+      document.removeEventListener('pointermove', onPointer)
+      document.removeEventListener('pointerover', onPointer)
+      document.documentElement.removeEventListener('pointerleave', onPointerGone)
+      if (glowRaf) cancelAnimationFrame(glowRaf)
       if (runTimer) clearTimeout(runTimer)
       if (typeTimer) clearTimeout(typeTimer)
     }

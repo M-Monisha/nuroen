@@ -70,7 +70,7 @@ function IsometricDiamondPlate({
       {/* 3D thickness lip */}
       <path
         d={`M${cx} ${cy + ry + 5} L${cx - rx} ${cy + 5} L${cx - rx} ${cy} L${cx} ${cy + ry} L${cx + rx} ${cy} L${cx + rx} ${cy + 5} Z`}
-        fill={active ? '#0E0E0E' : '#E2DBD0'}
+        fill={active ? '#0E0E0E' : '#E5D7E5'}
       />
       {/* Main rounded diamond face */}
       <path
@@ -78,7 +78,7 @@ function IsometricDiamondPlate({
             L${cx + rx - 6} ${cy - 3} Q${cx + rx} ${cy} ${cx + rx - 6} ${cy + 3}
             L${cx + 8} ${cy + ry - 4} Q${cx} ${cy + ry} ${cx - 8} ${cy + ry - 4}
             L${cx - rx + 6} ${cy + 3} Q${cx - rx} ${cy} ${cx - rx + 6} ${cy - 3} Z`}
-        fill={active ? '#1B1B1B' : '#F8F4EE'}
+        fill={active ? '#1B1B1B' : '#F8F2F9'}
         stroke={active ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.14)'}
         strokeWidth="1.15"
       />

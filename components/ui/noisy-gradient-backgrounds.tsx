@@ -48,15 +48,15 @@ export interface GradientBackgroundProps {
   customGradient?: string | null
 }
 
-// Default Stone Grey architectural palette
-// Warm Off-White #F5F4F1, Light Ash #E7E4DF, Soft Stone #D6D3CE,
-// Stone Grey #A7A09A, Muted Grey #8A837B, Charcoal #1B1B1B (contrast ref)
+// Default lilac mist palette (see the LILAC RULE in app/globals.css)
+// Lilac White #F8F2F8, Light Lilac #ECE0ED, Soft Lilac #DECDDE,
+// Lilac Grey #AC9BAC, Muted Mauve #8E7E8E, Charcoal #1B1B1B (contrast ref)
 export const STONE_GREY_GRADIENT_COLORS: GradientStop[] = [
-  { color: 'rgba(138, 131, 123, 0.12)', stop: '0%' },   // Muted Grey #8A837B (subtle)
-  { color: 'rgba(167, 160, 154, 0.14)', stop: '22%' },  // Stone Grey #A7A09A (subtle)
-  { color: 'rgba(214, 211, 206, 0.22)', stop: '48%' },  // Soft Stone #D6D3CE
-  { color: 'rgba(231, 228, 223, 0.35)', stop: '74%' },  // Light Ash #E7E4DF
-  { color: 'rgba(245, 244, 241, 1)', stop: '100%' },    // Warm Off-White #F5F4F1
+  { color: 'rgba(142, 126, 142, 0.12)', stop: '0%' },   // Muted Mauve #8E7E8E (subtle)
+  { color: 'rgba(172, 155, 172, 0.14)', stop: '22%' },  // Lilac Grey #AC9BAC (subtle)
+  { color: 'rgba(222, 205, 222, 0.22)', stop: '48%' },  // Soft Lilac #DECDDE
+  { color: 'rgba(236, 224, 237, 0.35)', stop: '74%' },  // Light Lilac #ECE0ED
+  { color: 'rgba(248, 242, 248, 1)', stop: '100%' },    // Lilac White #F8F2F8
 ]
 
 function Noise({
@@ -110,11 +110,11 @@ function Noise({
 
     const updatePattern = () => {
       for (let i = 0; i < patternPixelDataLength; i += 4) {
-        // Subtle warm stone-tinted monochrome grain
+        // Subtle lilac-tinted monochrome grain
         const value = Math.min(255, Math.random() * 255 * intensity)
         patternData.data[i] = value
-        patternData.data[i + 1] = value * 0.99
-        patternData.data[i + 2] = value * 0.97
+        patternData.data[i + 1] = value * 0.95
+        patternData.data[i + 2] = value
         patternData.data[i + 3] = patternAlpha
       }
       patternCtx.putImageData(patternData, 0, 0)
@@ -205,7 +205,7 @@ function GradientBackground({
   gradientSize = '125% 125%',
   gradientOrigin = 'bottom-middle',
   colors = STONE_GREY_GRADIENT_COLORS,
-  baseColor = '#F5F4F1',
+  baseColor = '#F8F2F8',
   enableNoise = true,
   noisePatternSize = 100,
   noisePatternScaleX = 1,
