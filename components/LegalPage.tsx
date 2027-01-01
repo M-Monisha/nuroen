@@ -38,7 +38,7 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
     <>
       <section className="phero lgl-hero">
         <div className="wrap">
-          <HeroSignature title={doc.title} backHref="/" backLabel="Back to Home" />
+          <HeroSignature title={doc.title} eyebrow="Legal" backHref="/" backLabel="Back to Home" />
           <p className="lead">{doc.subtitle}</p>
           <div className="lgl-meta">
             <span><strong>Effective:</strong> {doc.effective}</span>

@@ -24,11 +24,9 @@ export default function SovereignAI() {
           <div className="crumb">
             <Link href="/">Home</Link> / Platform / Deploy &amp; Sovereignty
           </div>
-          <HeroSignature title="Sovereign AI" backHref="/platform" backLabel="Back to Platform" />
+          <HeroSignature eyebrow="Platform" title="Sovereign AI" backHref="/platform" backLabel="Back to Platform" />
           <div className="hs-body">
-            <p className="cp-intro">
-              Sovereign AI means you decide where your AI runs, where your data stays and who controls the keys. Nuroen runs where you need it, from our hosted service to your own servers with no internet connection.
-            </p>
+            <p className="cp-intro">You decide where your AI runs, where your data stays and who holds the keys — from our hosted service to your own servers.</p>
             <div className="cp-ctas">
               <Link className="btn solid" href="/contact">
                 Book a workflow demo

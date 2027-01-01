@@ -108,6 +108,8 @@ export default function ContinuedContentPage({ url }: { url: string }) {
   const last = sections.pop()!
   const sectionKey = url.split('/')[1]
   const eyebrowBase = SECTION_EYEBROW[sectionKey] ?? 'Nuroen'
+  const sectionLabel: Record<string, string> = { platform: 'Platform', solutions: 'Solutions', consulting: 'Consulting' }
+  const heroEyebrow = sectionLabel[sectionKey] ?? 'Nuroen'
   const parentMap: Record<string, { href: string; label: string }> = {
     platform: { href: '/platform', label: 'Back to Platform' },
     solutions: { href: '/solutions', label: 'Back to Solutions' },
@@ -385,8 +387,9 @@ export default function ContinuedContentPage({ url }: { url: string }) {
     <>
       <section className="phero">
         <div className="wrap">
-          <HeroSignature title={page.title} backHref={parent.href} backLabel={parent.label} />
+          <HeroSignature title={page.title} eyebrow={heroEyebrow} backHref={parent.href} backLabel={parent.label} />
           <div className="hs-body">
+            <p className="cp-intro cp-intro-head">{page.head}</p>
             {intro.map((b, i) => (
               <p key={i} className="cp-intro">
                 {b.p}

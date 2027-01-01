@@ -34,11 +34,9 @@ export default function Contact() {
           <div className="crumb">
             <Link href="/">Home</Link> / Contact
           </div>
-          <HeroSignature title="Contact Us" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Company" title="Contact Us" backHref="/" backLabel="Back to Home" />
           <div className="hs-body">
-            <p className="cp-intro">
-              Bring one workflow. We&apos;ll show you how it runs under your rules — tell us the process you have in mind and we&apos;ll come prepared with your approvals, freedom levels and record.
-            </p>
+            <p className="cp-intro">Bring one workflow. We show you how it runs under your rules — approvals, freedom levels and record included.</p>
           </div>
         </div>
       </section>

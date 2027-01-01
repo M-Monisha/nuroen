@@ -16,7 +16,7 @@ export default function Insurance() {
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Insurance</div>
         <div className="lbl" style={{marginBottom:8}}>Insurance</div>
         <HeroSignature title="Insurance" backHref="/solutions" backLabel="Back to Solutions" />
-        <p className="hero-tagline">From quote to claim to renewal, with a person in charge of every decision that matters</p>
+        <p className="hero-tagline">From quote to claim to renewal, with people in charge of what matters</p>
         <p className="lead">Five lifecycle solutions for insurers, covering motor, health, commercial, life and embedded insurance.</p>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><Link className="btn ghost" href="/consulting">Talk to a consultant</Link></div>
       </div></section>

@@ -23,7 +23,7 @@ export default function Accelerators() {
           <div className="crumb">
             <Link href="/">Home</Link> / Resources / Solution Accelerators
           </div>
-          <HeroSignature title="Solution Accelerators" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Resources" title="Solution Accelerators" backHref="/" backLabel="Back to Home" />
           <div className="hs-body">
             <p className="cp-intro">
               Demos, templates, blueprints and reference architectures for each industry solution. Every asset is labelled honestly by how mature it is.

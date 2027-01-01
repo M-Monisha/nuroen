@@ -10,7 +10,7 @@ export default function MotorInsurance() {
       <div className="lbl" style={{marginBottom:8}}>Motor &amp; Auto Insurance</div>
       <HeroSignature title="Motor & Auto Insurance" backHref="/insurance" backLabel="Back to Insurance" />
       <p className="hero-tagline">Governed intelligence from quote to renewal</p>
-      <p className="lead">From quote and bind through first notice of loss, claims handling, recovery and renewal, with every payout and coverage decision waiting for a named approver.</p>
+      <p className="lead">From quote and bind through claims handling to renewal, with every payout and coverage decision waiting for a named approver.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/insurance">Back to Insurance</Link></div>
     </div></section>
     <section className="band"><div className="wrap">

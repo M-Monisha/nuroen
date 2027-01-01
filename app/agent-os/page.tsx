@@ -17,7 +17,7 @@ export default function AgentOS() {
         <div className="lbl" style={{marginBottom:8}}>Nuroen Agent OS</div>
         <HeroSignature title="Nuroen Agent OS" backHref="/platform" backLabel="Back to Platform" />
         <p className="hero-tagline">The AI agent builder and operating system for the enterprise</p>
-        <p className="lead">The core of the Nuroen platform. Describe an outcome in plain words, or start from one of 113 prebuilt agents. Agent OS builds, tests and runs the agent across your systems, and stops for a person's approval where you say so.</p>
+        <p className="lead">Describe an outcome in plain words or start from a prebuilt agent. Agent OS builds, tests and runs it across your systems, stopping for approval where you say so.</p>
         <div style={{marginTop:18}}><span className="badge">Available</span></div>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Book a workflow demo</Link><a className="btn ghost" href="https://www.nuroen.ai/signup?source=nuroen.com">Start free</a></div>
       </div></section>

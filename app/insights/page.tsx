@@ -72,11 +72,9 @@ export default function Insights() {
           <div className="crumb">
             <Link href="/">Home</Link> / Resources / Blog
           </div>
-          <HeroSignature title="Insights" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Resources" title="Insights" backHref="/" backLabel="Back to Home" />
           <div className="hs-body">
-            <p className="cp-intro">
-              Articles by Nuroen&apos;s product, security and industry specialists. Each one is written for decision-makers, in plain language, and names its author.
-            </p>
+            <p className="cp-intro">Articles by Nuroen specialists, written in plain language for decision-makers.</p>
             <div className="chips" role="group" aria-label="Filter articles by topic">
               {TOPICS.map((topic, idx) => (
                 <button

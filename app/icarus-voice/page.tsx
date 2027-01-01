@@ -14,7 +14,7 @@ export default function IcarusVoice() {
         <div className="crumb"><Link href="/">Home</Link> / Platform / Icarus Voice</div>
         <div className="lbl" style={{ marginBottom: 8 }}>Icarus Voice</div>
         <h1>AI voice agents for the enterprise</h1>
-        <p className="lead">Voice agents your customers and teams can talk to, on calls, on the phone line and as live assistance for your staff, with the same approvals, rules and record as every Nuroen agent.</p>
+        <p className="lead">Voice agents for calls and live assist, with the same approvals, rules and record as every Nuroen agent.</p>
         <div style={{ marginTop: 18 }}><span className="badge">New</span></div>
         <div className="ctas" style={{ marginTop: 30 }}><Link className="btn solid" href="/contact">Book a workflow demo</Link></div>
       </div></section>

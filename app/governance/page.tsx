@@ -26,7 +26,7 @@ export default function Governance() {
           <div className="crumb">
             <Link href="/">Home</Link> / Platform / Runtime Governance
           </div>
-          <HeroSignature title="Runtime Governance" backHref="/platform" backLabel="Back to Platform" />
+          <HeroSignature eyebrow="Platform" title="Runtime Governance" backHref="/platform" backLabel="Back to Platform" />
           <div className="hs-body">
             <p className="cp-intro">
               You decide what each agent may do, what it may spend and who must approve. The rules are checked at the moment an agent acts, not afterwards, and every step is written down.

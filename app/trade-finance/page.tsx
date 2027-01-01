@@ -10,7 +10,7 @@ export default function TradeFinance() {
       <div className="lbl" style={{marginBottom:8}}>Trade Finance &amp; Working Capital</div>
       <HeroSignature title="Trade Finance & Working Capital" backHref="/banking" backLabel="Back to Banking & Payments" />
       <p className="hero-tagline">Governed agents for trade and working capital</p>
-      <p className="lead">Trade finance runs on documents: letters of credit, invoices, bills of lading and certificates that must agree with each other and with the rules. Nuroen agents read and compare them, run the checks your compliance team requires and prepare each transaction for a decision.</p>
+      <p className="lead">Nuroen agents read and compare trade documents, run your compliance checks and prepare each transaction for a decision.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>
     <section className="band"><div className="wrap">

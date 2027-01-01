@@ -17,7 +17,7 @@ export default function OpsWorkbench() {
         <div className="lbl" style={{marginBottom:8}}>Ops Workbench</div>
         <HeroSignature title="Ops Workbench" backHref="/platform" backLabel="Back to Platform" />
         <p className="hero-tagline">AI for IT operations, with every change under control</p>
-        <p className="lead">A workspace for operations teams to see what is running across servers, clusters, cloud accounts and network devices, and to act on it from one place, under the same rules and record as every Nuroen agent.</p>
+        <p className="lead">See what is running across your estate and act on it from one place, under the same rules and record as every Nuroen agent.</p>
         <div style={{marginTop:18}}><span className="badge soft">Early Access</span></div>
         <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request early access</Link></div>
       </div></section>

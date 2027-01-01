@@ -75,7 +75,7 @@ export default function Trust() {
           <div className="crumb">
             <Link href="/">Home</Link> / Platform / Trust &amp; Security
           </div>
-          <HeroSignature title="Trust & Security" backHref="/platform" backLabel="Back to Platform" />
+          <HeroSignature eyebrow="Company" title="Trust & Security" backHref="/platform" backLabel="Back to Platform" />
           <div className="hs-body">
             <p className="cp-intro">
               Security reviews go faster with facts. Here is what is in place today, what is in progress, and how to reach our security team.

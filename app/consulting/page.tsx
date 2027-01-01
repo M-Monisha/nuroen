@@ -86,12 +86,11 @@ export default function Consulting() {
           <div className="crumb">
             <Link href="/">Home</Link> / Consulting
           </div>
-          <HeroSignature title="Consulting" backHref="/" backLabel="Back to Home" />
+          <HeroSignature title="Consulting" eyebrow="Consulting" backHref="/" backLabel="Back to Home" />
           <p className="hero-tagline">Enterprise solutions and strategic products, delivered on Nuroen</p>
           <p className="lead">
-            The engagement and delivery layer. Nuroen works with enterprise teams to assess
-            challenges, design the right architecture, connect systems, validate critical workflows
-            and prepare tailored solutions for deployment.
+            Assess the challenge, design the architecture, connect your systems and validate the
+            workflow, alongside your teams.
           </p>
           <div className="ctas" style={{ marginTop: 28 }}>
             <Link className="btn solid" href="/contact">

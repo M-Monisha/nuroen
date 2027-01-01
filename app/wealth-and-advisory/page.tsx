@@ -10,7 +10,7 @@ export default function WealthAndAdvisory() {
       <div className="lbl" style={{marginBottom:8}}>Wealth &amp; Advisory</div>
       <HeroSignature title="Wealth & Advisory" backHref="/banking" backLabel="Back to Banking & Payments" />
       <p className="hero-tagline">Governed wealth and advisory operations</p>
-      <p className="lead">Advisors spend much of their time on preparation: suitability paperwork, portfolio checks and meeting notes. Nuroen agents do that preparation under your firm's rules, so advisors spend more time with clients and every recommendation stays theirs.</p>
+      <p className="lead">Agents handle the preparation — suitability paperwork, portfolio checks, meeting notes — so advisors spend more time with clients.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/banking">Back to Banking &amp; Payments</Link></div>
     </div></section>
     <section className="band"><div className="wrap">

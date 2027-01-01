@@ -124,12 +124,11 @@ export default function Solutions() {
           <div className="crumb">
             <Link href="/">Home</Link> / Solutions
           </div>
-          <HeroSignature title="Solutions" backHref="/" backLabel="Back to Home" />
+          <HeroSignature title="Solutions" eyebrow="Solutions" backHref="/" backLabel="Back to Home" />
           <p className="hero-tagline">Domain-aligned architectures for complete business lifecycles</p>
           <p className="lead">
-            The business and domain layer. Nuroen’s industry and cross-industry solution
-            architectures translate platform capabilities into governed workflows adapted to your
-            own operating model, policies and systems.
+            Industry and cross-industry architectures that turn platform capabilities into governed
+            business workflows.
           </p>
           <div className="ctas" style={{ marginTop: 28 }}>
             <Link className="btn solid" href="/contact">

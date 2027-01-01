@@ -10,7 +10,7 @@ export default function LifeAndAnnuities() {
       <div className="lbl" style={{marginBottom:8}}>Life, Annuities &amp; Protection</div>
       <HeroSignature title="Life & Annuities" backHref="/insurance" backLabel="Back to Insurance" />
       <p className="hero-tagline">Governed intelligence from application to persistency</p>
-      <p className="lead">From application and medical underwriting through policy servicing, claims and lapse management, with every underwriting decision and claim approval controlled by your team.</p>
+      <p className="lead">From application and underwriting through servicing and claims, with every decision controlled by your team.</p>
       <div className="ctas" style={{marginTop:30}}><Link className="btn solid" href="/contact">Request a solution demo</Link><Link className="btn ghost" href="/insurance">Back to Insurance</Link></div>
     </div></section>
     <section className="band"><div className="wrap">

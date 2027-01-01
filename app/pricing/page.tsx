@@ -139,13 +139,9 @@ export default function Pricing() {
           <div className="crumb">
             <Link href="/">Home</Link> / Pricing
           </div>
-          <HeroSignature title="Pricing" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Company" title="Pricing" backHref="/" backLabel="Back to Home" />
           <p className="hero-tagline">Pricing by adoption route</p>
-          <p className="lead">
-            Nuroen separates pricing into three clear routes — Enterprise for custom deployments,
-            SaaS for small businesses, and B2C for individuals — so every team sees only what
-            applies to them.
-          </p>
+          <p className="lead">Three adoption routes — Enterprise, SaaS and B2C — so you only see the pricing that applies to you.</p>
           <div className="toc2">
             <a href="#enterprise">Enterprise route</a>
             <a href="#saas">SaaS route</a>

@@ -164,13 +164,9 @@ export default function About() {
           <div className="crumb">
             <Link href="/">Home</Link> / Resources / About Nuroen
           </div>
-          <HeroSignature title="About Nuroen" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Company" title="About Nuroen" backHref="/" backLabel="Back to Home" />
           <p className="hero-tagline">An enterprise technology company for governed AI</p>
-          <p className="lead">
-            Nuroen builds the technology for enterprise AI agents, designs solutions for whole
-            business lifecycles, and builds them alongside the companies that use them. Our
-            promise: your intelligence, your systems, your rules.
-          </p>
+          <p className="lead">Platform, industry solutions and delivery expertise for governed enterprise AI: your intelligence, your systems, your rules.</p>
           <div className="toc2">
             <a href="#beliefs">What we believe</a>
             <a href="#vision">Vision &amp; Roadmap</a>

@@ -5,11 +5,7 @@
         "head": "Enterprise challenges Governed intelligence Real business outcomes",
         "blocks": [
             {
-                "p": "Nuroen AI is an enterprise technology company that brings technology, industry expertise and solution engineering together as one integrated system for solving real business problems.",
-                "label": ""
-            },
-            {
-                "p": "With our governed AI platform as the foundation, we work with enterprises to understand how their business operates, identify where intelligence can create value, and translate those opportunities into governed solutions that deliver real business value.",
+                "p": "Nuroen AI is an enterprise technology company that combines technology, industry expertise and solution engineering. Built on our governed AI platform, we help businesses find where intelligence adds value and turn those opportunities into real results.",
                 "label": ""
             },
             {
@@ -61,7 +57,7 @@
         "head": "Build, govern and operate enterprise AI agents",
         "blocks": [
             {
-                "p": "Nuroen Agent OS is the enterprise foundation for turning AI capabilities into controlled business execution. Design agents around real tasks, connect them to enterprise knowledge and systems, coordinate their actions and introduce governance before they enter operational workflows.",
+                "p": "Build agents around real tasks, connect them to your systems, and govern them before they reach production.",
                 "label": ""
             },
             {
@@ -142,7 +138,7 @@
         "head": "A unified workbench for enterprise operations",
         "blocks": [
             {
-                "p": "Move from fragmented operational signals to coordinated investigation, decisions and actions. Ops Workbench is Nuroen's operational intelligence product direction, designed to bring context, governed agent workflows and operational teams into the same working environment.",
+                "p": "One workspace where operational signals, governed agent workflows and your teams work on the same case.",
                 "label": ""
             },
             {
@@ -202,7 +198,7 @@
         "head": "A native enterprise AI model, built for execution",
         "blocks": [
             {
-                "p": "ICARUS is Nuroen's native enterprise AI model, designed for enterprise reasoning, structured workflows and governed action rather than general-purpose conversation alone. Its role is to understand what an enterprise needs to accomplish and produce usable outputs that Agent OS can validate, orchestrate and govern.",
+                "p": "Nuroen's native enterprise model, built for structured, governed execution rather than conversation alone.",
                 "label": ""
             },
             {
@@ -262,7 +258,7 @@
         "head": "Turn conversations into governed enterprise workflows",
         "blocks": [
             {
-                "p": "Voice should be more than a conversational interface. Icarus Voice is designed to connect spoken interactions with enterprise workflows, information and controlled follow-up actions, so a conversation can become a structured part of a business process.",
+                "p": "Turn spoken interactions into structured, governed steps of a business workflow.",
                 "label": ""
             },
             {
@@ -308,11 +304,11 @@
         ],
         "cta": [
             "Request a voice demo",
-            "Explore Banking & Payments"
+            "Explore Customer & Service Operations"
         ],
         "rel": [
             "Agent OS",
-            "Banking & Payments",
+            "Customer & Service Operations",
             "Runtime Governance"
         ]
     },
@@ -322,7 +318,7 @@
         "head": "Design agents around the way work actually happens",
         "blocks": [
             {
-                "p": "Turn enterprise requirements into defined agents and workflows. Nuroen's Builder & Studio brings agent configuration, workflow design and testing into the development lifecycle, helping business and technical teams move from an idea to an implementation that can be reviewed and operated.",
+                "p": "Configure agents, design workflows and test them within one development lifecycle.",
                 "label": ""
             },
             {
@@ -386,7 +382,7 @@
         "head": "Coordinate agents, systems and people around one business outcome",
         "blocks": [
             {
-                "p": "Enterprise work rarely ends with a single answer. Nuroen orchestration is intended to coordinate agent tasks, business rules, system integrations and human review as parts of a coherent workflow, with clear responsibilities and decision boundaries.",
+                "p": "Coordinate agent tasks, business rules, integrations and human review around one outcome.",
                 "label": ""
             },
             {
@@ -446,7 +442,7 @@
         "head": "Governance is not complete until it controls the action",
         "blocks": [
             {
-                "p": "Enterprise policies, approved agent designs and audit trails are essential, but not sufficient. Runtime governance applies those boundaries to actual data, uncertainty, tool requests and changing conditions while work is underway.",
+                "p": "Apply your policies to every action an agent takes, while the work is running.",
                 "label": ""
             },
             {
@@ -521,7 +517,7 @@
         "rel": [
             "Orchestration",
             "Trust & Security",
-            "Banking & Payments"
+            "Deploy & Sovereignty"
         ]
     },
     {
@@ -530,7 +526,7 @@
         "head": "Connect agentic intelligence to the systems you already run",
         "blocks": [
             {
-                "p": "Enterprise value emerges when agents can work with relevant information and approved operational capabilities. Nuroen's integration approach connects agent workflows with existing business applications, data sources, knowledge repositories and operational tools.",
+                "p": "Connect agent workflows to the applications, data and tools you already run.",
                 "label": ""
             },
             {
@@ -597,7 +593,7 @@
         "head": "Deploy AI where your enterprise needs control",
         "blocks": [
             {
-                "p": "AI adoption should not force enterprises into a single hosting, model or data architecture. Nuroen's deployment approach is designed to support different operating environments and align agent execution with infrastructure, data residency and sovereignty requirements.",
+                "p": "Run Nuroen where your data, residency and sovereignty requirements demand.",
                 "label": ""
             },
             {
@@ -657,7 +653,7 @@
         "head": "Trust must be designed into the execution lifecycle",
         "blocks": [
             {
-                "p": "Enterprise AI requires more than model quality. It requires clear access boundaries, controlled actions, visibility into decisions and an architecture that respects the sensitivity of business information. Nuroen's approach connects security and governance to the way agents are built and operated.",
+                "p": "Access boundaries, controlled actions and visible decisions, designed into the execution lifecycle.",
                 "label": ""
             },
             {
@@ -717,7 +713,7 @@
         "head": "Governed intelligence across banking and payments lifecycles",
         "blocks": [
             {
-                "p": "Connect fragmented banking processes without replacing the systems and decision frameworks that underpin them. Nuroen's solution architectures coordinate intake, evidence gathering, policy checks, human decisions and controlled operational actions around a shared business case.",
+                "p": "Governed lending, cards, deposits, trade and wealth workflows on one shared case record.",
                 "label": ""
             },
             {
@@ -758,12 +754,12 @@
         ],
         "cta": [
             "Discuss a banking workflow",
-            "Explore Icarus Voice"
+            "Explore Getting started"
         ],
         "rel": [
-            "Icarus Voice",
-            "Runtime Governance",
-            "Solution architecture & workflow design"
+            "Insurance",
+            "Manufacturing",
+            "Getting started"
         ]
     },
     {
@@ -772,7 +768,7 @@
         "head": "Connected intelligence for underwriting and claims operations",
         "blocks": [
             {
-                "p": "Insurance operations depend on accurate information, timely review and consistent application of policy. Nuroen's reference architectures help insurers coordinate submission intake, evidence retrieval, policy checks, operational exceptions and human decisions across the insurance lifecycle.",
+                "p": "Coordinate intake, evidence, policy checks and human decisions across the insurance lifecycle.",
                 "label": ""
             },
             {
@@ -813,12 +809,12 @@
         ],
         "cta": [
             "Discuss an insurance workflow",
-            "Explore Runtime Governance"
+            "Explore Getting started"
         ],
         "rel": [
-            "Runtime Governance",
-            "Integrations",
-            "Solution architecture & workflow design"
+            "Banking & Payments",
+            "Healthcare",
+            "Getting started"
         ]
     },
     {
@@ -827,7 +823,7 @@
         "head": "Connected intelligence for healthcare administration and revenue workflows",
         "blocks": [
             {
-                "p": "Care delivery depends on reliable coordination between patients, clinical teams, administrators and payers. Nuroen's healthcare solution architectures focus on governed operational assistance, reducing fragmented administrative work while keeping clinical decisions and sensitive information under the appropriate authority.",
+                "p": "Reduce fragmented administrative work while clinical decisions stay with qualified staff.",
                 "label": ""
             },
             {
@@ -868,12 +864,12 @@
         ],
         "cta": [
             "Discuss a healthcare workflow",
-            "Explore Trust & Security"
+            "Explore Getting started"
         ],
         "rel": [
-            "Trust & Security",
-            "Deploy & Sovereignty",
-            "Enterprise integration"
+            "Insurance",
+            "Manufacturing",
+            "Getting started"
         ]
     },
     {
@@ -882,7 +878,7 @@
         "head": "Connected intelligence from material replenishment to lot traceability",
         "blocks": [
             {
-                "p": "Manufacturing operations depend on the coordination of materials, production, quality and supplier information. Nuroen's manufacturing reference architectures support governed intelligence across these processes, bringing operational evidence into workflows without removing the controls that protect production integrity and safety.",
+                "p": "Governed intelligence across materials, production, quality and supplier evidence.",
                 "label": ""
             },
             {
@@ -923,12 +919,12 @@
         ],
         "cta": [
             "Discuss a manufacturing workflow",
-            "Explore Enterprise integration"
+            "Explore Getting started"
         ],
         "rel": [
-            "Integrations",
-            "Enterprise integration",
-            "Runtime Governance"
+            "Healthcare",
+            "Supply Chain & Procurement",
+            "Getting started"
         ]
     },
     {
@@ -937,7 +933,7 @@
         "head": "From reactive operations to governed infrastructure execution",
         "blocks": [
             {
-                "p": "IT and infrastructure teams manage constantly changing environments, fragmented operational signals and interdependent services. Nuroen's reference architectures help coordinate operational evidence, service reliability, incident and change workflows, and approved operational actions across the existing estate.",
+                "p": "Coordinate evidence, reliability and approved actions across your existing estate.",
                 "label": ""
             },
             {
@@ -998,7 +994,7 @@
         "head": "Connect enterprise processes from initiation to verified completion",
         "blocks": [
             {
-                "p": "The work that matters rarely belongs to a single application or team. Nuroen helps design agentic operating workflows that coordinate people, business rules, information and actions across departmental boundaries, rather than automating isolated tasks.",
+                "p": "Connect people, rules, information and actions across departmental boundaries.",
                 "label": ""
             },
             {
@@ -1059,7 +1055,7 @@
         "head": "Turn enterprise knowledge into trusted operational intelligence",
         "blocks": [
             {
-                "p": "Enterprise information lives in contracts, policies, technical manuals, case records and fragmented repositories. Nuroen's architecture connects approved information to the work that depends on it, converting unstructured evidence into traceable, reviewable and actionable process inputs.",
+                "p": "Turn contracts, policies and case records into traceable process inputs.",
                 "label": ""
             },
             {
@@ -1120,7 +1116,7 @@
         "head": "Turn customer interactions into connected service outcomes",
         "blocks": [
             {
-                "p": "Customer service is more than responding to questions. It spans discovery, case creation, investigation, fulfilment, escalation and resolution across teams and systems. Nuroen helps enterprises connect those stages through governed conversational and operational workflows.",
+                "p": "Connect intake, investigation, fulfilment and resolution through governed workflows.",
                 "label": ""
             },
             {
@@ -1181,7 +1177,7 @@
         "head": "Make risk and compliance work evidence-driven and accountable",
         "blocks": [
             {
-                "p": "Risk and compliance teams must interpret changing requirements, collect evidence from multiple systems, assess exceptions and demonstrate consistent oversight. Nuroen helps coordinate these operational workflows while preserving the organization's policy ownership and decision authority.",
+                "p": "Make control monitoring and exception handling evidence-driven and accountable.",
                 "label": ""
             },
             {
@@ -1242,7 +1238,7 @@
         "head": "Connect sourcing, materials and fulfilment across the value chain",
         "blocks": [
             {
-                "p": "Supply chain and procurement teams balance demand, supplier reliability, inventory availability, quality, cost and delivery commitments. Nuroen's solution architectures help coordinate these interconnected lifecycles, replacing fragmented exception handling with evidence-backed decisions and controlled follow-through.",
+                "p": "Coordinate sourcing, inventory, quality and delivery across the value chain.",
                 "label": ""
             },
             {
@@ -1303,7 +1299,7 @@
         "head": "Start with a business outcome Build the right solution",
         "blocks": [
             {
-                "p": "You do not need to define an entire enterprise AI transformation before starting. Nuroen helps teams select a meaningful process, identify the role of agents and establish a practical path from discovery to governed implementation.",
+                "p": "Pick one workflow, prove it under your rules, then scale to a governed rollout.",
                 "label": ""
             },
             {
@@ -1363,7 +1359,7 @@
         "head": "Design enterprise AI around the business process",
         "blocks": [
             {
-                "p": "Successful AI implementation begins with understanding the work, not choosing a model. Nuroen's solution architecture and workflow design consulting helps enterprises convert complex operational requirements into implementable, governed solution designs.",
+                "p": "Turn complex operational requirements into implementable, governed designs.",
                 "label": ""
             },
             {
@@ -1409,12 +1405,12 @@
         ],
         "cta": [
             "Request an architecture consultation",
-            "Explore Getting started"
+            "Explore Multi-agent system design"
         ],
         "rel": [
-            "Getting started",
             "Multi-agent system design",
-            "POC to production"
+            "POC to production",
+            "Getting started"
         ]
     },
     {
@@ -1423,7 +1419,7 @@
         "head": "Design coordinated agent systems with clear responsibilities",
         "blocks": [
             {
-                "p": "Complex enterprise workflows may require multiple specialized agents, rule-based components, system integrations and human decision-makers. Nuroen's multi-agent system design consulting helps determine how those components should work together, without introducing complexity for its own sake.",
+                "p": "Define how specialized agents, rules and people work together, without needless complexity.",
                 "label": ""
             },
             {
@@ -1483,7 +1479,7 @@
         "head": "Make new intelligence work with your existing systems",
         "blocks": [
             {
-                "p": "Enterprise AI must fit into the technology and operating environment that already exists. Nuroen's enterprise integration consulting helps translate integration requirements into controlled, testable connections between agent workflows and enterprise systems.",
+                "p": "Translate integration requirements into controlled, testable connections.",
                 "label": ""
             },
             {
@@ -1543,7 +1539,7 @@
         "head": "Move beyond the demonstration",
         "blocks": [
             {
-                "p": "A compelling demonstration is not the same as a dependable operational system. Nuroen's POC-to-production consulting helps enterprises move from a promising concept to a validated implementation with defined controls, test evidence and operational ownership.",
+                "p": "Move from a promising concept to a validated implementation with defined controls.",
                 "label": ""
             },
             {
@@ -1603,7 +1599,7 @@
         "head": "Introduce agentic systems into enterprise operations responsibly",
         "blocks": [
             {
-                "p": "Deploying an agent is a technical step; operationalizing it requires the right environment, ownership, controls and support model. Nuroen's deployment and rollout consulting helps teams plan how a validated workflow should enter and remain within enterprise operations.",
+                "p": "Plan how a validated workflow enters and stays in enterprise operations.",
                 "label": ""
             },
             {
@@ -1663,11 +1659,7 @@
         "head": "Turn ambitious technology ideas into differentiated products.",
         "blocks": [
             {
-                "p": "Some organizations need more than a configured workflow or a platform implementation. They seek to create new technology products where intelligence, specialized capabilities and complex business requirements converge.",
-                "label": ""
-            },
-            {
-                "p": "Nuroen selectively collaborates with organizations to conceptualize, architect, validate and develop such products, drawing on its AI platform, architectural capabilities and technology expertise.",
+                "p": "Selectively co-develop new technology products on the Nuroen platform.",
                 "label": ""
             },
             {
@@ -1724,7 +1716,7 @@
         "head": "Choose how you want to work with Nuroen",
         "blocks": [
             {
-                "p": "Every enterprise has a different combination of domain expertise, engineering resources, governance requirements and delivery expectations. Nuroen offers three consulting engagement models, designed around what your team needs and how much implementation ownership you want to retain.",
+                "p": "Advisory, co-build or delivered: choose how much implementation ownership you keep.",
                 "label": ""
             },
             {
@@ -1765,7 +1757,7 @@
         ],
         "cta": [
             "Discuss an engagement",
-            "Explore Agent OS"
+            "Explore Getting started"
         ],
         "rel": [
             "Getting started",

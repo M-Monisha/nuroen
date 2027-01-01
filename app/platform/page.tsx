@@ -21,12 +21,10 @@ export default function Platform() {
           <div className="crumb">
             <Link href="/">Home</Link> / Platform
           </div>
-          <HeroSignature title="Platform" backHref="/" backLabel="Back to Home" />
+          <HeroSignature title="Platform" eyebrow="Platform" backHref="/" backLabel="Back to Home" />
           <p className="hero-tagline">The enterprise AI agent platform, built for control</p>
           <p className="lead">
-            The technology foundation. Nuroen Agent OS and associated capabilities enable
-            enterprises to build, orchestrate, govern, deploy and operate intelligent systems on
-            their terms.
+            Build, orchestrate, govern and operate AI agents across your systems, on your terms.
           </p>
           <div className="ctas" style={{ marginTop: 28 }}>
             <Link className="btn solid" href="/contact">

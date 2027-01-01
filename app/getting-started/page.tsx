@@ -22,7 +22,7 @@ export default function GettingStarted() {
           <div className="crumb">
             <Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / Getting started
           </div>
-          <HeroSignature title="Getting Started" backHref="/solutions" backLabel="Back to Solutions" />
+          <HeroSignature eyebrow="Solutions" title="Getting Started" backHref="/solutions" backLabel="Back to Solutions" />
           <div className="hs-body">
             <p className="cp-intro">
               Most companies start small: one workflow, shown working under their own rules, then a proof of concept, then a governed rollout.

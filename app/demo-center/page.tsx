@@ -17,7 +17,7 @@ export default function DemoCenter() {
           <div className="crumb">
             <Link href="/">Home</Link> / Resources / Demo Center
           </div>
-          <HeroSignature title="Demo Center" backHref="/" backLabel="Back to Home" />
+          <HeroSignature eyebrow="Resources" title="Demo Center" backHref="/" backLabel="Back to Home" />
           <div className="hs-body">
             <p className="cp-intro">
               Watch a solution run, or ask for a live demo on your own workflow, with your approvals and record.
