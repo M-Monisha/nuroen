@@ -18974,3 +18974,135 @@ main .ed-flow-card .ed-flow-dot {
   stroke-width: 2.4;
   filter: drop-shadow(0 0 1px #E3A6E8) drop-shadow(0 0 2.5px rgba(227, 166, 232, .75))
 }
+
+/* -- Button & pill system refresh (final layer) --------------------------- */
+.btn {
+  min-height: 46px;
+  padding: 0 26px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: .01em;
+  border-width: 1px;
+  transition: background .25s var(--ease-hover), color .25s var(--ease-hover),
+    border-color .25s var(--ease-hover), box-shadow .25s var(--ease-hover),
+    transform .25s var(--ease-hover)
+}
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .45)
+}
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none
+}
+.btn.solid {
+  background: #000;
+  border-color: #000;
+  color: #fff
+}
+.btn.solid:hover,
+.btn.solid:focus-visible {
+  background: #000;
+  border-color: var(--lilac-deep);
+  color: #fff
+}
+.btn.ghost {
+  background: transparent;
+  border-color: rgba(0, 0, 0, .38);
+  color: var(--ink)
+}
+.btn.ghost:hover,
+.btn.ghost:focus-visible {
+  background: #000;
+  border-color: #000;
+  color: #fff
+}
+
+/* Nav CTA + compact button contexts */
+.nv-cta,
+.nav .btn,
+.plans .btn,
+.lgl-footer-links .btn {
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600
+}
+
+/* Hero sections (dark) keep legible inverse pairs */
+.phero .btn.ghost,
+.hm-hero .btn.ghost,
+.h-hero .btn.ghost {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, .75)
+}
+.phero .btn.ghost:hover,
+.hm-hero .btn.ghost:hover,
+.h-hero .btn.ghost:hover,
+.phero .btn.ghost:focus-visible,
+.hm-hero .btn.ghost:focus-visible,
+.h-hero .btn.ghost:focus-visible {
+  background: #fff;
+  color: #000;
+  border-color: #fff
+}
+.phero .btn.solid,
+.hm-hero .btn.solid,
+.h-hero .btn.solid {
+  background: #fff;
+  color: #000;
+  border-color: #fff
+}
+.phero .btn.solid:hover,
+.hm-hero .btn.solid:hover,
+.h-hero .btn.solid:hover,
+.phero .btn.solid:focus-visible,
+.hm-hero .btn.solid:focus-visible,
+.h-hero .btn.solid:focus-visible {
+  background: #fff;
+  color: #000;
+  border-color: var(--lilac-deep)
+}
+
+/* Dark band ghost buttons stay inverse on hover */
+.dark:not(.cta-band) .btn.ghost:hover,
+.dark:not(.cta-band) .btn.ghost:focus-visible {
+  background: #fff;
+  color: #000;
+  border-color: #fff
+}
+
+/* Focus ring follows the new radius */
+.btn:focus-visible,
+.nv-cta:focus-visible {
+  outline: 2px solid var(--lilac-deep);
+  outline-offset: 3px
+}
+
+/* Related-link pills and chips adopt the same geometry */
+.cp-rel a,
+.ed-rel a {
+  border-radius: 10px
+}
+.cp-rel a:hover,
+.cp-rel a:focus-visible {
+  border-color: var(--lilac-deep);
+  background: var(--mist)
+}
+.chip,
+.toc2 a {
+  border-radius: 10px
+}
+.chip:hover,
+.chip:focus-visible,
+.toc2 a:hover,
+.toc2 a:focus-visible {
+  border-color: var(--lilac-deep)
+}
+.badge {
+  border-radius: 7px
+}
