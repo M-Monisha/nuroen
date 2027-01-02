@@ -648,9 +648,9 @@ export function renderFrame(
   const bgCx = isMobile ? width * 0.5 : width * state.centerXFrac
   const bgCy = isMobile ? height * 0.5 : height * state.centerYFrac
   const bgGrad = ctx.createRadialGradient(bgCx, bgCy, 10, bgCx, bgCy, Math.max(width, height) * 0.72)
-  bgGrad.addColorStop(0, '#1E1720')
-  bgGrad.addColorStop(0.45, '#0D0A0E')
-  bgGrad.addColorStop(1, '#060507')
+  bgGrad.addColorStop(0, '#141414')
+  bgGrad.addColorStop(0.45, '#090909')
+  bgGrad.addColorStop(1, '#040404')
   ctx.fillStyle = bgGrad
   ctx.fillRect(0, 0, width, height)
 
@@ -660,7 +660,7 @@ export function renderFrame(
     const twinkle = 0.65 + 0.35 * Math.sin(state.p * 18 + d.phase)
     ctx.beginPath()
     ctx.arc(px, py, d.size, 0, Math.PI * 2)
-    ctx.fillStyle = `rgba(235,211,237,${(d.alpha * twinkle).toFixed(3)})`
+    ctx.fillStyle = `rgba(255,255,255,${(d.alpha * twinkle).toFixed(3)})`
     ctx.fill()
   }
 
@@ -687,8 +687,8 @@ export function renderFrame(
 
   const haloR = radiusPx * lerp(1.05, 0.85, state.solidMix) * 1.45
   const haloGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, haloR)
-  haloGrad.addColorStop(0, `rgba(221,180,224,${(0.24 * state.glowIntensity).toFixed(3)})`)
-  haloGrad.addColorStop(0.26, `rgba(221,180,224,${(0.12 * state.glowIntensity).toFixed(3)})`)
+  haloGrad.addColorStop(0, `rgba(255,255,255,${(0.24 * state.glowIntensity).toFixed(3)})`)
+  haloGrad.addColorStop(0.26, `rgba(255,255,255,${(0.08 * state.glowIntensity).toFixed(3)})`)
   haloGrad.addColorStop(1, 'rgba(0,0,0,0)')
   ctx.fillStyle = haloGrad
   ctx.beginPath()
@@ -774,8 +774,8 @@ export function renderFrame(
   const orbPx = Math.max(4.5, radiusPx * state.orbRadius)
   const coreGlowR = orbPx * lerp(3.4, 1.9, state.solidMix)
   const cg = ctx.createRadialGradient(cx, cy, 0, cx, cy, coreGlowR)
-  cg.addColorStop(0, `rgba(221,180,224,${lerp(0.95, 0.45, state.solidMix).toFixed(3)})`)
-  cg.addColorStop(0.32, `rgba(221,180,224,${lerp(0.32, 0.14, state.solidMix).toFixed(3)})`)
+  cg.addColorStop(0, `rgba(255,255,255,${lerp(0.95, 0.45, state.solidMix).toFixed(3)})`)
+  cg.addColorStop(0.32, `rgba(255,255,255,${lerp(0.32, 0.14, state.solidMix).toFixed(3)})`)
   cg.addColorStop(1, 'rgba(0,0,0,0)')
   ctx.fillStyle = cg
   ctx.beginPath()
@@ -784,7 +784,7 @@ export function renderFrame(
 
   ctx.beginPath()
   ctx.arc(cx, cy, orbPx, 0, Math.PI * 2)
-  ctx.fillStyle = '#DDB4E0'
+  ctx.fillStyle = '#FFFFFF'
   ctx.fill()
 
   const anchorX = cx + radiusPx * 1.11
@@ -798,12 +798,12 @@ export function renderFrame(
     ctx.beginPath()
     ctx.moveTo(anchorX, anchorY)
     ctx.lineTo(endX, endY)
-    ctx.strokeStyle = 'rgba(221,180,224,0.5)'
+    ctx.strokeStyle = 'rgba(255,255,255,0.44)'
     ctx.lineWidth = 0.9
     ctx.stroke()
 
-    ctx.fillStyle = '#DDB4E0'
-    ctx.shadowColor = 'rgba(221,180,224,0.75)'
+    ctx.fillStyle = '#FFFFFF'
+    ctx.shadowColor = 'rgba(255,255,255,0.75)'
     ctx.shadowBlur = 7
     if (state.leaderSquare) {
       ctx.fillRect(anchorX - 3.6, anchorY - 3.6, 7.2, 7.2)
