@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in diagnostics, laboratory and imaging | Nuroen', description: 'Governed AI agents for scheduling, quality monitoring and reporting.' }
 export default function DiagnosticsLabAndImaging() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Diagnostics, Laboratory &amp; Imaging</div>
       <div className="lbl" style={{marginBottom:8}}>Diagnostics, Laboratory &amp; Imaging</div>
@@ -24,5 +24,5 @@ export default function DiagnosticsLabAndImaging() {
       <div className="shared" data-reveal><span>Shared test record</span><span>Laboratory policy</span><span>Clinician sign-off</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one diagnostics or lab workflow." />
-  </>)
+  </div>)
 }

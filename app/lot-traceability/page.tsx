@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in lot traceability and plant mill operations | Nuroen', description: 'Governed AI agents for raw materials, production, quality and lot traceability.' }
 export default function LotTraceability() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Plant Mill, Coating &amp; Lot Traceability</div>
       <div className="lbl" style={{marginBottom:8}}>Plant Mill, Coating &amp; Lot Traceability</div>
@@ -24,5 +24,5 @@ export default function LotTraceability() {
       <div className="shared" data-reveal><span>Shared lot record</span><span>Quality policy</span><span>QA sign-off</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one traceability or quality workflow." />
-  </>)
+  </div>)
 }

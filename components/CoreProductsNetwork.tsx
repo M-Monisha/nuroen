@@ -214,46 +214,44 @@ export default function CoreProductsNetwork() {
     const EXIT_BOTTOM_THRESHOLD = 0.96
 
     const getMetrics = () => {
+      const nav = document.querySelector<HTMLElement>('.nv')
+      const navH = nav ? nav.getBoundingClientRect().height : 64
+      const rect = section.getBoundingClientRect()
+
       if (window.innerWidth < 960) {
         sticky.style.top = ''
         sticky.style.height = ''
-        return null
+        const vh = window.innerHeight || 800
+        const span = Math.max(1, rect.height + vh * 0.45)
+        const rawP = clamp((vh * 0.85 - rect.top) / span)
+        return { scrollY: window.scrollY, pinTop: 0, pinBottom: 0, travel: span, rawP, mobile: true }
       }
 
-      const nav = document.querySelector<HTMLElement>('.nv')
-      const navH = nav ? nav.getBoundingClientRect().height : 68
       sticky.style.top = `${navH}px`
       sticky.style.height = `calc(100vh - ${navH}px)`
 
-      const rect = section.getBoundingClientRect()
       const scrollY = window.scrollY
       const pinTop = scrollY + rect.top - navH
       const travel = Math.max(1, section.offsetHeight - sticky.offsetHeight)
       const pinBottom = pinTop + travel
       const rawP = clamp((navH - rect.top) / travel)
 
-      return { scrollY, pinTop, pinBottom, travel, rawP }
+      return { scrollY, pinTop, pinBottom, travel, rawP, mobile: false }
     }
 
     const tick = () => {
       const m = getMetrics()
-      if (!m) {
-        raf = null
-        initialized = false
-        applyStatic()
-        return
-      }
-
       targetP = m.rawP
       if (!initialized) {
         currentP = targetP
         initialized = true
       } else {
         const diff = targetP - currentP
+        const factor = m.mobile ? 0.18 : LERP_FACTOR
         if (Math.abs(diff) < 0.0005) {
           currentP = targetP
         } else {
-          currentP += diff * LERP_FACTOR
+          currentP += diff * factor
         }
       }
 
@@ -271,11 +269,11 @@ export default function CoreProductsNetwork() {
     }
 
     const onWheel = (e: WheelEvent) => {
+      if (window.innerWidth < 960) return
       if (e.ctrlKey || e.metaKey || e.defaultPrevented) return
       if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
 
       const m = getMetrics()
-      if (!m) return
 
       const rawDelta =
         e.deltaMode === 1

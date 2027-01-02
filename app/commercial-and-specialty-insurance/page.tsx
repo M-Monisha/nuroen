@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in commercial and specialty insurance | Nuroen', description: 'Governed AI agents for risk engineering, underwriting and complex claims.' }
 export default function CommercialAndSpecialtyInsurance() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Commercial &amp; Specialty Lines</div>
       <div className="lbl" style={{marginBottom:8}}>Commercial &amp; Specialty Lines</div>
@@ -24,5 +24,5 @@ export default function CommercialAndSpecialtyInsurance() {
       <div className="shared" data-reveal><span>Shared risk record</span><span>Underwriting policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one commercial or specialty workflow." />
-  </>)
+  </div>)
 }

@@ -1,18 +1,11 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import {
-  ArrowRight,
-  FileSearch,
-  Headset,
-  Scale,
-  Server,
-  Truck,
-  Workflow,
-} from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 import BulletText from '@/components/BulletText'
+import MobileSnapStrip from '@/components/MobileSnapStrip'
+import { CsBentoBox, CsEditorialLedger } from '@/components/CsLayouts'
 
 export const metadata: Metadata = {
   title: 'Agentic AI solutions by industry | Nuroen',
@@ -61,37 +54,31 @@ const industries = [
 
 const acrossIndustries = [
   {
-    icon: Server,
     title: 'IT & Infrastructure Operations',
     desc: 'Coordinate incident and problem management, cloud drift checks, change coordination and service reliability across your existing estate.',
     href: '/solutions/it-and-infrastructure-operations',
   },
   {
-    icon: Workflow,
     title: 'Business Process Orchestration',
     desc: 'Connect finance exceptions, approvals and cross-functional case workflows from initiation through verified completion.',
     href: '/solutions/business-process-orchestration',
   },
   {
-    icon: FileSearch,
     title: 'Document & Knowledge Intelligence',
     desc: 'Turn contracts, policies, manuals and case records into traceable, permissioned, decision-ready operational evidence.',
     href: '/solutions/document-and-knowledge-intelligence',
   },
   {
-    icon: Headset,
     title: 'Customer & Service Operations',
     desc: 'Connect conversational intake, case orchestration, exception handling and follow-through across approved service channels.',
     href: '/solutions/customer-and-service-operations',
   },
   {
-    icon: Scale,
     title: 'Risk & Compliance Operations',
     desc: 'Make control monitoring, policy retrieval, risk assessment support and remediation coordination evidence-driven and accountable.',
     href: '/solutions/risk-and-compliance-operations',
   },
   {
-    icon: Truck,
     title: 'Supply Chain & Procurement',
     desc: 'Connect sourcing, purchase-to-pay checks, inventory replenishment and logistics traceability across the value chain.',
     href: '/solutions/supply-chain-and-procurement',
@@ -118,8 +105,8 @@ const deliveryModels = [
 
 export default function Solutions() {
   return (
-    <>
-      <section className="phero">
+    <div data-cs-scope="solutions">
+      <section className="phero cs-sol-hero">
         <div className="wrap">
           <div className="crumb">
             <Link href="/">Home</Link> / Solutions
@@ -157,7 +144,7 @@ export default function Solutions() {
             </p>
           </div>
 
-          <div className="igrid four">
+          <MobileSnapStrip className="igrid four" count={industries.length} label="Industry lifecycle hubs">
             {industries.map(item => (
               <Link className="icard" href={item.href} key={item.href}>
                 <figure>
@@ -178,77 +165,44 @@ export default function Solutions() {
                 </div>
               </Link>
             ))}
-          </div>
+          </MobileSnapStrip>
         </div>
       </section>
 
-      <section className="band mist ov-band" id="across">
-        <div className="wrap">
-          <div className="ov-head">
-            <h2>Across industries: six horizontal solution categories</h2>
-            <p className="lead">
-              Core operational lifecycles every enterprise runs — including IT incident response
-              and finance exceptions within their broader solution architectures.
-            </p>
-          </div>
+      <CsBentoBox
+        id="across"
+        eyebrow="Across Industries"
+        heading="Across industries: six horizontal solution categories"
+        subtitle="Core operational lifecycles every enterprise runs — including IT incident response and finance exceptions within their broader solution architectures."
+        tone="stone"
+        layout="asymmetric-6"
+        items={acrossIndustries.map(item => ({
+          title: item.title,
+          body: item.desc,
+          href: item.href,
+          ctaLabel: 'Explore solution',
+        }))}
+      />
 
-          <div className="ov-grid-3">
-            {acrossIndustries.map(item => {
-              const Icon = item.icon
-              return (
-                <Link key={item.href} href={item.href} className="ov-card">
-                  <span className="ov-icon" aria-hidden="true">
-                    <Icon size={19} strokeWidth={1.8} />
-                  </span>
-                  <h3>{item.title}</h3>
-                  <BulletText text={item.desc} />
-                  <span className="ov-link">
-                    Explore solution <ArrowRight size={15} aria-hidden="true" />
-                  </span>
-                </Link>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="band ov-band" id="models">
-        <div className="wrap">
-          <div className="ov-head">
-            <h2>Start with an architecture. Adapt it to your business.</h2>
-            <p className="lead">
-              Every Nuroen solution begins as a reusable reference architecture adapted to your
-              systems, rules and approvals — alone, with us, or delivered by us.
-            </p>
-          </div>
-
-          <div className="ov-grid-3">
-            {deliveryModels.map(m => (
-              <Link key={m.label} href="/consulting/engagement-models" className="ov-card">
-                <span className="ov-eyebrow">{m.label}</span>
-                <h3>{m.title}</h3>
-                <BulletText text={m.desc} />
-                <span className="ov-link">
-                  View engagement models <ArrowRight size={15} aria-hidden="true" />
-                </span>
-              </Link>
-            ))}
-          </div>
-
-          <div className="ov-callout">
-            <div>
-              <strong>Not sure which workflow to start with?</strong>
-              <p>
-                Follow the four-step discovery path to identify a high-value workflow, assess your
-                environment and plan a governed pilot.
-              </p>
-            </div>
-            <Link href="/solutions/getting-started" className="btn solid">
-              Explore Getting Started
-            </Link>
-          </div>
-        </div>
-      </section>
+      <CsEditorialLedger
+        id="models"
+        eyebrow="Delivery Models"
+        heading="Start with an architecture. Adapt it to your business."
+        subtitle="Every Nuroen solution begins as a reusable reference architecture adapted to your systems, rules and approvals — alone, with us, or delivered by us."
+        tone="cream"
+        items={deliveryModels.map(m => ({
+          eyebrow: m.label,
+          title: m.title,
+          body: m.desc,
+          href: '/consulting/engagement-models',
+        }))}
+        callout={{
+          title: 'Not sure which workflow to start with?',
+          body: 'Follow the four-step discovery path to identify a high-value workflow, assess your environment and plan a governed pilot.',
+          href: '/solutions/getting-started',
+          ctaLabel: 'Explore Getting Started',
+        }}
+      />
 
       <section className="band mist ov-band" id="faq">
         <div className="wrap faq">
@@ -284,6 +238,6 @@ export default function Solutions() {
       </section>
 
       <CtaBand />
-    </>
+    </div>
   )
 }

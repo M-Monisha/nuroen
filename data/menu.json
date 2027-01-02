@@ -146,6 +146,12 @@
       "label": "Supply Chain & Procurement",
       "badge": "",
       "sub": ""
+     },
+     {
+      "href": "/solutions/getting-started",
+      "label": "Getting started",
+      "badge": "",
+      "sub": "Four-step path to your first governed workflow"
      }
     ]
    }

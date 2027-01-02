@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in life insurance and annuities | Nuroen', description: 'Governed AI agents for application, underwriting, servicing and persistency.' }
 export default function LifeAndAnnuities() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Life, Annuities &amp; Protection</div>
       <div className="lbl" style={{marginBottom:8}}>Life, Annuities &amp; Protection</div>
@@ -24,5 +24,5 @@ export default function LifeAndAnnuities() {
       <div className="shared" data-reveal><span>Shared policy record</span><span>Underwriting rules</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one life or annuities workflow." />
-  </>)
+  </div>)
 }

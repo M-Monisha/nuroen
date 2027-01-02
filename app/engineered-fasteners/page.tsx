@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in engineered and custom fasteners | Nuroen', description: 'Governed AI agents for RFQ, feasibility, tooling and qualification.' }
 export default function EngineeredFasteners() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Engineered &amp; Custom Fasteners</div>
       <div className="lbl" style={{marginBottom:8}}>Engineered &amp; Custom Fasteners</div>
@@ -24,5 +24,5 @@ export default function EngineeredFasteners() {
       <div className="shared" data-reveal><span>Shared RFQ record</span><span>Engineering policy</span><span>Engineer approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one engineered fasteners workflow." />
-  </>)
+  </div>)
 }

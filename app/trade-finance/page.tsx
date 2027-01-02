@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in trade finance and working capital | Nuroen', description: 'Governed AI agents for trade execution, compliance and financing.' }
 export default function TradeFinance() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Trade Finance &amp; Working Capital</div>
       <div className="lbl" style={{marginBottom:8}}>Trade Finance &amp; Working Capital</div>
@@ -24,5 +24,5 @@ export default function TradeFinance() {
       <div className="shared" data-reveal><span>Shared trade transaction state</span><span>Policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one trade finance workflow." />
-  </>)
+  </div>)
 }

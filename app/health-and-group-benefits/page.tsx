@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in health and group benefits insurance | Nuroen', description: 'Governed AI agents for eligibility, authorization, claims and utilization management.' }
 export default function HealthAndGroupBenefits() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Health &amp; Group Benefits</div>
       <div className="lbl" style={{marginBottom:8}}>Health &amp; Group Benefits</div>
@@ -24,5 +24,5 @@ export default function HealthAndGroupBenefits() {
       <div className="shared" data-reveal><span>Shared member record</span><span>Clinical policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one health and group benefits workflow." />
-  </>)
+  </div>)
 }

@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in standard fastener catalog operations | Nuroen', description: 'Governed AI agents for part matching, availability and order execution.' }
 export default function FastenerCatalog() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Standard &amp; Branded Fastener Catalog</div>
       <div className="lbl" style={{marginBottom:8}}>Standard &amp; Branded Fastener Catalog</div>
@@ -24,5 +24,5 @@ export default function FastenerCatalog() {
       <div className="shared" data-reveal><span>Shared order record</span><span>Procurement policy</span><span>Buyer approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one catalog ordering workflow." />
-  </>)
+  </div>)
 }

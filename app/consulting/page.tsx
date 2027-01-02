@@ -1,10 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
-  ArrowRight,
   Compass,
   GitBranch,
-  Layers,
   Plug,
   Rocket,
   ShieldCheck,
@@ -12,7 +10,7 @@ import {
 } from 'lucide-react'
 import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
-import BulletText from '@/components/BulletText'
+import { CsEditorialLedger, CsSteppedModels } from '@/components/CsLayouts'
 
 export const metadata: Metadata = {
   title: 'Agentic AI consulting & strategic product development | Nuroen',
@@ -80,8 +78,8 @@ const models = [
 
 export default function Consulting() {
   return (
-    <>
-      <section className="phero">
+    <div data-cs-scope="consulting">
+      <section className="phero cs-con-hero">
         <div className="wrap">
           <div className="crumb">
             <Link href="/">Home</Link> / Consulting
@@ -92,7 +90,7 @@ export default function Consulting() {
             Assess the challenge, design the architecture, connect your systems and validate the
             workflow, alongside your teams.
           </p>
-          <div className="ctas" style={{ marginTop: 28 }}>
+          <div className="ctas">
             <Link className="btn solid" href="/contact">
               Discuss an engagement
             </Link>
@@ -109,58 +107,29 @@ export default function Consulting() {
         </div>
       </section>
 
-      <section className="band ov-band" id="services">
-        <div className="wrap">
-          <div className="ov-head">
-            <h2>Five services, from architecture to rollout</h2>
-            <p className="lead">
-              Every engagement starts with the business problem, your existing systems and your
-              decision-making authority — not the technology alone.
-            </p>
-          </div>
+      <CsEditorialLedger
+        id="services"
+        eyebrow="Consulting Services"
+        heading="Five services, from architecture to rollout"
+        subtitle="Every engagement starts with the business problem, your existing systems and your decision-making authority — not the technology alone."
+        tone="cream"
+        featureFirst
+        items={services.map(svc => ({
+          title: svc.title,
+          body: svc.desc,
+          href: svc.href,
+        }))}
+        callout={{
+          title: 'Not sure where to begin?',
+          body: 'Use our four-step discovery guide to scope a recurring workflow, assess your environment and plan a governed pilot before committing to a build.',
+          href: '/solutions/getting-started',
+          ctaLabel: 'Explore Getting started',
+        }}
+      />
 
-          <div className="ov-grid-3">
-            {services.map((svc, idx) => {
-              const Icon = svc.icon
-              return (
-                <Link key={svc.href} href={svc.href} className="ov-card">
-                  <div className="ov-card-top">
-                    <span className="ov-icon" aria-hidden="true">
-                      <Icon size={19} strokeWidth={1.8} />
-                    </span>
-                    <span className="ov-step-num">0{idx + 1}</span>
-                  </div>
-                  <h3>{svc.title}</h3>
-                  <BulletText text={svc.desc} />
-                  <span className="ov-link">
-                    Explore service <ArrowRight size={15} aria-hidden="true" />
-                  </span>
-                </Link>
-              )
-            })}
-            <Link href="/solutions/getting-started" className="ov-card ov-card-soft">
-              <div className="ov-card-top">
-                <span className="ov-icon" aria-hidden="true">
-                  <Layers size={19} strokeWidth={1.8} />
-                </span>
-                <span className="ov-step-num">Start</span>
-              </div>
-              <h3>Not sure where to begin?</h3>
-              <p>
-                Use our four-step discovery guide to scope a recurring workflow, assess your
-                environment and plan a governed pilot before committing to a build.
-              </p>
-              <span className="ov-link">
-                Explore Getting started <ArrowRight size={15} aria-hidden="true" />
-              </span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="band ov-band" id="product-development" style={{ paddingTop: 0 }}>
+      <section className="band ov-band cs-spd-band" id="product-development">
         <div className="wrap">
-          <article className="ov-dark-card">
+          <article className="ov-dark-card cs-spd-box">
             <div className="ov-dark-main">
               <span className="ov-dark-pill">
                 <Sparkles size={13} aria-hidden="true" /> Strategic Product Development
@@ -178,7 +147,7 @@ export default function Consulting() {
                 Explore Strategic Product Development
               </Link>
             </div>
-            <ul className="ov-dark-list">
+            <ul className="ov-dark-list cs-spd-grid">
               {productFocus.map((item, i) => (
                 <li key={item}>
                   <span>0{i + 1}</span>
@@ -190,30 +159,20 @@ export default function Consulting() {
         </div>
       </section>
 
-      <section className="band mist ov-band" id="models">
-        <div className="wrap">
-          <div className="ov-head">
-            <h2>Advisory, co-build or delivered</h2>
-            <p className="lead">
-              Choose how you want to work with Nuroen based on internal capability, governance
-              requirements and how much implementation ownership you want to retain.
-            </p>
-          </div>
-
-          <div className="ov-grid-3">
-            {models.map(m => (
-              <Link key={m.label} href="/consulting/engagement-models" className="ov-card">
-                <span className="ov-eyebrow">{m.label}</span>
-                <h3>{m.title}</h3>
-                <BulletText text={m.desc} />
-                <span className="ov-link">
-                  Compare models <ArrowRight size={15} aria-hidden="true" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CsSteppedModels
+        id="models"
+        eyebrow="Engagement Models"
+        heading="Advisory, co-build or delivered"
+        subtitle="Choose how you want to work with Nuroen based on internal capability, governance requirements and how much implementation ownership you want to retain."
+        tone="stone"
+        items={models.map(m => ({
+          eyebrow: m.label,
+          title: m.title,
+          body: m.desc,
+          href: '/consulting/engagement-models',
+          ctaLabel: 'Compare models',
+        }))}
+      />
 
       <section className="band ov-band" id="faq">
         <div className="wrap faq">
@@ -256,6 +215,6 @@ export default function Consulting() {
       </section>
 
       <CtaBand heading="Tell us the workflow. We'll propose the engagement." />
-    </>
+    </div>
   )
 }

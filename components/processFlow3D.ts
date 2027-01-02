@@ -647,12 +647,22 @@ export function renderFrame(
 
   const bgCx = isMobile ? width * 0.5 : width * state.centerXFrac
   const bgCy = isMobile ? height * 0.5 : height * state.centerYFrac
-  const bgGrad = ctx.createRadialGradient(bgCx, bgCy, 10, bgCx, bgCy, Math.max(width, height) * 0.72)
-  bgGrad.addColorStop(0, '#141414')
-  bgGrad.addColorStop(0.45, '#090909')
-  bgGrad.addColorStop(1, '#040404')
-  ctx.fillStyle = bgGrad
-  ctx.fillRect(0, 0, width, height)
+  if (!isMobile) {
+    const bgGrad = ctx.createRadialGradient(bgCx, bgCy, 10, bgCx, bgCy, Math.max(width, height) * 0.72)
+    bgGrad.addColorStop(0, '#141414')
+    bgGrad.addColorStop(0.45, '#090909')
+    bgGrad.addColorStop(1, '#040404')
+    ctx.fillStyle = bgGrad
+    ctx.fillRect(0, 0, width, height)
+  } else {
+    // Seamless ambient vignette so no rectangular box border shows on mobile
+    const bgGrad = ctx.createRadialGradient(bgCx, bgCy, 8, bgCx, bgCy, Math.max(width, height) * 0.52)
+    bgGrad.addColorStop(0, 'rgba(255,255,255,0.055)')
+    bgGrad.addColorStop(0.55, 'rgba(255,255,255,0.015)')
+    bgGrad.addColorStop(1, 'rgba(0,0,0,0)')
+    ctx.fillStyle = bgGrad
+    ctx.fillRect(0, 0, width, height)
+  }
 
   for (const d of particles) {
     const px = ((d.x + d.driftX * state.p * 4) % 1 + 1) % 1 * width
@@ -667,7 +677,7 @@ export function renderFrame(
   const cx = isMobile ? width * 0.5 : width * state.centerXFrac
   const cy = isMobile ? height * 0.5 : height * state.centerYFrac
   const baseRadius = isMobile
-    ? Math.min(width * 0.28, height * 0.32)
+    ? Math.min(width * 0.24, height * 0.34)
     : Math.min(width * 0.130, height * 0.205)
   const radiusPx = baseRadius * state.logoScale
 

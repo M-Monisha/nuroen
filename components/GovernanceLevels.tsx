@@ -145,12 +145,12 @@ export default function GovernanceLevels() {
           <span>Governance</span>
         </span>
         <h2 className="glv-heading">
-          Governance at
+          Governance at{' '}
           <br />
           multiple levels
         </h2>
         <p className="glv-sub">
-          Controls built into design,
+          Controls built into design,{' '}
           <br />
           execution and outcomes.
         </p>

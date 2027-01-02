@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in deposits, CASA and cash management | Nuroen', description: 'Governed AI agents across the deposits and cash management lifecycle.' }
 export default function DepositsAndCashManagement() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Deposits, CASA &amp; Cash Management</div>
       <div className="lbl" style={{marginBottom:8}}>Deposits, CASA &amp; Cash Management</div>
@@ -24,5 +24,5 @@ export default function DepositsAndCashManagement() {
       <div className="shared" data-reveal><span>Shared account state</span><span>Policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one deposits or cash management workflow." />
-  </>)
+  </div>)
 }

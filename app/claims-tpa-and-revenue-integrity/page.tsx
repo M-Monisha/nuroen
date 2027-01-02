@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in claims, TPA and revenue integrity | Nuroen', description: 'Governed AI agents for authorization, coding, billing and denial recovery.' }
 export default function ClaimsTpaAndRevenueIntegrity() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Claims, TPA &amp; Revenue Integrity</div>
       <div className="lbl" style={{marginBottom:8}}>Claims, TPA &amp; Revenue Integrity</div>
@@ -24,5 +24,5 @@ export default function ClaimsTpaAndRevenueIntegrity() {
       <div className="shared" data-reveal><span>Shared revenue record</span><span>Billing policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one revenue cycle workflow." />
-  </>)
+  </div>)
 }

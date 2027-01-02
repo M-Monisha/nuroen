@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in motor and auto insurance | Nuroen', description: 'Governed AI agents for motor insurance: quote, bind, claims, recovery and renewal.' }
 export default function MotorInsurance() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Motor &amp; Auto Insurance</div>
       <div className="lbl" style={{marginBottom:8}}>Motor &amp; Auto Insurance</div>
@@ -24,5 +24,5 @@ export default function MotorInsurance() {
       <div className="shared" data-reveal><span>Shared policy record</span><span>Policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one motor insurance workflow." />
-  </>)
+  </div>)
 }

@@ -9,8 +9,7 @@ export const metadata: Metadata = {
 }
 
 export default function LendingAndCredit() {
-  return (
-    <>
+  return (<div data-cs-scope="solutions-legacy">
       <section className="phero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / <Link href="/solutions">Solutions</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Lending &amp; Credit</div>
         <div className="lbl" style={{marginBottom:8}}>Lending &amp; Credit</div>
@@ -105,6 +104,5 @@ export default function LendingAndCredit() {
       </div></section>
 
       <CtaBand heading="See Lending & Credit on your own process." />
-    </>
-  )
+    </div>)
 }

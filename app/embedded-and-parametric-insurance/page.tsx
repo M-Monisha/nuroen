@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in embedded and parametric insurance | Nuroen', description: 'Governed AI agents for event-driven issuance, verification and settlement.' }
 export default function EmbeddedAndParametricInsurance() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/insurance">Insurance</Link> / Embedded &amp; Parametric Insurance</div>
       <div className="lbl" style={{marginBottom:8}}>Embedded &amp; Parametric Insurance</div>
@@ -24,5 +24,5 @@ export default function EmbeddedAndParametricInsurance() {
       <div className="shared" data-reveal><span>Shared event record</span><span>Trigger rules</span><span>Human approval for exceptions</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one embedded or parametric workflow." />
-  </>)
+  </div>)
 }

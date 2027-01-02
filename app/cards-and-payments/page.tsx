@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in cards and payments | Nuroen', description: 'Governed AI agents across the cards and payments lifecycle.' }
 export default function CardsAndPayments() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Cards &amp; Payments</div>
       <div className="lbl" style={{marginBottom:8}}>Cards &amp; Payments</div>
@@ -29,5 +29,5 @@ export default function CardsAndPayments() {
       <details><summary>Can an agent flag fraud automatically?</summary><p>Agents flag and can block within your rules; decisions above the risk threshold wait for a named approver.</p></details>
     </div></section>
     <CtaBand heading="Bring one cards and payments workflow." />
-  </>)
+  </div>)
 }

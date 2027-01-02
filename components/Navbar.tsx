@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import { Menu, X } from 'lucide-react'
 import Logo from '@/components/Logo'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
@@ -37,7 +38,7 @@ export default function Navbar() {
     cancelClose()
     setOpen(false)
     setActiveMenu(null)
-    ;(document.activeElement as HTMLElement | null)?.blur()
+      ; (document.activeElement as HTMLElement | null)?.blur()
   }, [path, cancelClose])
 
   useEffect(() => {
@@ -70,6 +71,21 @@ export default function Navbar() {
       ))}
     </div>
   ))
+
+  const overviewLink = (m: (typeof menu)[number]) => (
+    <Link
+      href={m.href}
+      className="nv-overview-link"
+      onClick={() => {
+        cancelClose()
+        setOpen(false)
+        setActiveMenu(null)
+      }}
+    >
+      <span>{m.title} overview</span>
+      <span className="nv-overview-arrow" aria-hidden="true">→</span>
+    </Link>
+  )
 
   return (
     <header
@@ -116,6 +132,9 @@ export default function Navbar() {
                   }}
                 >
                   <div className="wrap nv-cols">{groups(m)}</div>
+                  {(m.title === 'Solutions' || m.title === 'Consulting') && (
+                    <div className="wrap nv-panel-foot">{overviewLink(m)}</div>
+                  )}
                 </div>
               </div>
             )
@@ -139,13 +158,27 @@ export default function Navbar() {
         >
           Book a workflow demo
         </Link>
-        <button className="nv-burger" type="button" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
+        <button
+          className="nv-burger"
+          type="button"
+          aria-expanded={open}
+          aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+          onClick={() => setOpen(!open)}
+        >
+          {open ? <X size={22} strokeWidth={1.8} aria-hidden="true" /> : <Menu size={22} strokeWidth={1.8} aria-hidden="true" />}
+        </button>
       </div>
       {open && (
         <nav className="nv-mobile" aria-label="Mobile">
-          {menu.map(m => <details key={m.title}><summary>{m.title}</summary>{groups(m)}</details>)}
-          <Link className="nv-item" href="/pricing">Pricing</Link>
-          <Link className="btn solid" href="/contact">Book a workflow demo</Link>
+          {menu.map(m => (
+            <details key={m.title}>
+              <summary>{m.title}</summary>
+              {(m.title === 'Solutions' || m.title === 'Consulting' || m.title === 'Platform') && overviewLink(m)}
+              {groups(m)}
+            </details>
+          ))}
+          <Link className="nv-item" href="/pricing" onClick={() => setOpen(false)}>Pricing</Link>
+          <Link className="btn solid" href="/contact" onClick={() => setOpen(false)}>Book a workflow demo</Link>
         </nav>
       )}
     </header>

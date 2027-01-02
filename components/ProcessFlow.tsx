@@ -31,22 +31,25 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
     const ctx = canvas.getContext('2d')
     if (!ctx) return
 
-    const particles = createDustParticles(76)
+    const particles = createDustParticles(64)
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
     let viewW = 1280
     let viewH = 720
     let dpr = 1
 
+    const isMobileLayout = () => window.innerWidth < 900
+
     const resizeCanvas = () => {
       dpr = Math.min(window.devicePixelRatio || 1, 2)
-      const rect = sticky.getBoundingClientRect()
-      viewW = Math.max(320, Math.round(rect.width))
-      viewH = Math.max(320, Math.round(rect.height))
+      const rect = isMobileLayout() ? canvas.getBoundingClientRect() : sticky.getBoundingClientRect()
+      const nextW = Math.max(1, Math.round(rect.width || window.innerWidth))
+      const nextH = Math.max(1, Math.round(rect.height || 300))
+      if (nextW === viewW && nextH === viewH && canvas.width === Math.round(nextW * dpr)) return
+      viewW = nextW
+      viewH = nextH
       canvas.width = Math.round(viewW * dpr)
       canvas.height = Math.round(viewH * dpr)
-      canvas.style.width = `${viewW}px`
-      canvas.style.height = `${viewH}px`
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     }
 
@@ -74,18 +77,15 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
 
     const applyProgress = (p: number) => {
       const state = sampleTimeline(p)
-      const isMobile = viewW < 900
-      const { y: anchorY, leftX: listLeftX } = computeStageAnchor(state.leaderAnchorStage)
+      const isMobile = isMobileLayout()
+      const { y: anchorY, leftX: listLeftX } = isMobile
+        ? { y: viewH * 0.5, leftX: viewW }
+        : computeStageAnchor(state.leaderAnchorStage)
 
       renderFrame(ctx, viewW, viewH, state, particles, anchorY, listLeftX, isMobile)
 
       rowRefs.current.forEach((row, i) => {
         if (!row) return
-        if (isMobile) {
-          row.classList.add('is-active')
-          row.classList.remove('is-done', 'is-upcoming')
-          return
-        }
         const isActive = state.activeStage === i
         const isDone = state.activeStage > i
         const isUpcoming = state.activeStage < i
@@ -124,16 +124,14 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
     const EXIT_BOTTOM_THRESHOLD = 0.97
 
     const getMetrics = () => {
-      if (window.innerWidth < 900) {
-        sticky.style.top = ''
-        sticky.style.height = ''
-        return null
-      }
-
       const nav = document.querySelector<HTMLElement>('.nv')
-      const navH = nav ? nav.getBoundingClientRect().height : 68
+      const navH = nav ? nav.getBoundingClientRect().height : 64
+      const mobile = isMobileLayout()
+
       sticky.style.top = `${navH}px`
-      sticky.style.height = `calc(100vh - ${navH}px)`
+      sticky.style.height = mobile
+        ? `calc(100svh - ${navH}px)`
+        : `calc(100vh - ${navH}px)`
 
       const rect = section.getBoundingClientRect()
       const scrollY = window.scrollY
@@ -142,34 +140,30 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
       const pinBottom = pinTop + travel
       const rawP = clamp((navH - rect.top) / travel)
 
-      return { scrollY, pinTop, pinBottom, travel, rawP }
+      return { scrollY, pinTop, pinBottom, travel, rawP, mobile }
     }
 
     const tick = () => {
       const m = getMetrics()
-      if (!m) {
-        raf = null
-        initialized = false
-        applyProgress(1)
-        return
-      }
-
+      resizeCanvas()
       targetP = m.rawP
+
       if (!initialized) {
         currentP = targetP
         initialized = true
       } else {
         const diff = targetP - currentP
-        if (Math.abs(diff) < 0.0004) {
+        const factor = m.mobile ? 0.18 : LERP_FACTOR
+        if (Math.abs(diff) < 0.0005) {
           currentP = targetP
         } else {
-          currentP += diff * LERP_FACTOR
+          currentP += diff * factor
         }
       }
 
       applyProgress(currentP)
 
-      if (Math.abs(targetP - currentP) >= 0.0004) {
+      if (Math.abs(targetP - currentP) >= 0.0005) {
         raf = window.requestAnimationFrame(tick)
       } else {
         raf = null
@@ -185,13 +179,13 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
       scheduleTick()
     }
 
+    // Desktop-only progressive wheel containment so touch/mobile scrolling stays completely native
     const onWheel = (e: WheelEvent) => {
+      if (isMobileLayout()) return
       if (e.ctrlKey || e.metaKey || e.defaultPrevented) return
       if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
 
       const m = getMetrics()
-      if (!m) return
-
       const rawDelta =
         e.deltaMode === 1
           ? e.deltaY * 16
@@ -282,7 +276,7 @@ export default function ProcessFlow({ heading, steps, note }: ProcessFlowProps) 
           <h2 id="pf-heading" className="pf-top-heading">{heading}</h2>
         </div>
 
-        {/* Right-side synchronized 5-stage list */}
+        {/* Right-side (desktop) / compact stacked (mobile) synchronized 5-stage list */}
         <ol ref={stageListRef} className="pf-stages">
           {steps.map((step, i) => (
             <li

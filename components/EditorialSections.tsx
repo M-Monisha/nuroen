@@ -1,9 +1,10 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { createContext, useContext, useEffect, useRef, useState } from 'react'
 import {
   ArrowRight,
   Box,
+  ChevronDown,
   Compass,
   Cpu,
   Database,
@@ -27,6 +28,13 @@ import {
 } from 'lucide-react'
 import type { ReactNode } from 'react'
 import BulletText from '@/components/BulletText'
+import MobileSnapStrip from '@/components/MobileSnapStrip'
+
+const CsMobileContext = createContext(false)
+
+export function CsMobileProvider({ children }: { children: ReactNode }) {
+  return <CsMobileContext.Provider value={true}>{children}</CsMobileContext.Provider>
+}
 
 export type EdTone = 'cream' | 'stone' | 'dark'
 
@@ -109,6 +117,7 @@ export interface EdItem {
 }
 
 function useReveal() {
+  const csMobile = useContext(CsMobileContext)
   const ref = useRef<HTMLDivElement>(null)
   const [visible, setVisible] = useState(false)
 
@@ -122,13 +131,58 @@ function useReveal() {
           observer.disconnect()
         }
       },
-      { threshold: 0.08 }
+      csMobile ? { threshold: 0.04, rootMargin: '60px 0px' } : { threshold: 0.08 }
     )
     observer.observe(el)
     return () => observer.disconnect()
-  }, [])
+  }, [csMobile])
 
-  return { ref, visible }
+  return { ref, visible, csMobile }
+}
+
+function useTimelineProgress(containerRef: React.RefObject<HTMLElement | null>, enabled: boolean, count: number) {
+  const [progress, setProgress] = useState(1)
+
+  useEffect(() => {
+    if (!enabled) return
+    const el = containerRef.current
+    if (!el) return
+
+    let raf = 0
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    const update = () => {
+      raf = 0
+      if (reduceMotion || window.innerWidth > 640) {
+        setProgress(1)
+        el.style.setProperty('--tl-p', '1')
+        return
+      }
+      const r = el.getBoundingClientRect()
+      const vh = window.innerHeight
+      const start = vh * 0.82
+      const end = vh * 0.25
+      const raw = (start - r.top) / Math.max(120, r.height - (start - end) * 0.15)
+      const clamped = Math.min(1, Math.max(0, raw))
+      setProgress(clamped)
+      el.style.setProperty('--tl-p', clamped.toFixed(4))
+    }
+
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(update)
+    }
+
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [containerRef, enabled, count])
+
+  return progress
 }
 
 function IconEl({ name, size = 18, strokeWidth = 1.8 }: { name: EdIconName; size?: number; strokeWidth?: number }) {
@@ -183,7 +237,8 @@ export function EdMatrixSplit({
   tone?: EdTone
   id?: string
 }) {
-  const { ref, visible } = useReveal()
+  const { ref, visible, csMobile } = useReveal()
+  const [openIdx, setOpenIdx] = useState<number>(0)
   return (
     <EdBand tone={tone} id={id} arcs={tone !== 'dark'}>
       <div ref={ref} className={`ed-matrix-root${visible ? ' is-visible' : ''}`}>
@@ -194,25 +249,59 @@ export function EdMatrixSplit({
           <span className="ed-rule" aria-hidden="true" />
         </div>
 
-        <div className="ed-matrix-grid">
-          {items.map((item, idx) => (
-            <article
-              key={`${item.title}-${idx}`}
-              className="ed-matrix-cell"
-              style={{ transitionDelay: `${idx * 65}ms` }}
-            >
-              <div className="ed-matrix-top">
-                <span className="ed-icon-box">
-                  <IconEl name={item.icon ?? pickEdIcon(`${item.title} ${item.body}`)} size={18} />
-                </span>
-                <span className="ed-num">0{idx + 1}</span>
-              </div>
-              <h3 className="ed-cell-title">{item.title}</h3>
-              <div className="ed-cell-body">
-                <BulletText text={item.body} />
-              </div>
-            </article>
-          ))}
+        <div className={`ed-matrix-grid${csMobile ? ' cs-acc-grid' : ''}`}>
+          {items.map((item, idx) => {
+            const isOpen = openIdx === idx
+            return (
+              <article
+                key={`${item.title}-${idx}`}
+                className={`ed-matrix-cell${csMobile && isOpen ? ' is-acc-open' : ''}`}
+                style={{ transitionDelay: `${idx * 55}ms` }}
+              >
+                {csMobile ? (
+                  <>
+                    <div className="ed-matrix-top">
+                      <span className="ed-icon-box">
+                        <IconEl name={item.icon ?? pickEdIcon(`${item.title} ${item.body}`)} size={18} />
+                      </span>
+                      <span className="ed-num">0{idx + 1}</span>
+                    </div>
+                    <h3 className="ed-cell-title">{item.title}</h3>
+                    <button
+                      type="button"
+                      className="cs-acc-trigger"
+                      aria-expanded={isOpen}
+                      onClick={() => setOpenIdx(isOpen ? -1 : idx)}
+                    >
+                      <span className="cs-acc-num">0{idx + 1}</span>
+                      <span className="cs-acc-title">{item.title}</span>
+                      <ChevronDown className="cs-acc-chev" size={17} strokeWidth={1.8} aria-hidden="true" />
+                    </button>
+                    <div className="cs-acc-panel">
+                      <div className="cs-acc-inner">
+                        <div className="ed-cell-body">
+                          <BulletText text={item.body} />
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="ed-matrix-top">
+                      <span className="ed-icon-box">
+                        <IconEl name={item.icon ?? pickEdIcon(`${item.title} ${item.body}`)} size={18} />
+                      </span>
+                      <span className="ed-num">0{idx + 1}</span>
+                    </div>
+                    <h3 className="ed-cell-title">{item.title}</h3>
+                    <div className="ed-cell-body">
+                      <BulletText text={item.body} />
+                    </div>
+                  </>
+                )}
+              </article>
+            )
+          })}
         </div>
       </div>
     </EdBand>
@@ -307,7 +396,9 @@ export function EdFlowTimeline({
   showTrack?: boolean
   guardrail?: string
 }) {
-  const { ref, visible } = useReveal()
+  const { ref, visible, csMobile } = useReveal()
+  const flowGridRef = useRef<HTMLDivElement>(null)
+  const tlProgress = useTimelineProgress(flowGridRef, csMobile, steps.length)
   const cols =
     steps.length === 4 ? 4 : steps.length === 5 ? 5 : steps.length === 6 ? 3 : Math.min(4, Math.max(2, steps.length))
   return (
@@ -333,32 +424,36 @@ export function EdFlowTimeline({
           </div>
         )}
 
-        <div className={`ed-flow-grid ed-cols-${cols}`}>
-          {steps.map((step, idx) => (
-            <article
-              key={`${step.title}-${idx}`}
-              className="ed-flow-card"
-              style={{ transitionDelay: `${idx * 55}ms` }}
-            >
-              {showTrack && cols >= 4 && <span className="ed-flow-dot" aria-hidden="true" />}
-              <div className="ed-matrix-top">
-                <span className="ed-icon-box">
-                  <IconEl name={step.icon ?? pickEdIcon(`${step.title} ${step.body ?? ''}`)} size={17} />
-                </span>
-                <span className="ed-num">0{idx + 1}</span>
-              </div>
-              {step.eyebrow && <span className="ed-step-eyebrow">{step.eyebrow}</span>}
-              <h3 className="ed-flow-title">{step.title}</h3>
-              {step.body && (
-                <div className="ed-flow-body">
-                  <BulletText text={step.body} />
+        <div ref={flowGridRef} className={`ed-flow-grid ed-cols-${cols}`}>
+          {steps.map((step, idx) => {
+            const threshold = steps.length <= 1 ? 0 : idx / Math.max(1, steps.length - 0.35)
+            const reached = csMobile && tlProgress >= threshold - 0.05
+            return (
+              <article
+                key={`${step.title}-${idx}`}
+                className={`ed-flow-card${reached ? ' is-reached' : ''}`}
+                style={{ transitionDelay: `${idx * 55}ms` }}
+              >
+                {showTrack && cols >= 4 && <span className="ed-flow-dot" aria-hidden="true" />}
+                <div className="ed-matrix-top">
+                  <span className="ed-icon-box">
+                    <IconEl name={step.icon ?? pickEdIcon(`${step.title} ${step.body ?? ''}`)} size={17} />
+                  </span>
+                  <span className="ed-num">0{idx + 1}</span>
                 </div>
-              )}
-              {cols === 3 && idx !== 2 && idx !== steps.length - 1 && (
-                <ArrowRight className="ed-flow-arrow" size={15} strokeWidth={1.7} aria-hidden="true" />
-              )}
-            </article>
-          ))}
+                {step.eyebrow && <span className="ed-step-eyebrow">{step.eyebrow}</span>}
+                <h3 className="ed-flow-title">{step.title}</h3>
+                {step.body && (
+                  <div className="ed-flow-body">
+                    <BulletText text={step.body} />
+                  </div>
+                )}
+                {cols === 3 && idx !== 2 && idx !== steps.length - 1 && (
+                  <ArrowRight className="ed-flow-arrow" size={15} strokeWidth={1.7} aria-hidden="true" />
+                )}
+              </article>
+            )
+          })}
         </div>
 
         {note && (
@@ -390,7 +485,9 @@ export function EdSplitTimeline({
   tone?: EdTone
   id?: string
 }) {
-  const { ref, visible } = useReveal()
+  const { ref, visible, csMobile } = useReveal()
+  const vtlRef = useRef<HTMLOListElement>(null)
+  const tlProgress = useTimelineProgress(vtlRef, csMobile, points.length)
   return (
     <EdBand tone={tone} id={id} arcs={tone !== 'dark'}>
       <div ref={ref} className={`ed-split-root${visible ? ' is-visible' : ''}`}>
@@ -401,14 +498,15 @@ export function EdSplitTimeline({
           <span className="ed-rule" aria-hidden="true" />
         </div>
 
-        <ol className="ed-vtl">
+        <ol ref={vtlRef} className="ed-vtl">
           {points.map((pt, idx) => {
             const isLast = idx === points.length - 1
+            const reached = csMobile && tlProgress >= idx / Math.max(1, points.length - 0.35) - 0.05
             return (
               <li
                 key={idx}
-                className="ed-vtl-item"
-                style={{ transitionDelay: `${idx * 70}ms` }}
+                className={`ed-vtl-item${reached ? ' is-reached' : ''}`}
+                style={{ transitionDelay: `${idx * 65}ms` }}
               >
                 <div className="ed-vtl-rail" aria-hidden="true">
                   <span className="ed-vtl-icon">
@@ -449,7 +547,8 @@ export function EdDualTimelines({
   tone?: EdTone
   id?: string
 }) {
-  const { ref, visible } = useReveal()
+  const { ref, visible, csMobile } = useReveal()
+  const [activeTab, setActiveTab] = useState(0)
   return (
     <EdBand tone={tone} id={id}>
       <div ref={ref} className={`ed-dual-root${visible ? ' is-visible' : ''}`}>
@@ -461,9 +560,29 @@ export function EdDualTimelines({
             </div>
           </div>
         )}
+        {csMobile && columns.length >= 2 && (
+          <div className="cs-tabs" role="tablist" aria-label={heading ?? eyebrow}>
+            {columns.map((col, ci) => (
+              <button
+                key={col.title}
+                type="button"
+                role="tab"
+                aria-selected={activeTab === ci}
+                className={`cs-tab${activeTab === ci ? ' is-active' : ''}`}
+                onClick={() => setActiveTab(ci)}
+              >
+                {col.title}
+              </button>
+            ))}
+          </div>
+        )}
         <div className="ed-dual-grid">
           {columns.map((col, ci) => (
-            <article key={col.title} id={col.id} className="ed-dual-col">
+            <article
+              key={col.title}
+              id={col.id}
+              className={`ed-dual-col${csMobile && activeTab === ci ? ' is-tab-active' : ''}`}
+            >
               <div className="ed-dual-head">
                 <span className="ed-icon-box">
                   <IconEl name={col.icon ?? pickEdIcon(col.title)} size={18} />
@@ -520,7 +639,32 @@ export function EdCardBoard({
   footerNote?: string
   centered?: boolean
 }) {
-  const { ref, visible } = useReveal()
+  const { ref, visible, csMobile } = useReveal()
+  const useSnap = csMobile && cols === 3 && items.length === 3
+  const cards = items.map((item, idx) => (
+    <article
+      key={`${item.title}-${idx}`}
+      className="ed-board-card"
+      style={{ transitionDelay: `${idx * 55}ms` }}
+    >
+      <div className="ed-matrix-top">
+        <span className="ed-icon-box">
+          <IconEl name={item.icon ?? pickEdIcon(`${item.title} ${item.body}`)} size={18} />
+        </span>
+        {item.eyebrow ? (
+          <span className="ed-num">{item.eyebrow}</span>
+        ) : (
+          <span className="ed-num">0{idx + 1}</span>
+        )}
+      </div>
+      <h3 className="ed-cell-title">{item.title}</h3>
+      {item.body && (
+        <div className="ed-cell-body">
+          <BulletText text={item.body} />
+        </div>
+      )}
+    </article>
+  ))
   return (
     <EdBand tone={tone} id={id}>
       <div ref={ref} className={`ed-board-root${visible ? ' is-visible' : ''}`}>
@@ -532,32 +676,13 @@ export function EdCardBoard({
           </div>
         </div>
 
-        <div className={`ed-board-grid ed-cols-${cols}`}>
-          {items.map((item, idx) => (
-            <article
-              key={`${item.title}-${idx}`}
-              className="ed-board-card"
-              style={{ transitionDelay: `${idx * 55}ms` }}
-            >
-              <div className="ed-matrix-top">
-                <span className="ed-icon-box">
-                  <IconEl name={item.icon ?? pickEdIcon(`${item.title} ${item.body}`)} size={18} />
-                </span>
-                {item.eyebrow ? (
-                  <span className="ed-num">{item.eyebrow}</span>
-                ) : (
-                  <span className="ed-num">0{idx + 1}</span>
-                )}
-              </div>
-              <h3 className="ed-cell-title">{item.title}</h3>
-              {item.body && (
-                <div className="ed-cell-body">
-                  <BulletText text={item.body} />
-                </div>
-              )}
-            </article>
-          ))}
-        </div>
+        {useSnap ? (
+          <MobileSnapStrip className={`ed-board-grid ed-cols-${cols}`} count={items.length} label={heading}>
+            {cards}
+          </MobileSnapStrip>
+        ) : (
+          <div className={`ed-board-grid ed-cols-${cols}`}>{cards}</div>
+        )}
 
         {footerNote && <p className="ed-foot-note">{footerNote}</p>}
       </div>
@@ -647,7 +772,7 @@ export function EdComparisonTable({
               {rows.map((row, ri) => (
                 <tr key={ri}>
                   {row.map((cell, ci) => (
-                    <td key={ci}>{cell}</td>
+                    <td key={ci} data-label={headers[ci] ?? ''}>{cell}</td>
                   ))}
                 </tr>
               ))}

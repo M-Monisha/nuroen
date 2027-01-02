@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in smart assembly and joint integrity | Nuroen', description: 'Governed AI agents for assembly monitoring, fault diagnosis and process tuning.' }
 export default function SmartAssembly() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Smart Assembly &amp; Joint Integrity</div>
       <div className="lbl" style={{marginBottom:8}}>Smart Assembly &amp; Joint Integrity</div>
@@ -24,5 +24,5 @@ export default function SmartAssembly() {
       <div className="shared" data-reveal><span>Shared assembly record</span><span>Quality policy</span><span>Engineer approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one assembly or quality workflow." />
-  </>)
+  </div>)
 }

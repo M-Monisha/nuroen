@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in hospital and clinic pharmacy | Nuroen', description: 'Governed AI agents for fulfillment, inventory and refill management.' }
 export default function HospitalPharmacy() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Hospital &amp; Clinic Pharmacy</div>
       <div className="lbl" style={{marginBottom:8}}>Hospital &amp; Clinic Pharmacy</div>
@@ -24,5 +24,5 @@ export default function HospitalPharmacy() {
       <div className="shared" data-reveal><span>Shared prescription record</span><span>Clinical policy</span><span>Pharmacist approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one pharmacy operations workflow." />
-  </>)
+  </div>)
 }

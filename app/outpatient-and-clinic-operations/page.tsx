@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in outpatient and clinic operations | Nuroen', description: 'Governed AI agents for booking, triage, consultation and follow-up.' }
 export default function OutpatientAndClinicOperations() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/healthcare">Healthcare</Link> / Outpatient &amp; Clinic Operations</div>
       <div className="lbl" style={{marginBottom:8}}>Outpatient &amp; Clinic Operations</div>
@@ -24,5 +24,5 @@ export default function OutpatientAndClinicOperations() {
       <div className="shared" data-reveal><span>Shared patient record</span><span>Clinical policy</span><span>Clinician approval for clinical steps</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one clinic operations workflow." />
-  </>)
+  </div>)
 }

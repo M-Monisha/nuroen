@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI for wealth and advisory operations | Nuroen', description: 'Governed AI agents for suitability, portfolio monitoring and client advisory.' }
 export default function WealthAndAdvisory() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/banking">Banking &amp; Payments</Link> / Wealth &amp; Advisory</div>
       <div className="lbl" style={{marginBottom:8}}>Wealth &amp; Advisory</div>
@@ -24,5 +24,5 @@ export default function WealthAndAdvisory() {
       <div className="shared" data-reveal><span>Shared client state</span><span>Policy</span><span>Human approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one wealth and advisory workflow." />
-  </>)
+  </div>)
 }

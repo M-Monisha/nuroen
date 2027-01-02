@@ -4,7 +4,7 @@ import CtaBand from '@/components/CtaBand'
 import HeroSignature from '@/components/HeroSignature'
 export const metadata: Metadata = { title: 'AI in C-parts and point-of-use logistics | Nuroen', description: 'Governed AI agents for consumption tracking, replenishment and supplier management.' }
 export default function CPartsLogistics() {
-  return (<>
+  return (<div data-cs-scope="solutions-legacy">
     <section className="phero"><div className="wrap">
       <div className="crumb"><Link href="/">Home</Link> / <Link href="/manufacturing">Manufacturing</Link> / Smart C-Parts &amp; Point-of-Use Logistics</div>
       <div className="lbl" style={{marginBottom:8}}>Smart C-Parts &amp; Point-of-Use Logistics</div>
@@ -24,5 +24,5 @@ export default function CPartsLogistics() {
       <div className="shared" data-reveal><span>Shared replenishment record</span><span>Procurement policy</span><span>Buyer approval</span><span>Powered by the Nuroen platform</span></div>
     </div></section>
     <CtaBand heading="Bring one C-parts or replenishment workflow." />
-  </>)
+  </div>)
 }
